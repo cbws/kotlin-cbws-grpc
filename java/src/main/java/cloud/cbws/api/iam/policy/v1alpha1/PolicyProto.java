@@ -45,22 +45,25 @@ public final class PolicyProto {
   static {
     java.lang.String[] descriptorData = {
       "\n%cbws/iam/policy/v1alpha1/policy.proto\022" +
-      "\030cbws.iam.policy.v1alpha1\"[\n\006Policy\022=\n\010b" +
-      "indings\030\004 \003(\0132!.cbws.iam.policy.v1alpha1" +
-      ".BindingR\010bindings\022\022\n\004etag\030\003 \001(\014R\004etag\"Y" +
-      "\n\007Binding\022\022\n\004role\030\001 \001(\tR\004role\022 \n\013descrip" +
-      "tion\030\003 \001(\tR\013description\022\030\n\007members\030\002 \003(\t" +
-      "R\007membersB\353\001\n\"cloud.cbws.api.iam.policy." +
-      "v1alpha1B\013PolicyProtoP\001Z5github.com/cbws" +
-      "/go-cbws-grpc/cbws/iam/policy/v1alpha1\242\002" +
-      "\003CIP\252\002\030Cbws.Iam.Policy.V1alpha1\312\002\030Cbws\\I" +
-      "am\\Policy\\V1alpha1\342\002$Cbws\\Iam\\Policy\\V1a" +
-      "lpha1\\GPBMetadata\352\002\033Cbws::Iam::Policy::V" +
-      "1alpha1b\006proto3"
+      "\030cbws.iam.policy.v1alpha1\032\026google/type/e" +
+      "xpr.proto\"[\n\006Policy\022=\n\010bindings\030\004 \003(\0132!." +
+      "cbws.iam.policy.v1alpha1.BindingR\010bindin" +
+      "gs\022\022\n\004etag\030\003 \001(\014R\004etag\"\212\001\n\007Binding\022\022\n\004ro" +
+      "le\030\001 \001(\tR\004role\022 \n\013description\030\003 \001(\tR\013des" +
+      "cription\022\030\n\007members\030\002 \003(\tR\007members\022/\n\tco" +
+      "ndition\030\004 \001(\0132\021.google.type.ExprR\tcondit" +
+      "ionB\353\001\n\"cloud.cbws.api.iam.policy.v1alph" +
+      "a1B\013PolicyProtoP\001Z5github.com/cbws/go-cb" +
+      "ws-grpc/cbws/iam/policy/v1alpha1\242\002\003CIP\252\002" +
+      "\030Cbws.Iam.Policy.V1alpha1\312\002\030Cbws\\Iam\\Pol" +
+      "icy\\V1alpha1\342\002$Cbws\\Iam\\Policy\\V1alpha1\\" +
+      "GPBMetadata\352\002\033Cbws::Iam::Policy::V1alpha" +
+      "1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.type.ExprProto.getDescriptor(),
         });
     internal_static_cbws_iam_policy_v1alpha1_Policy_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -73,8 +76,9 @@ public final class PolicyProto {
     internal_static_cbws_iam_policy_v1alpha1_Binding_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_iam_policy_v1alpha1_Binding_descriptor,
-        new java.lang.String[] { "Role", "Description", "Members", });
+        new java.lang.String[] { "Role", "Description", "Members", "Condition", });
     descriptor.resolveAllFeaturesImmutable();
+    com.google.type.ExprProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

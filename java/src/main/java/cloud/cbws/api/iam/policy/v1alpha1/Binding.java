@@ -50,6 +50,7 @@ private static final long serialVersionUID = 0L;
             cloud.cbws.api.iam.policy.v1alpha1.Binding.class, cloud.cbws.api.iam.policy.v1alpha1.Binding.Builder.class);
   }
 
+  private int bitField0_;
   public static final int ROLE_FIELD_NUMBER = 1;
   @SuppressWarnings("serial")
   private volatile java.lang.Object role_ = "";
@@ -265,6 +266,194 @@ private static final long serialVersionUID = 0L;
     return members_.getByteString(index);
   }
 
+  public static final int CONDITION_FIELD_NUMBER = 4;
+  private com.google.type.Expr condition_;
+  /**
+   * <pre>
+   * A condition that limits when the binding grants its role. The binding
+   * applies to a permission check only when `condition.expression`, a CEL
+   * expression, evaluates to `true` for that check. A condition never adds
+   * permissions that the role does not have.
+   *
+   * A binding without a condition grants its role unconditionally.
+   *
+   * The expression can use these variables:
+   *
+   * * `request.time` (timestamp): when the check is made, such as
+   * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+   * * `principal` (string): the identity being checked. For a user or a
+   * service account it is its unique ID, a lowercase UUID. For a
+   * federated workload it is
+   * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+   * * `resource.name` (string): the full resource name of the resource
+   * being checked, such as
+   * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+   * resource can be the one the policy is on or one under it, so
+   * `resource.name.startsWith(...)` limits a binding to part of what the
+   * policy reaches.
+   * * `resource.service` (string): the service part of `resource.name`,
+   * such as `compute.cbws.cloud`.
+   * * `resource.type` (string): the type of the resource, such as
+   * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+   * not record it.
+   * * `resource.attributes` (map of string to string): facts that the
+   * resource's service records about it. Empty for a resource whose
+   * service records none.
+   * * `workload.attributes` (map of string to string): for a federated
+   * workload, the attributes that its workload identity provider's
+   * attribute mapping produced. Empty for any other identity, and for a
+   * check made for a service account that the workload acts as.
+   *
+   * Test a map key with `in` before you read it, such as
+   * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+   * Reading a key that is not there is an error, and an error denies.
+   *
+   * A set refuses with INVALID_ARGUMENT a condition whose expression is
+   * empty, longer than 1024 bytes, does not compile, or does not return
+   * a boolean, and one that sets `location`. `title` is at most 255
+   * characters and `description` at most 1024. An expression that is too
+   * costly to evaluate is refused too.
+   *
+   * A policy that is read back includes the condition of each binding that
+   * has one. When a set carries no binding with a condition, the stored
+   * bindings that have one are kept, and the set replaces only the bindings
+   * without one. A client that does not know this field can therefore write
+   * back a policy without removing a condition or the binding it limits.
+   * When a set carries at least one binding with a condition, it replaces
+   * every binding, with or without a condition.
+   * </pre>
+   *
+   * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+   * @return Whether the condition field is set.
+   */
+  @java.lang.Override
+  public boolean hasCondition() {
+    return ((bitField0_ & 0x00000001) != 0);
+  }
+  /**
+   * <pre>
+   * A condition that limits when the binding grants its role. The binding
+   * applies to a permission check only when `condition.expression`, a CEL
+   * expression, evaluates to `true` for that check. A condition never adds
+   * permissions that the role does not have.
+   *
+   * A binding without a condition grants its role unconditionally.
+   *
+   * The expression can use these variables:
+   *
+   * * `request.time` (timestamp): when the check is made, such as
+   * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+   * * `principal` (string): the identity being checked. For a user or a
+   * service account it is its unique ID, a lowercase UUID. For a
+   * federated workload it is
+   * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+   * * `resource.name` (string): the full resource name of the resource
+   * being checked, such as
+   * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+   * resource can be the one the policy is on or one under it, so
+   * `resource.name.startsWith(...)` limits a binding to part of what the
+   * policy reaches.
+   * * `resource.service` (string): the service part of `resource.name`,
+   * such as `compute.cbws.cloud`.
+   * * `resource.type` (string): the type of the resource, such as
+   * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+   * not record it.
+   * * `resource.attributes` (map of string to string): facts that the
+   * resource's service records about it. Empty for a resource whose
+   * service records none.
+   * * `workload.attributes` (map of string to string): for a federated
+   * workload, the attributes that its workload identity provider's
+   * attribute mapping produced. Empty for any other identity, and for a
+   * check made for a service account that the workload acts as.
+   *
+   * Test a map key with `in` before you read it, such as
+   * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+   * Reading a key that is not there is an error, and an error denies.
+   *
+   * A set refuses with INVALID_ARGUMENT a condition whose expression is
+   * empty, longer than 1024 bytes, does not compile, or does not return
+   * a boolean, and one that sets `location`. `title` is at most 255
+   * characters and `description` at most 1024. An expression that is too
+   * costly to evaluate is refused too.
+   *
+   * A policy that is read back includes the condition of each binding that
+   * has one. When a set carries no binding with a condition, the stored
+   * bindings that have one are kept, and the set replaces only the bindings
+   * without one. A client that does not know this field can therefore write
+   * back a policy without removing a condition or the binding it limits.
+   * When a set carries at least one binding with a condition, it replaces
+   * every binding, with or without a condition.
+   * </pre>
+   *
+   * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+   * @return The condition.
+   */
+  @java.lang.Override
+  public com.google.type.Expr getCondition() {
+    return condition_ == null ? com.google.type.Expr.getDefaultInstance() : condition_;
+  }
+  /**
+   * <pre>
+   * A condition that limits when the binding grants its role. The binding
+   * applies to a permission check only when `condition.expression`, a CEL
+   * expression, evaluates to `true` for that check. A condition never adds
+   * permissions that the role does not have.
+   *
+   * A binding without a condition grants its role unconditionally.
+   *
+   * The expression can use these variables:
+   *
+   * * `request.time` (timestamp): when the check is made, such as
+   * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+   * * `principal` (string): the identity being checked. For a user or a
+   * service account it is its unique ID, a lowercase UUID. For a
+   * federated workload it is
+   * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+   * * `resource.name` (string): the full resource name of the resource
+   * being checked, such as
+   * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+   * resource can be the one the policy is on or one under it, so
+   * `resource.name.startsWith(...)` limits a binding to part of what the
+   * policy reaches.
+   * * `resource.service` (string): the service part of `resource.name`,
+   * such as `compute.cbws.cloud`.
+   * * `resource.type` (string): the type of the resource, such as
+   * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+   * not record it.
+   * * `resource.attributes` (map of string to string): facts that the
+   * resource's service records about it. Empty for a resource whose
+   * service records none.
+   * * `workload.attributes` (map of string to string): for a federated
+   * workload, the attributes that its workload identity provider's
+   * attribute mapping produced. Empty for any other identity, and for a
+   * check made for a service account that the workload acts as.
+   *
+   * Test a map key with `in` before you read it, such as
+   * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+   * Reading a key that is not there is an error, and an error denies.
+   *
+   * A set refuses with INVALID_ARGUMENT a condition whose expression is
+   * empty, longer than 1024 bytes, does not compile, or does not return
+   * a boolean, and one that sets `location`. `title` is at most 255
+   * characters and `description` at most 1024. An expression that is too
+   * costly to evaluate is refused too.
+   *
+   * A policy that is read back includes the condition of each binding that
+   * has one. When a set carries no binding with a condition, the stored
+   * bindings that have one are kept, and the set replaces only the bindings
+   * without one. A client that does not know this field can therefore write
+   * back a policy without removing a condition or the binding it limits.
+   * When a set carries at least one binding with a condition, it replaces
+   * every binding, with or without a condition.
+   * </pre>
+   *
+   * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+   */
+  @java.lang.Override
+  public com.google.type.ExprOrBuilder getConditionOrBuilder() {
+    return condition_ == null ? com.google.type.Expr.getDefaultInstance() : condition_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -287,6 +476,9 @@ private static final long serialVersionUID = 0L;
     }
     if (!com.google.protobuf.GeneratedMessage.isStringEmpty(description_)) {
       com.google.protobuf.GeneratedMessage.writeString(output, 3, description_);
+    }
+    if (((bitField0_ & 0x00000001) != 0)) {
+      output.writeMessage(4, getCondition());
     }
     getUnknownFields().writeTo(output);
   }
@@ -311,6 +503,10 @@ private static final long serialVersionUID = 0L;
     if (!com.google.protobuf.GeneratedMessage.isStringEmpty(description_)) {
       size += com.google.protobuf.GeneratedMessage.computeStringSize(3, description_);
     }
+    if (((bitField0_ & 0x00000001) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(4, getCondition());
+    }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
@@ -332,6 +528,11 @@ private static final long serialVersionUID = 0L;
         .equals(other.getDescription())) return false;
     if (!getMembersList()
         .equals(other.getMembersList())) return false;
+    if (hasCondition() != other.hasCondition()) return false;
+    if (hasCondition()) {
+      if (!getCondition()
+          .equals(other.getCondition())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -350,6 +551,10 @@ private static final long serialVersionUID = 0L;
     if (getMembersCount() > 0) {
       hash = (37 * hash) + MEMBERS_FIELD_NUMBER;
       hash = (53 * hash) + getMembersList().hashCode();
+    }
+    if (hasCondition()) {
+      hash = (37 * hash) + CONDITION_FIELD_NUMBER;
+      hash = (53 * hash) + getCondition().hashCode();
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -474,13 +679,19 @@ private static final long serialVersionUID = 0L;
 
     // Construct using cloud.cbws.api.iam.policy.v1alpha1.Binding.newBuilder()
     private Builder() {
-
+      maybeForceBuilderInitialization();
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessage.BuilderParent parent) {
       super(parent);
-
+      maybeForceBuilderInitialization();
+    }
+    private void maybeForceBuilderInitialization() {
+      if (com.google.protobuf.GeneratedMessage
+              .alwaysUseFieldBuilders) {
+        internalGetConditionFieldBuilder();
+      }
     }
     @java.lang.Override
     public Builder clear() {
@@ -490,6 +701,11 @@ private static final long serialVersionUID = 0L;
       description_ = "";
       members_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      condition_ = null;
+      if (conditionBuilder_ != null) {
+        conditionBuilder_.dispose();
+        conditionBuilder_ = null;
+      }
       return this;
     }
 
@@ -533,6 +749,14 @@ private static final long serialVersionUID = 0L;
         members_.makeImmutable();
         result.members_ = members_;
       }
+      int to_bitField0_ = 0;
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.condition_ = conditionBuilder_ == null
+            ? condition_
+            : conditionBuilder_.build();
+        to_bitField0_ |= 0x00000001;
+      }
+      result.bitField0_ |= to_bitField0_;
     }
 
     @java.lang.Override
@@ -566,6 +790,9 @@ private static final long serialVersionUID = 0L;
           members_.addAll(other.members_);
         }
         onChanged();
+      }
+      if (other.hasCondition()) {
+        mergeCondition(other.getCondition());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -609,6 +836,13 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000002;
               break;
             } // case 26
+            case 34: {
+              input.readMessage(
+                  internalGetConditionFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -1110,6 +1344,613 @@ private static final long serialVersionUID = 0L;
       bitField0_ |= 0x00000004;
       onChanged();
       return this;
+    }
+
+    private com.google.type.Expr condition_;
+    private com.google.protobuf.SingleFieldBuilder<
+        com.google.type.Expr, com.google.type.Expr.Builder, com.google.type.ExprOrBuilder> conditionBuilder_;
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     * @return Whether the condition field is set.
+     */
+    public boolean hasCondition() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     * @return The condition.
+     */
+    public com.google.type.Expr getCondition() {
+      if (conditionBuilder_ == null) {
+        return condition_ == null ? com.google.type.Expr.getDefaultInstance() : condition_;
+      } else {
+        return conditionBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    public Builder setCondition(com.google.type.Expr value) {
+      if (conditionBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        condition_ = value;
+      } else {
+        conditionBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00000008;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    public Builder setCondition(
+        com.google.type.Expr.Builder builderForValue) {
+      if (conditionBuilder_ == null) {
+        condition_ = builderForValue.build();
+      } else {
+        conditionBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000008;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    public Builder mergeCondition(com.google.type.Expr value) {
+      if (conditionBuilder_ == null) {
+        if (((bitField0_ & 0x00000008) != 0) &&
+          condition_ != null &&
+          condition_ != com.google.type.Expr.getDefaultInstance()) {
+          getConditionBuilder().mergeFrom(value);
+        } else {
+          condition_ = value;
+        }
+      } else {
+        conditionBuilder_.mergeFrom(value);
+      }
+      if (condition_ != null) {
+        bitField0_ |= 0x00000008;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    public Builder clearCondition() {
+      bitField0_ = (bitField0_ & ~0x00000008);
+      condition_ = null;
+      if (conditionBuilder_ != null) {
+        conditionBuilder_.dispose();
+        conditionBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    public com.google.type.Expr.Builder getConditionBuilder() {
+      bitField0_ |= 0x00000008;
+      onChanged();
+      return internalGetConditionFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    public com.google.type.ExprOrBuilder getConditionOrBuilder() {
+      if (conditionBuilder_ != null) {
+        return conditionBuilder_.getMessageOrBuilder();
+      } else {
+        return condition_ == null ?
+            com.google.type.Expr.getDefaultInstance() : condition_;
+      }
+    }
+    /**
+     * <pre>
+     * A condition that limits when the binding grants its role. The binding
+     * applies to a permission check only when `condition.expression`, a CEL
+     * expression, evaluates to `true` for that check. A condition never adds
+     * permissions that the role does not have.
+     *
+     * A binding without a condition grants its role unconditionally.
+     *
+     * The expression can use these variables:
+     *
+     * * `request.time` (timestamp): when the check is made, such as
+     * `request.time &lt; timestamp("2027-01-01T00:00:00Z")`.
+     * * `principal` (string): the identity being checked. For a user or a
+     * service account it is its unique ID, a lowercase UUID. For a
+     * federated workload it is
+     * `sts.cbws.cloud/projects/{project}/workloadIdentityPools/{pool}/subject/{subject}`.
+     * * `resource.name` (string): the full resource name of the resource
+     * being checked, such as
+     * `//compute.cbws.cloud/projects/my-project/machines/my-machine`. The
+     * resource can be the one the policy is on or one under it, so
+     * `resource.name.startsWith(...)` limits a binding to part of what the
+     * policy reaches.
+     * * `resource.service` (string): the service part of `resource.name`,
+     * such as `compute.cbws.cloud`.
+     * * `resource.type` (string): the type of the resource, such as
+     * `compute.cbws.cloud/Machine`. Empty for a resource whose service does
+     * not record it.
+     * * `resource.attributes` (map of string to string): facts that the
+     * resource's service records about it. Empty for a resource whose
+     * service records none.
+     * * `workload.attributes` (map of string to string): for a federated
+     * workload, the attributes that its workload identity provider's
+     * attribute mapping produced. Empty for any other identity, and for a
+     * check made for a service account that the workload acts as.
+     *
+     * Test a map key with `in` before you read it, such as
+     * `"env" in workload.attributes &amp;&amp; workload.attributes["env"] == "prod"`.
+     * Reading a key that is not there is an error, and an error denies.
+     *
+     * A set refuses with INVALID_ARGUMENT a condition whose expression is
+     * empty, longer than 1024 bytes, does not compile, or does not return
+     * a boolean, and one that sets `location`. `title` is at most 255
+     * characters and `description` at most 1024. An expression that is too
+     * costly to evaluate is refused too.
+     *
+     * A policy that is read back includes the condition of each binding that
+     * has one. When a set carries no binding with a condition, the stored
+     * bindings that have one are kept, and the set replaces only the bindings
+     * without one. A client that does not know this field can therefore write
+     * back a policy without removing a condition or the binding it limits.
+     * When a set carries at least one binding with a condition, it replaces
+     * every binding, with or without a condition.
+     * </pre>
+     *
+     * <code>.google.type.Expr condition = 4 [json_name = "condition"];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilder<
+        com.google.type.Expr, com.google.type.Expr.Builder, com.google.type.ExprOrBuilder> 
+        internalGetConditionFieldBuilder() {
+      if (conditionBuilder_ == null) {
+        conditionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+            com.google.type.Expr, com.google.type.Expr.Builder, com.google.type.ExprOrBuilder>(
+                getCondition(),
+                getParentForChildren(),
+                isClean());
+        condition_ = null;
+      }
+      return conditionBuilder_;
     }
 
     // @@protoc_insertion_point(builder_scope:cbws.iam.policy.v1alpha1.Binding)
