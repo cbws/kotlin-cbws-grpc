@@ -50,6 +50,11 @@ public object IAMServiceGrpcKt {
     @JvmStatic
     get() = IAMServiceGrpc.getCreateServiceAccountMethod()
 
+  public val updateServiceAccountMethod:
+      MethodDescriptor<UpdateServiceAccountRequest, ServiceAccount>
+    @JvmStatic
+    get() = IAMServiceGrpc.getUpdateServiceAccountMethod()
+
   public val deleteServiceAccountMethod: MethodDescriptor<DeleteServiceAccountRequest, Empty>
     @JvmStatic
     get() = IAMServiceGrpc.getDeleteServiceAccountMethod()
@@ -159,6 +164,26 @@ public object IAMServiceGrpcKt {
     public suspend fun createServiceAccount(request: CreateServiceAccountRequest, headers: Metadata = Metadata()): ServiceAccount = unaryRpc(
       channel,
       IAMServiceGrpc.getCreateServiceAccountMethod(),
+      request,
+      callOptions,
+      headers
+    )
+
+    /**
+     * Executes this RPC and returns the response message, suspending until the RPC completes
+     * with [`Status.OK`][io.grpc.Status].  If the RPC completes with another status, a corresponding
+     * [StatusException] is thrown.  If this coroutine is cancelled, the RPC is also cancelled
+     * with the corresponding exception as a cause.
+     *
+     * @param request The request message to send to the server.
+     *
+     * @param headers Metadata to attach to the request.  Most users will not need this.
+     *
+     * @return The single response from the server.
+     */
+    public suspend fun updateServiceAccount(request: UpdateServiceAccountRequest, headers: Metadata = Metadata()): ServiceAccount = unaryRpc(
+      channel,
+      IAMServiceGrpc.getUpdateServiceAccountMethod(),
       request,
       callOptions,
       headers
@@ -408,6 +433,18 @@ public object IAMServiceGrpcKt {
     public open suspend fun createServiceAccount(request: CreateServiceAccountRequest): ServiceAccount = throw StatusException(UNIMPLEMENTED.withDescription("Method cbws.iam.v1alpha1.IAMService.CreateServiceAccount is unimplemented"))
 
     /**
+     * Returns the response to an RPC for cbws.iam.v1alpha1.IAMService.UpdateServiceAccount.
+     *
+     * If this method fails with a [StatusException], the RPC will fail with the corresponding
+     * [io.grpc.Status].  If this method fails with a [java.util.concurrent.CancellationException], the RPC will fail
+     * with status `Status.CANCELLED`.  If this method fails for any other reason, the RPC will
+     * fail with `Status.UNKNOWN` with the exception as a cause.
+     *
+     * @param request The request from the client.
+     */
+    public open suspend fun updateServiceAccount(request: UpdateServiceAccountRequest): ServiceAccount = throw StatusException(UNIMPLEMENTED.withDescription("Method cbws.iam.v1alpha1.IAMService.UpdateServiceAccount is unimplemented"))
+
+    /**
      * Returns the response to an RPC for cbws.iam.v1alpha1.IAMService.DeleteServiceAccount.
      *
      * If this method fails with a [StatusException], the RPC will fail with the corresponding
@@ -542,6 +579,11 @@ public object IAMServiceGrpcKt {
       context = this.context,
       descriptor = IAMServiceGrpc.getCreateServiceAccountMethod(),
       implementation = ::createServiceAccount
+    ))
+      .addMethod(unaryServerMethodDefinition(
+      context = this.context,
+      descriptor = IAMServiceGrpc.getUpdateServiceAccountMethod(),
+      implementation = ::updateServiceAccount
     ))
       .addMethod(unaryServerMethodDefinition(
       context = this.context,

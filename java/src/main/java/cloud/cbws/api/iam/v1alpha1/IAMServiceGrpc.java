@@ -111,6 +111,37 @@ public final class IAMServiceGrpc {
     return getCreateServiceAccountMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest,
+      cloud.cbws.api.iam.v1alpha1.ServiceAccount> getUpdateServiceAccountMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateServiceAccount",
+      requestType = cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest.class,
+      responseType = cloud.cbws.api.iam.v1alpha1.ServiceAccount.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest,
+      cloud.cbws.api.iam.v1alpha1.ServiceAccount> getUpdateServiceAccountMethod() {
+    io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest, cloud.cbws.api.iam.v1alpha1.ServiceAccount> getUpdateServiceAccountMethod;
+    if ((getUpdateServiceAccountMethod = IAMServiceGrpc.getUpdateServiceAccountMethod) == null) {
+      synchronized (IAMServiceGrpc.class) {
+        if ((getUpdateServiceAccountMethod = IAMServiceGrpc.getUpdateServiceAccountMethod) == null) {
+          IAMServiceGrpc.getUpdateServiceAccountMethod = getUpdateServiceAccountMethod =
+              io.grpc.MethodDescriptor.<cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest, cloud.cbws.api.iam.v1alpha1.ServiceAccount>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateServiceAccount"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  cloud.cbws.api.iam.v1alpha1.ServiceAccount.getDefaultInstance()))
+              .setSchemaDescriptor(new IAMServiceMethodDescriptorSupplier("UpdateServiceAccount"))
+              .build();
+        }
+      }
+    }
+    return getUpdateServiceAccountMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.DeleteServiceAccountRequest,
       com.google.protobuf.Empty> getDeleteServiceAccountMethod;
 
@@ -527,6 +558,18 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Updates a service account's display name and description, and returns
+     * the account. Requires `iam.cbws.xyz/ServiceAccount/update` on the
+     * service account.
+     * </pre>
+     */
+    default void updateServiceAccount(cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest request,
+        io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.ServiceAccount> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateServiceAccountMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * Deletes a service account and all of its keys. Requires
      * `iam.cbws.xyz/ServiceAccount/delete` on the service account.
      * Role bindings that name the account on other resources are not
@@ -744,6 +787,19 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Updates a service account's display name and description, and returns
+     * the account. Requires `iam.cbws.xyz/ServiceAccount/update` on the
+     * service account.
+     * </pre>
+     */
+    public void updateServiceAccount(cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest request,
+        io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.ServiceAccount> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateServiceAccountMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * Deletes a service account and all of its keys. Requires
      * `iam.cbws.xyz/ServiceAccount/delete` on the service account.
      * Role bindings that name the account on other resources are not
@@ -951,6 +1007,18 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Updates a service account's display name and description, and returns
+     * the account. Requires `iam.cbws.xyz/ServiceAccount/update` on the
+     * service account.
+     * </pre>
+     */
+    public cloud.cbws.api.iam.v1alpha1.ServiceAccount updateServiceAccount(cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest request) throws io.grpc.StatusException {
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+          getChannel(), getUpdateServiceAccountMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * Deletes a service account and all of its keys. Requires
      * `iam.cbws.xyz/ServiceAccount/delete` on the service account.
      * Role bindings that name the account on other resources are not
@@ -1144,6 +1212,18 @@ public final class IAMServiceGrpc {
     public cloud.cbws.api.iam.v1alpha1.ServiceAccount createServiceAccount(cloud.cbws.api.iam.v1alpha1.CreateServiceAccountRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateServiceAccountMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Updates a service account's display name and description, and returns
+     * the account. Requires `iam.cbws.xyz/ServiceAccount/update` on the
+     * service account.
+     * </pre>
+     */
+    public cloud.cbws.api.iam.v1alpha1.ServiceAccount updateServiceAccount(cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateServiceAccountMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1348,6 +1428,19 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Updates a service account's display name and description, and returns
+     * the account. Requires `iam.cbws.xyz/ServiceAccount/update` on the
+     * service account.
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<cloud.cbws.api.iam.v1alpha1.ServiceAccount> updateServiceAccount(
+        cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateServiceAccountMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * Deletes a service account and all of its keys. Requires
      * `iam.cbws.xyz/ServiceAccount/delete` on the service account.
      * Role bindings that name the account on other resources are not
@@ -1499,16 +1592,17 @@ public final class IAMServiceGrpc {
   private static final int METHODID_LIST_SERVICE_ACCOUNTS = 0;
   private static final int METHODID_GET_SERVICE_ACCOUNT = 1;
   private static final int METHODID_CREATE_SERVICE_ACCOUNT = 2;
-  private static final int METHODID_DELETE_SERVICE_ACCOUNT = 3;
-  private static final int METHODID_GENERATE_ACCESS_TOKEN = 4;
-  private static final int METHODID_SIGN_JWT = 5;
-  private static final int METHODID_SIGN_BLOB = 6;
-  private static final int METHODID_LIST_SERVICE_ACCOUNT_KEYS = 7;
-  private static final int METHODID_GET_SERVICE_ACCOUNT_KEY = 8;
-  private static final int METHODID_CREATE_SERVICE_ACCOUNT_KEY = 9;
-  private static final int METHODID_DELETE_SERVICE_ACCOUNT_KEY = 10;
-  private static final int METHODID_GET_POLICY = 11;
-  private static final int METHODID_SET_POLICY = 12;
+  private static final int METHODID_UPDATE_SERVICE_ACCOUNT = 3;
+  private static final int METHODID_DELETE_SERVICE_ACCOUNT = 4;
+  private static final int METHODID_GENERATE_ACCESS_TOKEN = 5;
+  private static final int METHODID_SIGN_JWT = 6;
+  private static final int METHODID_SIGN_BLOB = 7;
+  private static final int METHODID_LIST_SERVICE_ACCOUNT_KEYS = 8;
+  private static final int METHODID_GET_SERVICE_ACCOUNT_KEY = 9;
+  private static final int METHODID_CREATE_SERVICE_ACCOUNT_KEY = 10;
+  private static final int METHODID_DELETE_SERVICE_ACCOUNT_KEY = 11;
+  private static final int METHODID_GET_POLICY = 12;
+  private static final int METHODID_SET_POLICY = 13;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1537,6 +1631,10 @@ public final class IAMServiceGrpc {
           break;
         case METHODID_CREATE_SERVICE_ACCOUNT:
           serviceImpl.createServiceAccount((cloud.cbws.api.iam.v1alpha1.CreateServiceAccountRequest) request,
+              (io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.ServiceAccount>) responseObserver);
+          break;
+        case METHODID_UPDATE_SERVICE_ACCOUNT:
+          serviceImpl.updateServiceAccount((cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest) request,
               (io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.ServiceAccount>) responseObserver);
           break;
         case METHODID_DELETE_SERVICE_ACCOUNT:
@@ -1618,6 +1716,13 @@ public final class IAMServiceGrpc {
               cloud.cbws.api.iam.v1alpha1.CreateServiceAccountRequest,
               cloud.cbws.api.iam.v1alpha1.ServiceAccount>(
                 service, METHODID_CREATE_SERVICE_ACCOUNT)))
+        .addMethod(
+          getUpdateServiceAccountMethod(),
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+            new MethodHandlers<
+              cloud.cbws.api.iam.v1alpha1.UpdateServiceAccountRequest,
+              cloud.cbws.api.iam.v1alpha1.ServiceAccount>(
+                service, METHODID_UPDATE_SERVICE_ACCOUNT)))
         .addMethod(
           getDeleteServiceAccountMethod(),
           io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1739,6 +1844,7 @@ public final class IAMServiceGrpc {
               .addMethod(getListServiceAccountsMethod())
               .addMethod(getGetServiceAccountMethod())
               .addMethod(getCreateServiceAccountMethod())
+              .addMethod(getUpdateServiceAccountMethod())
               .addMethod(getDeleteServiceAccountMethod())
               .addMethod(getGenerateAccessTokenMethod())
               .addMethod(getSignJwtMethod())
