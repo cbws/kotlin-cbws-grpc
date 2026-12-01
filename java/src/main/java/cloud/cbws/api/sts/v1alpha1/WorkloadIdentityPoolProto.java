@@ -25,6 +25,26 @@ public final class WorkloadIdentityPoolProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_WorkloadIdentityPool_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_WorkloadIdentityPool_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_WorkloadIdentityProvider_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_WorkloadIdentityProvider_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_AttributeMapping_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_AttributeMapping_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_AttributeMapping_AttributesEntry_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_AttributeMapping_AttributesEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,17 +55,99 @@ public final class WorkloadIdentityPoolProto {
   static {
     java.lang.String[] descriptorData = {
       "\n.cbws/sts/v1alpha1/workload_identity_po" +
-      "ol.proto\022\021cbws.sts.v1alpha1B\236\001\n\033cloud.cb" +
-      "ws.api.sts.v1alpha1B\031WorkloadIdentityPoo" +
-      "lProtoP\001\242\002\003CSX\252\002\021Cbws.Sts.V1alpha1\312\002\021Cbw" +
-      "s\\Sts\\V1alpha1\342\002\035Cbws\\Sts\\V1alpha1\\GPBMe" +
-      "tadata\352\002\023Cbws::Sts::V1alpha1b\006proto3"
+      "ol.proto\022\021cbws.sts.v1alpha1\032\037google/api/" +
+      "field_behavior.proto\032\031google/api/resourc" +
+      "e.proto\032\037google/protobuf/timestamp.proto" +
+      "\"\316\004\n\024WorkloadIdentityPool\022\030\n\004name\030\001 \001(\tB" +
+      "\004\342A\001\010R\004name\022\'\n\014display_name\030\002 \001(\tB\004\342A\001\001R" +
+      "\013displayName\022I\n\005state\030\003 \001(\0162-.cbws.sts.v" +
+      "1alpha1.WorkloadIdentityPool.StateB\004\342A\001\003" +
+      "R\005state\022A\n\013create_time\030\004 \001(\0132\032.google.pr" +
+      "otobuf.TimestampB\004\342A\001\003R\ncreateTime\022A\n\013up" +
+      "date_time\030\005 \001(\0132\032.google.protobuf.Timest" +
+      "ampB\004\342A\001\003R\nupdateTime\022A\n\013delete_time\030\006 \001" +
+      "(\0132\032.google.protobuf.TimestampB\004\342A\001\003R\nde" +
+      "leteTime\"C\n\005State\022\025\n\021STATE_UNSPECIFIED\020\000" +
+      "\022\020\n\014STATE_ACTIVE\020\001\022\021\n\rSTATE_DELETED\020\002:\231\001" +
+      "\352A\225\001\n#sts.cbws.cloud/WorkloadIdentityPoo" +
+      "l\022Aprojects/{project}/workloadIdentityPo" +
+      "ols/{workload_identity_pool}*\025workloadId" +
+      "entityPools2\024workloadIdentityPool\"\330\006\n\030Wo" +
+      "rkloadIdentityProvider\022\030\n\004name\030\001 \001(\tB\004\342A" +
+      "\001\010R\004name\022#\n\nissuer_uri\030\002 \001(\tB\004\342A\001\002R\tissu" +
+      "erUri\0221\n\021allowed_audiences\030\003 \003(\tB\004\342A\001\001R\020" +
+      "allowedAudiences\022V\n\021attribute_mapping\030\004 " +
+      "\001(\0132#.cbws.sts.v1alpha1.AttributeMapping" +
+      "B\004\342A\001\002R\020attributeMapping\0225\n\023attribute_co" +
+      "ndition\030\005 \001(\tB\004\342A\001\001R\022attributeCondition\022" +
+      "!\n\tjwks_json\030\006 \001(\tB\004\342A\001\001R\010jwksJson\022M\n\005st" +
+      "ate\030\007 \001(\01621.cbws.sts.v1alpha1.WorkloadId" +
+      "entityProvider.StateB\004\342A\001\003R\005state\022A\n\013cre" +
+      "ate_time\030\010 \001(\0132\032.google.protobuf.Timesta" +
+      "mpB\004\342A\001\003R\ncreateTime\022A\n\013update_time\030\t \001(" +
+      "\0132\032.google.protobuf.TimestampB\004\342A\001\003R\nupd" +
+      "ateTime\022A\n\013delete_time\030\n \001(\0132\032.google.pr" +
+      "otobuf.TimestampB\004\342A\001\003R\ndeleteTime\"C\n\005St" +
+      "ate\022\025\n\021STATE_UNSPECIFIED\020\000\022\020\n\014STATE_ACTI" +
+      "VE\020\001\022\021\n\rSTATE_DELETED\020\002:\272\001\352A\266\001\n\'sts.cbws" +
+      ".cloud/WorkloadIdentityProvider\022Vproject" +
+      "s/{project}/workloadIdentityPools/{workl" +
+      "oad_identity_pool}/providers/{provider}*" +
+      "\031workloadIdentityProviders2\030workloadIden" +
+      "tityProvider\"\223\002\n\020AttributeMapping\022\036\n\007sub" +
+      "ject\030\001 \001(\tB\004\342A\001\002R\007subject\022\'\n\014display_nam" +
+      "e\030\002 \001(\tB\004\342A\001\001R\013displayName\022\034\n\006groups\030\003 \001" +
+      "(\tB\004\342A\001\001R\006groups\022Y\n\nattributes\030\004 \003(\01323.c" +
+      "bws.sts.v1alpha1.AttributeMapping.Attrib" +
+      "utesEntryB\004\342A\001\001R\nattributes\032=\n\017Attribute" +
+      "sEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR" +
+      "\005value:\0028\001B\236\001\n\033cloud.cbws.api.sts.v1alph" +
+      "a1B\031WorkloadIdentityPoolProtoP\001\242\002\003CSX\252\002\021" +
+      "Cbws.Sts.V1alpha1\312\002\021Cbws\\Sts\\V1alpha1\342\002\035" +
+      "Cbws\\Sts\\V1alpha1\\GPBMetadata\352\002\023Cbws::St" +
+      "s::V1alpha1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.api.FieldBehaviorProto.getDescriptor(),
+          com.google.api.ResourceProto.getDescriptor(),
+          com.google.protobuf.TimestampProto.getDescriptor(),
         });
+    internal_static_cbws_sts_v1alpha1_WorkloadIdentityPool_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_cbws_sts_v1alpha1_WorkloadIdentityPool_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_WorkloadIdentityPool_descriptor,
+        new java.lang.String[] { "Name", "DisplayName", "State", "CreateTime", "UpdateTime", "DeleteTime", });
+    internal_static_cbws_sts_v1alpha1_WorkloadIdentityProvider_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_cbws_sts_v1alpha1_WorkloadIdentityProvider_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_WorkloadIdentityProvider_descriptor,
+        new java.lang.String[] { "Name", "IssuerUri", "AllowedAudiences", "AttributeMapping", "AttributeCondition", "JwksJson", "State", "CreateTime", "UpdateTime", "DeleteTime", });
+    internal_static_cbws_sts_v1alpha1_AttributeMapping_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_cbws_sts_v1alpha1_AttributeMapping_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_AttributeMapping_descriptor,
+        new java.lang.String[] { "Subject", "DisplayName", "Groups", "Attributes", });
+    internal_static_cbws_sts_v1alpha1_AttributeMapping_AttributesEntry_descriptor =
+      internal_static_cbws_sts_v1alpha1_AttributeMapping_descriptor.getNestedTypes().get(0);
+    internal_static_cbws_sts_v1alpha1_AttributeMapping_AttributesEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_AttributeMapping_AttributesEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
+    com.google.api.FieldBehaviorProto.getDescriptor();
+    com.google.api.ResourceProto.getDescriptor();
+    com.google.protobuf.TimestampProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
+    registry.add(com.google.api.ResourceProto.resource);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)

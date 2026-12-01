@@ -25,6 +25,76 @@ public final class WorkloadIdentityPoolsProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsResponse_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityPoolRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityPoolRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityPoolRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityPoolRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityPoolRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityPoolRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityPoolRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityPoolRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityPoolRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityPoolRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersResponse_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityProviderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityProviderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityProviderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityProviderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityProviderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityProviderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityProviderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityProviderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityProviderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityProviderRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,17 +105,261 @@ public final class WorkloadIdentityPoolsProto {
   static {
     java.lang.String[] descriptorData = {
       "\n/cbws/sts/v1alpha1/workload_identity_po" +
-      "ols.proto\022\021cbws.sts.v1alpha1B\237\001\n\033cloud.c" +
-      "bws.api.sts.v1alpha1B\032WorkloadIdentityPo" +
-      "olsProtoP\001\242\002\003CSX\252\002\021Cbws.Sts.V1alpha1\312\002\021C" +
-      "bws\\Sts\\V1alpha1\342\002\035Cbws\\Sts\\V1alpha1\\GPB" +
-      "Metadata\352\002\023Cbws::Sts::V1alpha1b\006proto3"
+      "ols.proto\022\021cbws.sts.v1alpha1\032.cbws/sts/v" +
+      "1alpha1/workload_identity_pool.proto\032\034go" +
+      "ogle/api/annotations.proto\032\027google/api/c" +
+      "lient.proto\032\037google/api/field_behavior.p" +
+      "roto\032\031google/api/resource.proto\032 google/" +
+      "protobuf/field_mask.proto\"\317\001\n ListWorklo" +
+      "adIdentityPoolsRequest\022:\n\006parent\030\001 \001(\tB\"" +
+      "\342A\001\002\372A\033\n\031projects.cbws.xyz/ProjectR\006pare" +
+      "nt\022!\n\tpage_size\030\002 \001(\005B\004\342A\001\001R\010pageSize\022#\n" +
+      "\npage_token\030\003 \001(\tB\004\342A\001\001R\tpageToken\022\'\n\014sh" +
+      "ow_deleted\030\004 \001(\010B\004\342A\001\001R\013showDeleted\"\254\001\n!" +
+      "ListWorkloadIdentityPoolsResponse\022_\n\027wor" +
+      "kload_identity_pools\030\001 \003(\0132\'.cbws.sts.v1" +
+      "alpha1.WorkloadIdentityPoolR\025workloadIde" +
+      "ntityPools\022&\n\017next_page_token\030\002 \001(\tR\rnex" +
+      "tPageToken\"b\n\036GetWorkloadIdentityPoolReq" +
+      "uest\022@\n\004name\030\001 \001(\tB,\342A\001\002\372A%\n#sts.cbws.cl" +
+      "oud/WorkloadIdentityPoolR\004name\"\205\002\n!Creat" +
+      "eWorkloadIdentityPoolRequest\022:\n\006parent\030\001" +
+      " \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws.xyz/Project" +
+      "R\006parent\022c\n\026workload_identity_pool\030\002 \001(\013" +
+      "2\'.cbws.sts.v1alpha1.WorkloadIdentityPoo" +
+      "lB\004\342A\001\002R\024workloadIdentityPool\022?\n\031workloa" +
+      "d_identity_pool_id\030\003 \001(\tB\004\342A\001\002R\026workload" +
+      "IdentityPoolId\"\313\001\n!UpdateWorkloadIdentit" +
+      "yPoolRequest\022c\n\026workload_identity_pool\030\001" +
+      " \001(\0132\'.cbws.sts.v1alpha1.WorkloadIdentit" +
+      "yPoolB\004\342A\001\002R\024workloadIdentityPool\022A\n\013upd" +
+      "ate_mask\030\002 \001(\0132\032.google.protobuf.FieldMa" +
+      "skB\004\342A\001\002R\nupdateMask\"e\n!DeleteWorkloadId" +
+      "entityPoolRequest\022@\n\004name\030\001 \001(\tB,\342A\001\002\372A%" +
+      "\n#sts.cbws.cloud/WorkloadIdentityPoolR\004n" +
+      "ame\"g\n#UndeleteWorkloadIdentityPoolReque" +
+      "st\022@\n\004name\030\001 \001(\tB,\342A\001\002\372A%\n#sts.cbws.clou" +
+      "d/WorkloadIdentityPoolR\004name\"\335\001\n$ListWor" +
+      "kloadIdentityProvidersRequest\022D\n\006parent\030" +
+      "\001 \001(\tB,\342A\001\002\372A%\n#sts.cbws.cloud/WorkloadI" +
+      "dentityPoolR\006parent\022!\n\tpage_size\030\002 \001(\005B\004" +
+      "\342A\001\001R\010pageSize\022#\n\npage_token\030\003 \001(\tB\004\342A\001\001" +
+      "R\tpageToken\022\'\n\014show_deleted\030\004 \001(\010B\004\342A\001\001R" +
+      "\013showDeleted\"\274\001\n%ListWorkloadIdentityPro" +
+      "vidersResponse\022k\n\033workload_identity_prov" +
+      "iders\030\001 \003(\0132+.cbws.sts.v1alpha1.Workload" +
+      "IdentityProviderR\031workloadIdentityProvid" +
+      "ers\022&\n\017next_page_token\030\002 \001(\tR\rnextPageTo" +
+      "ken\"j\n\"GetWorkloadIdentityProviderReques" +
+      "t\022D\n\004name\030\001 \001(\tB0\342A\001\002\372A)\n\'sts.cbws.cloud" +
+      "/WorkloadIdentityProviderR\004name\"\247\002\n%Crea" +
+      "teWorkloadIdentityProviderRequest\022D\n\006par" +
+      "ent\030\001 \001(\tB,\342A\001\002\372A%\n#sts.cbws.cloud/Workl" +
+      "oadIdentityPoolR\006parent\022o\n\032workload_iden" +
+      "tity_provider\030\002 \001(\0132+.cbws.sts.v1alpha1." +
+      "WorkloadIdentityProviderB\004\342A\001\002R\030workload" +
+      "IdentityProvider\022G\n\035workload_identity_pr" +
+      "ovider_id\030\003 \001(\tB\004\342A\001\002R\032workloadIdentityP" +
+      "roviderId\"\333\001\n%UpdateWorkloadIdentityProv" +
+      "iderRequest\022o\n\032workload_identity_provide" +
+      "r\030\001 \001(\0132+.cbws.sts.v1alpha1.WorkloadIden" +
+      "tityProviderB\004\342A\001\002R\030workloadIdentityProv" +
+      "ider\022A\n\013update_mask\030\002 \001(\0132\032.google.proto" +
+      "buf.FieldMaskB\004\342A\001\002R\nupdateMask\"m\n%Delet" +
+      "eWorkloadIdentityProviderRequest\022D\n\004name" +
+      "\030\001 \001(\tB0\342A\001\002\372A)\n\'sts.cbws.cloud/Workload" +
+      "IdentityProviderR\004name\"o\n\'UndeleteWorklo" +
+      "adIdentityProviderRequest\022D\n\004name\030\001 \001(\tB" +
+      "0\342A\001\002\372A)\n\'sts.cbws.cloud/WorkloadIdentit" +
+      "yProviderR\004name2\322\026\n\033WorkloadIdentityPool" +
+      "Service\022\314\001\n\031ListWorkloadIdentityPools\0223." +
+      "cbws.sts.v1alpha1.ListWorkloadIdentityPo" +
+      "olsRequest\0324.cbws.sts.v1alpha1.ListWorkl" +
+      "oadIdentityPoolsResponse\"D\332A\006parent\202\323\344\223\002" +
+      "5\0223/v1alpha1/{parent=projects/*}/workloa" +
+      "dIdentityPools\022\271\001\n\027GetWorkloadIdentityPo" +
+      "ol\0221.cbws.sts.v1alpha1.GetWorkloadIdenti" +
+      "tyPoolRequest\032\'.cbws.sts.v1alpha1.Worklo" +
+      "adIdentityPool\"B\332A\004name\202\323\344\223\0025\0223/v1alpha1" +
+      "/{name=projects/*/workloadIdentityPools/" +
+      "*}\022\213\002\n\032CreateWorkloadIdentityPool\0224.cbws" +
+      ".sts.v1alpha1.CreateWorkloadIdentityPool" +
+      "Request\032\'.cbws.sts.v1alpha1.WorkloadIden" +
+      "tityPool\"\215\001\332A7parent,workload_identity_p" +
+      "ool,workload_identity_pool_id\202\323\344\223\002M\"3/v1" +
+      "alpha1/{parent=projects/*}/workloadIdent" +
+      "ityPools:\026workload_identity_pool\022\215\002\n\032Upd" +
+      "ateWorkloadIdentityPool\0224.cbws.sts.v1alp" +
+      "ha1.UpdateWorkloadIdentityPoolRequest\032\'." +
+      "cbws.sts.v1alpha1.WorkloadIdentityPool\"\217" +
+      "\001\332A\"workload_identity_pool,update_mask\202\323" +
+      "\344\223\002d2J/v1alpha1/{workload_identity_pool." +
+      "name=projects/*/workloadIdentityPools/*}" +
+      ":\026workload_identity_pool\022\277\001\n\032DeleteWorkl" +
+      "oadIdentityPool\0224.cbws.sts.v1alpha1.Dele" +
+      "teWorkloadIdentityPoolRequest\032\'.cbws.sts" +
+      ".v1alpha1.WorkloadIdentityPool\"B\332A\004name\202" +
+      "\323\344\223\0025*3/v1alpha1/{name=projects/*/worklo" +
+      "adIdentityPools/*}\022\317\001\n\034UndeleteWorkloadI" +
+      "dentityPool\0226.cbws.sts.v1alpha1.Undelete" +
+      "WorkloadIdentityPoolRequest\032\'.cbws.sts.v" +
+      "1alpha1.WorkloadIdentityPool\"N\332A\004name\202\323\344" +
+      "\223\002A\"</v1alpha1/{name=projects/*/workload" +
+      "IdentityPools/*}:undelete:\001*\022\344\001\n\035ListWor" +
+      "kloadIdentityProviders\0227.cbws.sts.v1alph" +
+      "a1.ListWorkloadIdentityProvidersRequest\032" +
+      "8.cbws.sts.v1alpha1.ListWorkloadIdentity" +
+      "ProvidersResponse\"P\332A\006parent\202\323\344\223\002A\022?/v1a" +
+      "lpha1/{parent=projects/*/workloadIdentit" +
+      "yPools/*}/providers\022\321\001\n\033GetWorkloadIdent" +
+      "ityProvider\0225.cbws.sts.v1alpha1.GetWorkl" +
+      "oadIdentityProviderRequest\032+.cbws.sts.v1" +
+      "alpha1.WorkloadIdentityProvider\"N\332A\004name" +
+      "\202\323\344\223\002A\022?/v1alpha1/{name=projects/*/workl" +
+      "oadIdentityPools/*/providers/*}\022\257\002\n\036Crea" +
+      "teWorkloadIdentityProvider\0228.cbws.sts.v1" +
+      "alpha1.CreateWorkloadIdentityProviderReq" +
+      "uest\032+.cbws.sts.v1alpha1.WorkloadIdentit" +
+      "yProvider\"\245\001\332A?parent,workload_identity_" +
+      "provider,workload_identity_provider_id\202\323" +
+      "\344\223\002]\"?/v1alpha1/{parent=projects/*/workl" +
+      "oadIdentityPools/*}/providers:\032workload_" +
+      "identity_provider\022\261\002\n\036UpdateWorkloadIden" +
+      "tityProvider\0228.cbws.sts.v1alpha1.UpdateW" +
+      "orkloadIdentityProviderRequest\032+.cbws.st" +
+      "s.v1alpha1.WorkloadIdentityProvider\"\247\001\332A" +
+      "&workload_identity_provider,update_mask\202" +
+      "\323\344\223\002x2Z/v1alpha1/{workload_identity_prov" +
+      "ider.name=projects/*/workloadIdentityPoo" +
+      "ls/*/providers/*}:\032workload_identity_pro" +
+      "vider\022\327\001\n\036DeleteWorkloadIdentityProvider" +
+      "\0228.cbws.sts.v1alpha1.DeleteWorkloadIdent" +
+      "ityProviderRequest\032+.cbws.sts.v1alpha1.W" +
+      "orkloadIdentityProvider\"N\332A\004name\202\323\344\223\002A*?" +
+      "/v1alpha1/{name=projects/*/workloadIdent" +
+      "ityPools/*/providers/*}\022\347\001\n UndeleteWork" +
+      "loadIdentityProvider\022:.cbws.sts.v1alpha1" +
+      ".UndeleteWorkloadIdentityProviderRequest" +
+      "\032+.cbws.sts.v1alpha1.WorkloadIdentityPro" +
+      "vider\"Z\332A\004name\202\323\344\223\002M\"H/v1alpha1/{name=pr" +
+      "ojects/*/workloadIdentityPools/*/provide" +
+      "rs/*}:undelete:\001*\032\021\312A\016sts.cbws.cloudB\237\001\n" +
+      "\033cloud.cbws.api.sts.v1alpha1B\032WorkloadId" +
+      "entityPoolsProtoP\001\242\002\003CSX\252\002\021Cbws.Sts.V1al" +
+      "pha1\312\002\021Cbws\\Sts\\V1alpha1\342\002\035Cbws\\Sts\\V1al" +
+      "pha1\\GPBMetadata\352\002\023Cbws::Sts::V1alpha1b\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          cloud.cbws.api.sts.v1alpha1.WorkloadIdentityPoolProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.api.ClientProto.getDescriptor(),
+          com.google.api.FieldBehaviorProto.getDescriptor(),
+          com.google.api.ResourceProto.getDescriptor(),
+          com.google.protobuf.FieldMaskProto.getDescriptor(),
         });
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsRequest_descriptor,
+        new java.lang.String[] { "Parent", "PageSize", "PageToken", "ShowDeleted", });
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityPoolsResponse_descriptor,
+        new java.lang.String[] { "WorkloadIdentityPools", "NextPageToken", });
+    internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityPoolRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityPoolRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityPoolRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityPoolRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityPoolRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityPoolRequest_descriptor,
+        new java.lang.String[] { "Parent", "WorkloadIdentityPool", "WorkloadIdentityPoolId", });
+    internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityPoolRequest_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityPoolRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityPoolRequest_descriptor,
+        new java.lang.String[] { "WorkloadIdentityPool", "UpdateMask", });
+    internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityPoolRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityPoolRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityPoolRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityPoolRequest_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityPoolRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityPoolRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersRequest_descriptor,
+        new java.lang.String[] { "Parent", "PageSize", "PageToken", "ShowDeleted", });
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersResponse_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_ListWorkloadIdentityProvidersResponse_descriptor,
+        new java.lang.String[] { "WorkloadIdentityProviders", "NextPageToken", });
+    internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityProviderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityProviderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_GetWorkloadIdentityProviderRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityProviderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityProviderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_CreateWorkloadIdentityProviderRequest_descriptor,
+        new java.lang.String[] { "Parent", "WorkloadIdentityProvider", "WorkloadIdentityProviderId", });
+    internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityProviderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(11);
+    internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityProviderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_UpdateWorkloadIdentityProviderRequest_descriptor,
+        new java.lang.String[] { "WorkloadIdentityProvider", "UpdateMask", });
+    internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityProviderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(12);
+    internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityProviderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_DeleteWorkloadIdentityProviderRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityProviderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityProviderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_sts_v1alpha1_UndeleteWorkloadIdentityProviderRequest_descriptor,
+        new java.lang.String[] { "Name", });
     descriptor.resolveAllFeaturesImmutable();
+    cloud.cbws.api.sts.v1alpha1.WorkloadIdentityPoolProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
+    com.google.api.ClientProto.getDescriptor();
+    com.google.api.FieldBehaviorProto.getDescriptor();
+    com.google.api.ResourceProto.getDescriptor();
+    com.google.protobuf.FieldMaskProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.ClientProto.defaultHost);
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
+    registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(com.google.api.ClientProto.methodSignature);
+    registry.add(com.google.api.ResourceProto.resourceReference);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)
