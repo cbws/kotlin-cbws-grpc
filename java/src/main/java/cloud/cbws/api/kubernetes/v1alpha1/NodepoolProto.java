@@ -40,11 +40,6 @@ public final class NodepoolProto {
   static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_cbws_kubernetes_v1alpha1_NodePool_NodeStatus_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cbws_kubernetes_v1alpha1_NodePool_ComputeAgent_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_cbws_kubernetes_v1alpha1_NodePool_ComputeAgent_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -57,7 +52,7 @@ public final class NodepoolProto {
       "\n\'cbws/kubernetes/v1alpha1/nodepool.prot" +
       "o\022\030cbws.kubernetes.v1alpha1\032\037google/api/" +
       "field_behavior.proto\032\031google/api/resourc" +
-      "e.proto\"\360\013\n\010NodePool\022\030\n\004name\030\001 \001(\tB\004\342A\001\005" +
+      "e.proto\"\337\t\n\010NodePool\022\030\n\004name\030\001 \001(\tB\004\342A\001\005" +
       "R\004name\022\034\n\006parent\030\002 \001(\tB\004\342A\001\003R\006parent\022J\n\014" +
       "machine_type\030\003 \001(\tB\'\342A\001\002\372A \n\036compute.cbw" +
       "s.cloud/MachineTypeR\013machineType\022#\n\nnode" +
@@ -82,25 +77,18 @@ public final class NodepoolProto {
       "pToDate\022#\n\007desired\030\004 \001(\005B\004\342A\001\003H\000R\007desire" +
       "d\210\001\001\022 \n\010draining\030\005 \001(\005B\004\342A\001\003R\010draining\022)" +
       "\n\rdrain_stalled\030\006 \001(\005B\004\342A\001\003R\014drainStalle" +
-      "dB\n\n\010_desired\032\216\002\n\014ComputeAgent\022\036\n\007enable" +
-      "d\030\001 \001(\010B\004\342A\001\001R\007enabled\022j\n\021disabled_featu" +
-      "res\030\002 \003(\01627.cbws.kubernetes.v1alpha1.Nod" +
-      "ePool.ComputeAgent.FeatureB\004\342A\001\001R\020disabl" +
-      "edFeatures\022\'\n\014machine_logs\030\003 \001(\010B\004\342A\001\001R\013" +
-      "machineLogs\"I\n\007Feature\022\027\n\023FEATURE_UNSPEC" +
-      "IFIED\020\000\022\020\n\014FEATURE_EXEC\020\001\022\023\n\017FEATURE_FOR" +
-      "WARD\020\002\"\205\001\n\005State\022\025\n\021STATE_UNSPECIFIED\020\000\022" +
-      "\026\n\022STATE_PROVISIONING\020\001\022\020\n\014STATE_ACTIVE\020" +
-      "\002\022\025\n\021STATE_RECONCILING\020\003\022\022\n\016STATE_DELETI" +
-      "NG\020\004\022\020\n\014STATE_FAILED\020\005:j\352Ag\n\027k8s.cbws.cl" +
-      "oud/NodePool\022Lprojects/{project}/regions" +
-      "/{region}/clusters/{cluster}/nodePools/{" +
-      "node_pool}B\265\001\n\"cloud.cbws.api.kubernetes" +
-      ".v1alpha1B\rNodepoolProtoP\001\242\002\003CKX\252\002\030Cbws." +
-      "Kubernetes.V1alpha1\312\002\030Cbws\\Kubernetes\\V1" +
-      "alpha1\342\002$Cbws\\Kubernetes\\V1alpha1\\GPBMet" +
-      "adata\352\002\032Cbws::Kubernetes::V1alpha1b\006prot" +
-      "o3"
+      "dB\n\n\010_desired\"\205\001\n\005State\022\025\n\021STATE_UNSPECI" +
+      "FIED\020\000\022\026\n\022STATE_PROVISIONING\020\001\022\020\n\014STATE_" +
+      "ACTIVE\020\002\022\025\n\021STATE_RECONCILING\020\003\022\022\n\016STATE" +
+      "_DELETING\020\004\022\020\n\014STATE_FAILED\020\005:j\352Ag\n\027k8s." +
+      "cbws.cloud/NodePool\022Lprojects/{project}/" +
+      "regions/{region}/clusters/{cluster}/node" +
+      "Pools/{node_pool}B\265\001\n\"cloud.cbws.api.kub" +
+      "ernetes.v1alpha1B\rNodepoolProtoP\001\242\002\003CKX\252" +
+      "\002\030Cbws.Kubernetes.V1alpha1\312\002\030Cbws\\Kubern" +
+      "etes\\V1alpha1\342\002$Cbws\\Kubernetes\\V1alpha1" +
+      "\\GPBMetadata\352\002\032Cbws::Kubernetes::V1alpha" +
+      "1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -126,12 +114,6 @@ public final class NodepoolProto {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_kubernetes_v1alpha1_NodePool_NodeStatus_descriptor,
         new java.lang.String[] { "Total", "Ready", "UpToDate", "Desired", "Draining", "DrainStalled", });
-    internal_static_cbws_kubernetes_v1alpha1_NodePool_ComputeAgent_descriptor =
-      internal_static_cbws_kubernetes_v1alpha1_NodePool_descriptor.getNestedTypes().get(2);
-    internal_static_cbws_kubernetes_v1alpha1_NodePool_ComputeAgent_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_cbws_kubernetes_v1alpha1_NodePool_ComputeAgent_descriptor,
-        new java.lang.String[] { "Enabled", "DisabledFeatures", "MachineLogs", });
     descriptor.resolveAllFeaturesImmutable();
     com.google.api.FieldBehaviorProto.getDescriptor();
     com.google.api.ResourceProto.getDescriptor();
