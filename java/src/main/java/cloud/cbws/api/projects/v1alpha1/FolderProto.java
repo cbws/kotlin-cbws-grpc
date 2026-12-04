@@ -25,6 +25,11 @@ public final class FolderProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_Folder_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_Folder_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,19 +40,48 @@ public final class FolderProto {
   static {
     java.lang.String[] descriptorData = {
       "\n#cbws/projects/v1alpha1/folder.proto\022\026c" +
-      "bws.projects.v1alpha1B\336\001\n cloud.cbws.api" +
-      ".projects.v1alpha1B\013FolderProtoP\001Z3githu" +
-      "b.com/cbws/go-cbws-grpc/cbws/projects/v1" +
-      "alpha1\242\002\003CPX\252\002\026Cbws.Projects.V1alpha1\312\002\026" +
-      "Cbws\\Projects\\V1alpha1\342\002\"Cbws\\Projects\\V" +
-      "1alpha1\\GPBMetadata\352\002\030Cbws::Projects::V1" +
-      "alpha1b\006proto3"
+      "bws.projects.v1alpha1\032\037google/api/field_" +
+      "behavior.proto\032\031google/api/resource.prot" +
+      "o\032\037google/protobuf/timestamp.proto\"\337\002\n\006F" +
+      "older\022\030\n\004name\030\001 \001(\tB\004\342A\001\003R\004name\022\035\n\006paren" +
+      "t\030\002 \001(\tB\005\342A\002\002\005R\006parent\022\'\n\014display_name\030\003" +
+      " \001(\tB\004\342A\001\002R\013displayName\022(\n\014organization\030" +
+      "\004 \001(\tB\004\342A\001\003R\014organization\022A\n\013create_time" +
+      "\030\005 \001(\0132\032.google.protobuf.TimestampB\004\342A\001\003" +
+      "R\ncreateTime\022A\n\013update_time\030\006 \001(\0132\032.goog" +
+      "le.protobuf.TimestampB\004\342A\001\003R\nupdateTime\022" +
+      "\022\n\004etag\030\007 \001(\tR\004etag:/\352A,\n\030projects.cbws." +
+      "xyz/Folder\022\020folders/{folder}B\336\001\n cloud.c" +
+      "bws.api.projects.v1alpha1B\013FolderProtoP\001" +
+      "Z3github.com/cbws/go-cbws-grpc/cbws/proj" +
+      "ects/v1alpha1\242\002\003CPX\252\002\026Cbws.Projects.V1al" +
+      "pha1\312\002\026Cbws\\Projects\\V1alpha1\342\002\"Cbws\\Pro" +
+      "jects\\V1alpha1\\GPBMetadata\352\002\030Cbws::Proje" +
+      "cts::V1alpha1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.api.FieldBehaviorProto.getDescriptor(),
+          com.google.api.ResourceProto.getDescriptor(),
+          com.google.protobuf.TimestampProto.getDescriptor(),
         });
+    internal_static_cbws_projects_v1alpha1_Folder_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_cbws_projects_v1alpha1_Folder_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_Folder_descriptor,
+        new java.lang.String[] { "Name", "Parent", "DisplayName", "Organization", "CreateTime", "UpdateTime", "Etag", });
     descriptor.resolveAllFeaturesImmutable();
+    com.google.api.FieldBehaviorProto.getDescriptor();
+    com.google.api.ResourceProto.getDescriptor();
+    com.google.protobuf.TimestampProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
+    registry.add(com.google.api.ResourceProto.resource);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)

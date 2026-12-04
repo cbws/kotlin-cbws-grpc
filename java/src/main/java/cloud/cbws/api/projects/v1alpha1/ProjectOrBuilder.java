@@ -94,4 +94,54 @@ public interface ProjectOrBuilder extends
    */
   com.google.protobuf.ByteString
       getUniqueIdBytes();
+
+  /**
+   * <pre>
+   * The direct parent of the project: its organization, in the form
+   * `organizations/{organization}`, or a folder in it, in the form
+   * `folders/{folder}`. `organization` stays the organization however deep
+   * the folder is. Change it with
+   * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+   * </pre>
+   *
+   * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+   * @return The parent.
+   */
+  java.lang.String getParent();
+  /**
+   * <pre>
+   * The direct parent of the project: its organization, in the form
+   * `organizations/{organization}`, or a folder in it, in the form
+   * `folders/{folder}`. `organization` stays the organization however deep
+   * the folder is. Change it with
+   * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+   * </pre>
+   *
+   * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+   * @return The bytes for parent.
+   */
+  com.google.protobuf.ByteString
+      getParentBytes();
+
+  /**
+   * <pre>
+   * A checksum of the project, for optimistic concurrency control on
+   * updates and moves.
+   * </pre>
+   *
+   * <code>string etag = 6 [json_name = "etag"];</code>
+   * @return The etag.
+   */
+  java.lang.String getEtag();
+  /**
+   * <pre>
+   * A checksum of the project, for optimistic concurrency control on
+   * updates and moves.
+   * </pre>
+   *
+   * <code>string etag = 6 [json_name = "etag"];</code>
+   * @return The bytes for etag.
+   */
+  com.google.protobuf.ByteString
+      getEtagBytes();
 }

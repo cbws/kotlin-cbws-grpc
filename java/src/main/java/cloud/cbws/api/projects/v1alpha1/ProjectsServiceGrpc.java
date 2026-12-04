@@ -170,6 +170,37 @@ public final class ProjectsServiceGrpc {
     return getDeleteProjectMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.projects.v1alpha1.MoveProjectRequest,
+      com.google.longrunning.Operation> getMoveProjectMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "MoveProject",
+      requestType = cloud.cbws.api.projects.v1alpha1.MoveProjectRequest.class,
+      responseType = com.google.longrunning.Operation.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<cloud.cbws.api.projects.v1alpha1.MoveProjectRequest,
+      com.google.longrunning.Operation> getMoveProjectMethod() {
+    io.grpc.MethodDescriptor<cloud.cbws.api.projects.v1alpha1.MoveProjectRequest, com.google.longrunning.Operation> getMoveProjectMethod;
+    if ((getMoveProjectMethod = ProjectsServiceGrpc.getMoveProjectMethod) == null) {
+      synchronized (ProjectsServiceGrpc.class) {
+        if ((getMoveProjectMethod = ProjectsServiceGrpc.getMoveProjectMethod) == null) {
+          ProjectsServiceGrpc.getMoveProjectMethod = getMoveProjectMethod =
+              io.grpc.MethodDescriptor.<cloud.cbws.api.projects.v1alpha1.MoveProjectRequest, com.google.longrunning.Operation>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MoveProject"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  cloud.cbws.api.projects.v1alpha1.MoveProjectRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.longrunning.Operation.getDefaultInstance()))
+              .setSchemaDescriptor(new ProjectsServiceMethodDescriptorSupplier("MoveProject"))
+              .build();
+        }
+      }
+    }
+    return getMoveProjectMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.iam.policy.v1alpha1.GetPolicyRequest,
       cloud.cbws.api.iam.policy.v1alpha1.Policy> getGetPolicyMethod;
 
@@ -331,8 +362,9 @@ public final class ProjectsServiceGrpc {
 
     /**
      * <pre>
-     * Creates a project in an organization and returns it. Requires
-     * `projects.cbws.xyz/Project/create` on the organization.
+     * Creates a project in an organization, directly or in one of its
+     * folders, and returns it. Requires `projects.cbws.xyz/Project/create` on
+     * the parent, so a grant on a folder is enough to create a project in it.
      * The new project's IAM policy has two bindings: the caller gets the
      * `roles/owner` role, and a CBWS support principal gets the
      * `roles/tech-support` role, so that CBWS support can help with the
@@ -348,7 +380,7 @@ public final class ProjectsServiceGrpc {
     /**
      * <pre>
      * Lists the projects the caller has `projects.cbws.xyz/Project/get` on,
-     * either on the project itself or on its organization.
+     * on the project itself, on its organization, or on a folder above it.
      * </pre>
      */
     default void listProjects(cloud.cbws.api.projects.v1alpha1.ListProjectsRequest request,
@@ -391,6 +423,20 @@ public final class ProjectsServiceGrpc {
     default void deleteProject(cloud.cbws.api.projects.v1alpha1.DeleteProjectRequest request,
         io.grpc.stub.StreamObserver<com.google.longrunning.Operation> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteProjectMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * Moves a project below another folder, or directly below its
+     * organization. The project stays in the same organization.
+     * Requires `projects.cbws.xyz/Project/move` on the project and
+     * `projects.cbws.xyz/Project/create` on the destination. Moving a project
+     * changes the policies it inherits, which is why both ends are checked.
+     * </pre>
+     */
+    default void moveProject(cloud.cbws.api.projects.v1alpha1.MoveProjectRequest request,
+        io.grpc.stub.StreamObserver<com.google.longrunning.Operation> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMoveProjectMethod(), responseObserver);
     }
 
     /**
@@ -470,8 +516,9 @@ public final class ProjectsServiceGrpc {
 
     /**
      * <pre>
-     * Creates a project in an organization and returns it. Requires
-     * `projects.cbws.xyz/Project/create` on the organization.
+     * Creates a project in an organization, directly or in one of its
+     * folders, and returns it. Requires `projects.cbws.xyz/Project/create` on
+     * the parent, so a grant on a folder is enough to create a project in it.
      * The new project's IAM policy has two bindings: the caller gets the
      * `roles/owner` role, and a CBWS support principal gets the
      * `roles/tech-support` role, so that CBWS support can help with the
@@ -488,7 +535,7 @@ public final class ProjectsServiceGrpc {
     /**
      * <pre>
      * Lists the projects the caller has `projects.cbws.xyz/Project/get` on,
-     * either on the project itself or on its organization.
+     * on the project itself, on its organization, or on a folder above it.
      * </pre>
      */
     public void listProjects(cloud.cbws.api.projects.v1alpha1.ListProjectsRequest request,
@@ -535,6 +582,21 @@ public final class ProjectsServiceGrpc {
         io.grpc.stub.StreamObserver<com.google.longrunning.Operation> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeleteProjectMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * Moves a project below another folder, or directly below its
+     * organization. The project stays in the same organization.
+     * Requires `projects.cbws.xyz/Project/move` on the project and
+     * `projects.cbws.xyz/Project/create` on the destination. Moving a project
+     * changes the policies it inherits, which is why both ends are checked.
+     * </pre>
+     */
+    public void moveProject(cloud.cbws.api.projects.v1alpha1.MoveProjectRequest request,
+        io.grpc.stub.StreamObserver<com.google.longrunning.Operation> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMoveProjectMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -603,8 +665,9 @@ public final class ProjectsServiceGrpc {
 
     /**
      * <pre>
-     * Creates a project in an organization and returns it. Requires
-     * `projects.cbws.xyz/Project/create` on the organization.
+     * Creates a project in an organization, directly or in one of its
+     * folders, and returns it. Requires `projects.cbws.xyz/Project/create` on
+     * the parent, so a grant on a folder is enough to create a project in it.
      * The new project's IAM policy has two bindings: the caller gets the
      * `roles/owner` role, and a CBWS support principal gets the
      * `roles/tech-support` role, so that CBWS support can help with the
@@ -620,7 +683,7 @@ public final class ProjectsServiceGrpc {
     /**
      * <pre>
      * Lists the projects the caller has `projects.cbws.xyz/Project/get` on,
-     * either on the project itself or on its organization.
+     * on the project itself, on its organization, or on a folder above it.
      * </pre>
      */
     public cloud.cbws.api.projects.v1alpha1.ListProjectsResponse listProjects(cloud.cbws.api.projects.v1alpha1.ListProjectsRequest request) throws io.grpc.StatusException {
@@ -663,6 +726,20 @@ public final class ProjectsServiceGrpc {
     public com.google.longrunning.Operation deleteProject(cloud.cbws.api.projects.v1alpha1.DeleteProjectRequest request) throws io.grpc.StatusException {
       return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
           getChannel(), getDeleteProjectMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Moves a project below another folder, or directly below its
+     * organization. The project stays in the same organization.
+     * Requires `projects.cbws.xyz/Project/move` on the project and
+     * `projects.cbws.xyz/Project/create` on the destination. Moving a project
+     * changes the policies it inherits, which is why both ends are checked.
+     * </pre>
+     */
+    public com.google.longrunning.Operation moveProject(cloud.cbws.api.projects.v1alpha1.MoveProjectRequest request) throws io.grpc.StatusException {
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+          getChannel(), getMoveProjectMethod(), getCallOptions(), request);
     }
 
     /**
@@ -728,8 +805,9 @@ public final class ProjectsServiceGrpc {
 
     /**
      * <pre>
-     * Creates a project in an organization and returns it. Requires
-     * `projects.cbws.xyz/Project/create` on the organization.
+     * Creates a project in an organization, directly or in one of its
+     * folders, and returns it. Requires `projects.cbws.xyz/Project/create` on
+     * the parent, so a grant on a folder is enough to create a project in it.
      * The new project's IAM policy has two bindings: the caller gets the
      * `roles/owner` role, and a CBWS support principal gets the
      * `roles/tech-support` role, so that CBWS support can help with the
@@ -745,7 +823,7 @@ public final class ProjectsServiceGrpc {
     /**
      * <pre>
      * Lists the projects the caller has `projects.cbws.xyz/Project/get` on,
-     * either on the project itself or on its organization.
+     * on the project itself, on its organization, or on a folder above it.
      * </pre>
      */
     public cloud.cbws.api.projects.v1alpha1.ListProjectsResponse listProjects(cloud.cbws.api.projects.v1alpha1.ListProjectsRequest request) {
@@ -788,6 +866,20 @@ public final class ProjectsServiceGrpc {
     public com.google.longrunning.Operation deleteProject(cloud.cbws.api.projects.v1alpha1.DeleteProjectRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeleteProjectMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Moves a project below another folder, or directly below its
+     * organization. The project stays in the same organization.
+     * Requires `projects.cbws.xyz/Project/move` on the project and
+     * `projects.cbws.xyz/Project/create` on the destination. Moving a project
+     * changes the policies it inherits, which is why both ends are checked.
+     * </pre>
+     */
+    public com.google.longrunning.Operation moveProject(cloud.cbws.api.projects.v1alpha1.MoveProjectRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMoveProjectMethod(), getCallOptions(), request);
     }
 
     /**
@@ -853,8 +945,9 @@ public final class ProjectsServiceGrpc {
 
     /**
      * <pre>
-     * Creates a project in an organization and returns it. Requires
-     * `projects.cbws.xyz/Project/create` on the organization.
+     * Creates a project in an organization, directly or in one of its
+     * folders, and returns it. Requires `projects.cbws.xyz/Project/create` on
+     * the parent, so a grant on a folder is enough to create a project in it.
      * The new project's IAM policy has two bindings: the caller gets the
      * `roles/owner` role, and a CBWS support principal gets the
      * `roles/tech-support` role, so that CBWS support can help with the
@@ -871,7 +964,7 @@ public final class ProjectsServiceGrpc {
     /**
      * <pre>
      * Lists the projects the caller has `projects.cbws.xyz/Project/get` on,
-     * either on the project itself or on its organization.
+     * on the project itself, on its organization, or on a folder above it.
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<cloud.cbws.api.projects.v1alpha1.ListProjectsResponse> listProjects(
@@ -918,6 +1011,21 @@ public final class ProjectsServiceGrpc {
         cloud.cbws.api.projects.v1alpha1.DeleteProjectRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeleteProjectMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * Moves a project below another folder, or directly below its
+     * organization. The project stays in the same organization.
+     * Requires `projects.cbws.xyz/Project/move` on the project and
+     * `projects.cbws.xyz/Project/create` on the destination. Moving a project
+     * changes the policies it inherits, which is why both ends are checked.
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.longrunning.Operation> moveProject(
+        cloud.cbws.api.projects.v1alpha1.MoveProjectRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMoveProjectMethod(), getCallOptions()), request);
     }
 
     /**
@@ -970,9 +1078,10 @@ public final class ProjectsServiceGrpc {
   private static final int METHODID_GET_PROJECT = 2;
   private static final int METHODID_UPDATE_PROJECT = 3;
   private static final int METHODID_DELETE_PROJECT = 4;
-  private static final int METHODID_GET_POLICY = 5;
-  private static final int METHODID_SET_POLICY = 6;
-  private static final int METHODID_TEST_PERMISSIONS = 7;
+  private static final int METHODID_MOVE_PROJECT = 5;
+  private static final int METHODID_GET_POLICY = 6;
+  private static final int METHODID_SET_POLICY = 7;
+  private static final int METHODID_TEST_PERMISSIONS = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1009,6 +1118,10 @@ public final class ProjectsServiceGrpc {
           break;
         case METHODID_DELETE_PROJECT:
           serviceImpl.deleteProject((cloud.cbws.api.projects.v1alpha1.DeleteProjectRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.longrunning.Operation>) responseObserver);
+          break;
+        case METHODID_MOVE_PROJECT:
+          serviceImpl.moveProject((cloud.cbws.api.projects.v1alpha1.MoveProjectRequest) request,
               (io.grpc.stub.StreamObserver<com.google.longrunning.Operation>) responseObserver);
           break;
         case METHODID_GET_POLICY:
@@ -1076,6 +1189,13 @@ public final class ProjectsServiceGrpc {
               cloud.cbws.api.projects.v1alpha1.DeleteProjectRequest,
               com.google.longrunning.Operation>(
                 service, METHODID_DELETE_PROJECT)))
+        .addMethod(
+          getMoveProjectMethod(),
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+            new MethodHandlers<
+              cloud.cbws.api.projects.v1alpha1.MoveProjectRequest,
+              com.google.longrunning.Operation>(
+                service, METHODID_MOVE_PROJECT)))
         .addMethod(
           getGetPolicyMethod(),
           io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1150,6 +1270,7 @@ public final class ProjectsServiceGrpc {
               .addMethod(getGetProjectMethod())
               .addMethod(getUpdateProjectMethod())
               .addMethod(getDeleteProjectMethod())
+              .addMethod(getMoveProjectMethod())
               .addMethod(getGetPolicyMethod())
               .addMethod(getSetPolicyMethod())
               .addMethod(getTestPermissionsMethod())

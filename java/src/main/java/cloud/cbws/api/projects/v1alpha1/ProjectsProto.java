@@ -60,6 +60,16 @@ public final class ProjectsProto {
   static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_cbws_projects_v1alpha1_DeleteProjectMetadata_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_MoveProjectRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_MoveProjectRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_MoveProjectMetadata_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_MoveProjectMetadata_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -79,68 +89,80 @@ public final class ProjectsProto {
       "proto\032\037google/api/field_behavior.proto\032\031" +
       "google/api/resource.proto\032#google/longru" +
       "nning/operations.proto\032 google/protobuf/" +
-      "field_mask.proto\"\273\001\n\024CreateProjectReques" +
-      "t\022H\n\006parent\030\001 \001(\tB0\342A\001\002\372A)\n\'organization" +
-      "s.cloudbear.nl/OrganizationR\006parent\022\030\n\004n" +
-      "ame\030\002 \001(\tB\004\342A\001\002R\004name\022?\n\007project\030\003 \001(\0132\037" +
-      ".cbws.projects.v1alpha1.ProjectB\004\342A\001\001R\007p" +
-      "roject\"]\n\023ListProjectsRequest\022!\n\tpage_si" +
-      "ze\030\002 \001(\005B\004\342A\001\001R\010pageSize\022#\n\npage_token\030\003" +
-      " \001(\tB\004\342A\001\001R\tpageToken\"{\n\024ListProjectsRes" +
-      "ponse\022;\n\010projects\030\001 \003(\0132\037.cbws.projects." +
-      "v1alpha1.ProjectR\010projects\022&\n\017next_page_" +
-      "token\030\002 \001(\tR\rnextPageToken\"K\n\021GetProject" +
-      "Request\0226\n\004name\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects" +
-      ".cbws.xyz/ProjectR\004name\"\232\001\n\024UpdateProjec" +
-      "tRequest\022?\n\007project\030\001 \001(\0132\037.cbws.project" +
-      "s.v1alpha1.ProjectB\004\342A\001\002R\007project\022A\n\013upd" +
-      "ate_mask\030\002 \001(\0132\032.google.protobuf.FieldMa" +
-      "skB\004\342A\001\002R\nupdateMask\"N\n\024DeleteProjectReq" +
-      "uest\0226\n\004name\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cb" +
-      "ws.xyz/ProjectR\004name\"\027\n\025DeleteProjectMet" +
-      "adata2\244\013\n\017ProjectsService\022\222\001\n\rCreateProj" +
-      "ect\022,.cbws.projects.v1alpha1.CreateProje" +
-      "ctRequest\032\037.cbws.projects.v1alpha1.Proje" +
-      "ct\"2\202\263\033\007Project\212\263\033\006create\202\323\344\223\002\027\"\022/v1alph" +
-      "a1/projects:\001*\022\205\001\n\014ListProjects\022+.cbws.p" +
-      "rojects.v1alpha1.ListProjectsRequest\032,.c" +
-      "bws.projects.v1alpha1.ListProjectsRespon" +
-      "se\"\032\202\323\344\223\002\024\022\022/v1alpha1/projects\022\226\001\n\nGetPr" +
-      "oject\022).cbws.projects.v1alpha1.GetProjec" +
-      "tRequest\032\037.cbws.projects.v1alpha1.Projec" +
-      "t\"<\332A\004name\202\263\033\007Project\212\263\033\003get\202\323\344\223\002\035\022\033/v1a" +
-      "lpha1/{name=projects/*}\022\243\001\n\rUpdateProjec" +
-      "t\022,.cbws.projects.v1alpha1.UpdateProject" +
-      "Request\032\037.cbws.projects.v1alpha1.Project" +
-      "\"C\202\263\033\007Project\212\263\033\006update\202\323\344\223\002(\"#/v1alpha1" +
-      "/{project.name=projects/*}:\001*\022\346\001\n\rDelete" +
-      "Project\022,.cbws.projects.v1alpha1.DeleteP" +
-      "rojectRequest\032\035.google.longrunning.Opera" +
-      "tion\"\207\001\312AE\n\025google.protobuf.Empty\022,cbws." +
-      "projects.v1alpha1.DeleteProjectMetadata\332" +
-      "A\004name\202\263\033\007Project\212\263\033\006delete\202\323\344\223\002\035*\033/v1al" +
-      "pha1/{name=projects/*}\022\247\001\n\tGetPolicy\022*.c" +
-      "bws.iam.policy.v1alpha1.GetPolicyRequest" +
-      "\032 .cbws.iam.policy.v1alpha1.Policy\"L\332A\010r" +
-      "esource\202\263\033\007Project\212\263\033\014getIAMPolicy\202\323\344\223\002 " +
-      "\"\036/v1alpha1/{resource}:getPolicy\022\261\001\n\tSet" +
-      "Policy\022*.cbws.iam.policy.v1alpha1.SetPol" +
-      "icyRequest\032 .cbws.iam.policy.v1alpha1.Po" +
-      "licy\"V\332A\017resource,policy\202\263\033\007Project\212\263\033\014s" +
-      "etIAMPolicy\202\323\344\223\002#\"\036/v1alpha1/{resource}:" +
-      "setPolicy:\001*\022\276\001\n\017TestPermissions\0220.cbws." +
-      "iam.policy.v1alpha1.TestPermissionsReque" +
-      "st\0321.cbws.iam.policy.v1alpha1.TestPermis" +
-      "sionsResponse\"F\332A\024resource,permissions\202\323" +
-      "\344\223\002)\"$/v1alpha1/{resource}:testPermissio" +
-      "ns:\001*\032-\312A\023projects.cbws.cloud\372\262\033\023\n\021proje" +
-      "cts.cbws.xyzB\340\001\n cloud.cbws.api.projects" +
-      ".v1alpha1B\rProjectsProtoP\001Z3github.com/c" +
-      "bws/go-cbws-grpc/cbws/projects/v1alpha1\242" +
-      "\002\003CPX\252\002\026Cbws.Projects.V1alpha1\312\002\026Cbws\\Pr" +
-      "ojects\\V1alpha1\342\002\"Cbws\\Projects\\V1alpha1" +
-      "\\GPBMetadata\352\002\030Cbws::Projects::V1alpha1b" +
-      "\006proto3"
+      "field_mask.proto\"\217\001\n\024CreateProjectReques" +
+      "t\022\034\n\006parent\030\001 \001(\tB\004\342A\001\002R\006parent\022\030\n\004name\030" +
+      "\002 \001(\tB\004\342A\001\002R\004name\022?\n\007project\030\003 \001(\0132\037.cbw" +
+      "s.projects.v1alpha1.ProjectB\004\342A\001\001R\007proje" +
+      "ct\"]\n\023ListProjectsRequest\022!\n\tpage_size\030\002" +
+      " \001(\005B\004\342A\001\001R\010pageSize\022#\n\npage_token\030\003 \001(\t" +
+      "B\004\342A\001\001R\tpageToken\"{\n\024ListProjectsRespons" +
+      "e\022;\n\010projects\030\001 \003(\0132\037.cbws.projects.v1al" +
+      "pha1.ProjectR\010projects\022&\n\017next_page_toke" +
+      "n\030\002 \001(\tR\rnextPageToken\"K\n\021GetProjectRequ" +
+      "est\0226\n\004name\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbw" +
+      "s.xyz/ProjectR\004name\"\232\001\n\024UpdateProjectReq" +
+      "uest\022?\n\007project\030\001 \001(\0132\037.cbws.projects.v1" +
+      "alpha1.ProjectB\004\342A\001\002R\007project\022A\n\013update_" +
+      "mask\030\002 \001(\0132\032.google.protobuf.FieldMaskB\004" +
+      "\342A\001\002R\nupdateMask\"N\n\024DeleteProjectRequest" +
+      "\0226\n\004name\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws.x" +
+      "yz/ProjectR\004name\"\027\n\025DeleteProjectMetadat" +
+      "a\"\233\001\n\022MoveProjectRequest\0226\n\004name\030\001 \001(\tB\"" +
+      "\342A\001\002\372A\033\n\031projects.cbws.xyz/ProjectR\004name" +
+      "\0223\n\022destination_parent\030\002 \001(\tB\004\342A\001\002R\021dest" +
+      "inationParent\022\030\n\004etag\030\003 \001(\tB\004\342A\001\001R\004etag\"" +
+      "i\n\023MoveProjectMetadata\022#\n\rsource_parent\030" +
+      "\001 \001(\tR\014sourceParent\022-\n\022destination_paren" +
+      "t\030\002 \001(\tR\021destinationParent2\251\r\n\017ProjectsS" +
+      "ervice\022\222\001\n\rCreateProject\022,.cbws.projects" +
+      ".v1alpha1.CreateProjectRequest\032\037.cbws.pr" +
+      "ojects.v1alpha1.Project\"2\202\263\033\007Project\212\263\033\006" +
+      "create\202\323\344\223\002\027\"\022/v1alpha1/projects:\001*\022\205\001\n\014" +
+      "ListProjects\022+.cbws.projects.v1alpha1.Li" +
+      "stProjectsRequest\032,.cbws.projects.v1alph" +
+      "a1.ListProjectsResponse\"\032\202\323\344\223\002\024\022\022/v1alph" +
+      "a1/projects\022\226\001\n\nGetProject\022).cbws.projec" +
+      "ts.v1alpha1.GetProjectRequest\032\037.cbws.pro" +
+      "jects.v1alpha1.Project\"<\332A\004name\202\263\033\007Proje" +
+      "ct\212\263\033\003get\202\323\344\223\002\035\022\033/v1alpha1/{name=project" +
+      "s/*}\022\243\001\n\rUpdateProject\022,.cbws.projects.v" +
+      "1alpha1.UpdateProjectRequest\032\037.cbws.proj" +
+      "ects.v1alpha1.Project\"C\202\263\033\007Project\212\263\033\006up" +
+      "date\202\323\344\223\002(\"#/v1alpha1/{project.name=proj" +
+      "ects/*}:\001*\022\346\001\n\rDeleteProject\022,.cbws.proj" +
+      "ects.v1alpha1.DeleteProjectRequest\032\035.goo" +
+      "gle.longrunning.Operation\"\207\001\312AE\n\025google." +
+      "protobuf.Empty\022,cbws.projects.v1alpha1.D" +
+      "eleteProjectMetadata\332A\004name\202\263\033\007Project\212\263" +
+      "\033\006delete\202\323\344\223\002\035*\033/v1alpha1/{name=projects" +
+      "/*}\022\202\002\n\013MoveProject\022*.cbws.projects.v1al" +
+      "pha1.MoveProjectRequest\032\035.google.longrun" +
+      "ning.Operation\"\247\001\312AL\n\036cbws.projects.v1al" +
+      "pha1.Project\022*cbws.projects.v1alpha1.Mov" +
+      "eProjectMetadata\332A\027name,destination_pare" +
+      "nt\202\263\033\007Project\212\263\033\004move\202\323\344\223\002%\" /v1alpha1/{" +
+      "name=projects/*}:move:\001*\022\247\001\n\tGetPolicy\022*" +
+      ".cbws.iam.policy.v1alpha1.GetPolicyReque" +
+      "st\032 .cbws.iam.policy.v1alpha1.Policy\"L\332A" +
+      "\010resource\202\263\033\007Project\212\263\033\014getIAMPolicy\202\323\344\223" +
+      "\002 \"\036/v1alpha1/{resource}:getPolicy\022\261\001\n\tS" +
+      "etPolicy\022*.cbws.iam.policy.v1alpha1.SetP" +
+      "olicyRequest\032 .cbws.iam.policy.v1alpha1." +
+      "Policy\"V\332A\017resource,policy\202\263\033\007Project\212\263\033" +
+      "\014setIAMPolicy\202\323\344\223\002#\"\036/v1alpha1/{resource" +
+      "}:setPolicy:\001*\022\276\001\n\017TestPermissions\0220.cbw" +
+      "s.iam.policy.v1alpha1.TestPermissionsReq" +
+      "uest\0321.cbws.iam.policy.v1alpha1.TestPerm" +
+      "issionsResponse\"F\332A\024resource,permissions" +
+      "\202\323\344\223\002)\"$/v1alpha1/{resource}:testPermiss" +
+      "ions:\001*\032-\312A\023projects.cbws.cloud\372\262\033\023\n\021pro" +
+      "jects.cbws.xyzB\340\001\n cloud.cbws.api.projec" +
+      "ts.v1alpha1B\rProjectsProtoP\001Z3github.com" +
+      "/cbws/go-cbws-grpc/cbws/projects/v1alpha" +
+      "1\242\002\003CPX\252\002\026Cbws.Projects.V1alpha1\312\002\026Cbws\\" +
+      "Projects\\V1alpha1\342\002\"Cbws\\Projects\\V1alph" +
+      "a1\\GPBMetadata\352\002\030Cbws::Projects::V1alpha" +
+      "1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -198,6 +220,18 @@ public final class ProjectsProto {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_projects_v1alpha1_DeleteProjectMetadata_descriptor,
         new java.lang.String[] { });
+    internal_static_cbws_projects_v1alpha1_MoveProjectRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_cbws_projects_v1alpha1_MoveProjectRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_MoveProjectRequest_descriptor,
+        new java.lang.String[] { "Name", "DestinationParent", "Etag", });
+    internal_static_cbws_projects_v1alpha1_MoveProjectMetadata_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_cbws_projects_v1alpha1_MoveProjectMetadata_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_MoveProjectMetadata_descriptor,
+        new java.lang.String[] { "SourceParent", "DestinationParent", });
     descriptor.resolveAllFeaturesImmutable();
     cloud.cbws.api.iam.options.v1alpha1.OptionsProto.getDescriptor();
     cloud.cbws.api.iam.policy.v1alpha1.PolicyProto.getDescriptor();

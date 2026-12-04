@@ -143,6 +143,68 @@ public object ProjectKt {
     public fun clearUniqueId() {
       _builder.clearUniqueId()
     }
+
+    /**
+     * ```
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * ```
+     *
+     * `string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];`
+     */
+    public var parent: kotlin.String
+      @kotlin.jvm.JvmName("getParent")
+        get() = _builder.parent
+      @kotlin.jvm.JvmName("setParent")
+        set(value) {
+        _builder.parent = value
+      }
+    /**
+     * <pre>
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * </pre>
+     *
+     * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+     * @return This builder for chaining.
+     */
+    public fun clearParent() {
+      _builder.clearParent()
+    }
+
+    /**
+     * ```
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * ```
+     *
+     * `string etag = 6 [json_name = "etag"];`
+     */
+    public var etag: kotlin.String
+      @kotlin.jvm.JvmName("getEtag")
+        get() = _builder.etag
+      @kotlin.jvm.JvmName("setEtag")
+        set(value) {
+        _builder.etag = value
+      }
+    /**
+     * <pre>
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * </pre>
+     *
+     * <code>string etag = 6 [json_name = "etag"];</code>
+     * @return This builder for chaining.
+     */
+    public fun clearEtag() {
+      _builder.clearEtag()
+    }
   }
 }
 @kotlin.jvm.JvmSynthetic

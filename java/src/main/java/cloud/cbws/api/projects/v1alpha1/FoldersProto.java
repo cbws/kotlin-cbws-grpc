@@ -25,6 +25,51 @@ public final class FoldersProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_CreateFolderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_CreateFolderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_ListFoldersRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_ListFoldersRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_ListFoldersResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_ListFoldersResponse_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_GetFolderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_GetFolderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_UpdateFolderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_UpdateFolderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_MoveFolderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_MoveFolderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_MoveFolderMetadata_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_MoveFolderMetadata_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_DeleteFolderRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_DeleteFolderRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_projects_v1alpha1_DeleteFolderMetadata_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_projects_v1alpha1_DeleteFolderMetadata_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,19 +80,183 @@ public final class FoldersProto {
   static {
     java.lang.String[] descriptorData = {
       "\n$cbws/projects/v1alpha1/folders.proto\022\026" +
-      "cbws.projects.v1alpha1B\337\001\n cloud.cbws.ap" +
-      "i.projects.v1alpha1B\014FoldersProtoP\001Z3git" +
-      "hub.com/cbws/go-cbws-grpc/cbws/projects/" +
-      "v1alpha1\242\002\003CPX\252\002\026Cbws.Projects.V1alpha1\312" +
-      "\002\026Cbws\\Projects\\V1alpha1\342\002\"Cbws\\Projects" +
-      "\\V1alpha1\\GPBMetadata\352\002\030Cbws::Projects::" +
-      "V1alpha1b\006proto3"
+      "cbws.projects.v1alpha1\032\'cbws/iam/options" +
+      "/v1alpha1/options.proto\032%cbws/iam/policy" +
+      "/v1alpha1/policy.proto\032/cbws/iam/policy/" +
+      "v1alpha1/request_response.proto\032#cbws/pr" +
+      "ojects/v1alpha1/folder.proto\032\034google/api" +
+      "/annotations.proto\032\027google/api/client.pr" +
+      "oto\032\037google/api/field_behavior.proto\032\031go" +
+      "ogle/api/resource.proto\032#google/longrunn" +
+      "ing/operations.proto\032 google/protobuf/fi" +
+      "eld_mask.proto\"S\n\023CreateFolderRequest\022<\n" +
+      "\006folder\030\001 \001(\0132\036.cbws.projects.v1alpha1.F" +
+      "olderB\004\342A\001\002R\006folder\"z\n\022ListFoldersReques" +
+      "t\022\034\n\006parent\030\001 \001(\tB\004\342A\001\002R\006parent\022!\n\tpage_" +
+      "size\030\002 \001(\005B\004\342A\001\001R\010pageSize\022#\n\npage_token" +
+      "\030\003 \001(\tB\004\342A\001\001R\tpageToken\"w\n\023ListFoldersRe" +
+      "sponse\0228\n\007folders\030\001 \003(\0132\036.cbws.projects." +
+      "v1alpha1.FolderR\007folders\022&\n\017next_page_to" +
+      "ken\030\002 \001(\tR\rnextPageToken\"I\n\020GetFolderReq" +
+      "uest\0225\n\004name\030\001 \001(\tB!\342A\001\002\372A\032\n\030projects.cb" +
+      "ws.xyz/FolderR\004name\"\226\001\n\023UpdateFolderRequ" +
+      "est\022<\n\006folder\030\001 \001(\0132\036.cbws.projects.v1al" +
+      "pha1.FolderB\004\342A\001\002R\006folder\022A\n\013update_mask" +
+      "\030\002 \001(\0132\032.google.protobuf.FieldMaskB\004\342A\001\002" +
+      "R\nupdateMask\"\231\001\n\021MoveFolderRequest\0225\n\004na" +
+      "me\030\001 \001(\tB!\342A\001\002\372A\032\n\030projects.cbws.xyz/Fol" +
+      "derR\004name\0223\n\022destination_parent\030\002 \001(\tB\004\342" +
+      "A\001\002R\021destinationParent\022\030\n\004etag\030\003 \001(\tB\004\342A" +
+      "\001\001R\004etag\"h\n\022MoveFolderMetadata\022#\n\rsource" +
+      "_parent\030\001 \001(\tR\014sourceParent\022-\n\022destinati" +
+      "on_parent\030\002 \001(\tR\021destinationParent\"f\n\023De" +
+      "leteFolderRequest\0225\n\004name\030\001 \001(\tB!\342A\001\002\372A\032" +
+      "\n\030projects.cbws.xyz/FolderR\004name\022\030\n\004etag" +
+      "\030\002 \001(\tB\004\342A\001\001R\004etag\"\026\n\024DeleteFolderMetada" +
+      "ta2\350\r\n\016FoldersService\022\233\001\n\014CreateFolder\022+" +
+      ".cbws.projects.v1alpha1.CreateFolderRequ" +
+      "est\032\036.cbws.projects.v1alpha1.Folder\">\332A\006" +
+      "folder\202\263\033\006Folder\212\263\033\006create\202\323\344\223\002\033\"\021/v1alp" +
+      "ha1/folders:\006folder\022\234\001\n\013ListFolders\022*.cb" +
+      "ws.projects.v1alpha1.ListFoldersRequest\032" +
+      "+.cbws.projects.v1alpha1.ListFoldersResp" +
+      "onse\"4\332A\006parent\202\263\033\006Folder\212\263\033\004list\202\323\344\223\002\023\022" +
+      "\021/v1alpha1/folders\022\221\001\n\tGetFolder\022(.cbws." +
+      "projects.v1alpha1.GetFolderRequest\032\036.cbw" +
+      "s.projects.v1alpha1.Folder\":\332A\004name\202\263\033\006F" +
+      "older\212\263\033\003get\202\323\344\223\002\034\022\032/v1alpha1/{name=fold" +
+      "ers/*}\022\267\001\n\014UpdateFolder\022+.cbws.projects." +
+      "v1alpha1.UpdateFolderRequest\032\036.cbws.proj" +
+      "ects.v1alpha1.Folder\"Z\332A\022folder,update_m" +
+      "ask\202\263\033\006Folder\212\263\033\006update\202\323\344\223\002+2!/v1alpha1" +
+      "/{folder.name=folders/*}:\006folder\022\374\001\n\nMov" +
+      "eFolder\022).cbws.projects.v1alpha1.MoveFol" +
+      "derRequest\032\035.google.longrunning.Operatio" +
+      "n\"\243\001\312AJ\n\035cbws.projects.v1alpha1.Folder\022)" +
+      "cbws.projects.v1alpha1.MoveFolderMetadat" +
+      "a\332A\027name,destination_parent\202\263\033\006Folder\212\263\033" +
+      "\004move\202\323\344\223\002$\"\037/v1alpha1/{name=folders/*}:" +
+      "move:\001*\022\341\001\n\014DeleteFolder\022+.cbws.projects" +
+      ".v1alpha1.DeleteFolderRequest\032\035.google.l" +
+      "ongrunning.Operation\"\204\001\312AD\n\025google.proto" +
+      "buf.Empty\022+cbws.projects.v1alpha1.Delete" +
+      "FolderMetadata\332A\004name\202\263\033\006Folder\212\263\033\006delet" +
+      "e\202\323\344\223\002\034*\032/v1alpha1/{name=folders/*}\022\260\001\n\t" +
+      "GetPolicy\022*.cbws.iam.policy.v1alpha1.Get" +
+      "PolicyRequest\032 .cbws.iam.policy.v1alpha1" +
+      ".Policy\"U\332A\010resource\202\263\033\006Folder\212\263\033\014getIAM" +
+      "Policy\202\323\344\223\002*\"(/v1alpha1/{resource=folder" +
+      "s/*}:getPolicy\022\272\001\n\tSetPolicy\022*.cbws.iam." +
+      "policy.v1alpha1.SetPolicyRequest\032 .cbws." +
+      "iam.policy.v1alpha1.Policy\"_\332A\017resource," +
+      "policy\202\263\033\006Folder\212\263\033\014setIAMPolicy\202\323\344\223\002-\"(" +
+      "/v1alpha1/{resource=folders/*}:setPolicy" +
+      ":\001*\022\310\001\n\017TestPermissions\0220.cbws.iam.polic" +
+      "y.v1alpha1.TestPermissionsRequest\0321.cbws" +
+      ".iam.policy.v1alpha1.TestPermissionsResp" +
+      "onse\"P\332A\024resource,permissions\202\323\344\223\0023\"./v1" +
+      "alpha1/{resource=folders/*}:testPermissi" +
+      "ons:\001*\032-\312A\023projects.cbws.cloud\372\262\033\023\n\021proj" +
+      "ects.cbws.xyzB\337\001\n cloud.cbws.api.project" +
+      "s.v1alpha1B\014FoldersProtoP\001Z3github.com/c" +
+      "bws/go-cbws-grpc/cbws/projects/v1alpha1\242" +
+      "\002\003CPX\252\002\026Cbws.Projects.V1alpha1\312\002\026Cbws\\Pr" +
+      "ojects\\V1alpha1\342\002\"Cbws\\Projects\\V1alpha1" +
+      "\\GPBMetadata\352\002\030Cbws::Projects::V1alpha1b" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          cloud.cbws.api.iam.options.v1alpha1.OptionsProto.getDescriptor(),
+          cloud.cbws.api.iam.policy.v1alpha1.PolicyProto.getDescriptor(),
+          cloud.cbws.api.iam.policy.v1alpha1.RequestResponseProto.getDescriptor(),
+          cloud.cbws.api.projects.v1alpha1.FolderProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.api.ClientProto.getDescriptor(),
+          com.google.api.FieldBehaviorProto.getDescriptor(),
+          com.google.api.ResourceProto.getDescriptor(),
+          com.google.longrunning.OperationsProto.getDescriptor(),
+          com.google.protobuf.FieldMaskProto.getDescriptor(),
         });
+    internal_static_cbws_projects_v1alpha1_CreateFolderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_cbws_projects_v1alpha1_CreateFolderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_CreateFolderRequest_descriptor,
+        new java.lang.String[] { "Folder", });
+    internal_static_cbws_projects_v1alpha1_ListFoldersRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_cbws_projects_v1alpha1_ListFoldersRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_ListFoldersRequest_descriptor,
+        new java.lang.String[] { "Parent", "PageSize", "PageToken", });
+    internal_static_cbws_projects_v1alpha1_ListFoldersResponse_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_cbws_projects_v1alpha1_ListFoldersResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_ListFoldersResponse_descriptor,
+        new java.lang.String[] { "Folders", "NextPageToken", });
+    internal_static_cbws_projects_v1alpha1_GetFolderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_cbws_projects_v1alpha1_GetFolderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_GetFolderRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_projects_v1alpha1_UpdateFolderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_cbws_projects_v1alpha1_UpdateFolderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_UpdateFolderRequest_descriptor,
+        new java.lang.String[] { "Folder", "UpdateMask", });
+    internal_static_cbws_projects_v1alpha1_MoveFolderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_cbws_projects_v1alpha1_MoveFolderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_MoveFolderRequest_descriptor,
+        new java.lang.String[] { "Name", "DestinationParent", "Etag", });
+    internal_static_cbws_projects_v1alpha1_MoveFolderMetadata_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_cbws_projects_v1alpha1_MoveFolderMetadata_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_MoveFolderMetadata_descriptor,
+        new java.lang.String[] { "SourceParent", "DestinationParent", });
+    internal_static_cbws_projects_v1alpha1_DeleteFolderRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_cbws_projects_v1alpha1_DeleteFolderRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_DeleteFolderRequest_descriptor,
+        new java.lang.String[] { "Name", "Etag", });
+    internal_static_cbws_projects_v1alpha1_DeleteFolderMetadata_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_cbws_projects_v1alpha1_DeleteFolderMetadata_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_projects_v1alpha1_DeleteFolderMetadata_descriptor,
+        new java.lang.String[] { });
     descriptor.resolveAllFeaturesImmutable();
+    cloud.cbws.api.iam.options.v1alpha1.OptionsProto.getDescriptor();
+    cloud.cbws.api.iam.policy.v1alpha1.PolicyProto.getDescriptor();
+    cloud.cbws.api.iam.policy.v1alpha1.RequestResponseProto.getDescriptor();
+    cloud.cbws.api.projects.v1alpha1.FolderProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
+    com.google.api.ClientProto.getDescriptor();
+    com.google.api.FieldBehaviorProto.getDescriptor();
+    com.google.api.ResourceProto.getDescriptor();
+    com.google.longrunning.OperationsProto.getDescriptor();
+    com.google.protobuf.FieldMaskProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(cloud.cbws.api.iam.options.v1alpha1.OptionsProto.action);
+    registry.add(cloud.cbws.api.iam.options.v1alpha1.OptionsProto.resourceType);
+    registry.add(cloud.cbws.api.iam.options.v1alpha1.OptionsProto.service);
+    registry.add(com.google.api.ClientProto.defaultHost);
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
+    registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(com.google.api.ClientProto.methodSignature);
+    registry.add(com.google.api.ResourceProto.resourceReference);
+    registry.add(com.google.longrunning.OperationsProto.operationInfo);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)

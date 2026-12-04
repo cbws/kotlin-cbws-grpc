@@ -11,23 +11,29 @@ public interface CreateProjectRequestOrBuilder extends
 
   /**
    * <pre>
-   * Required. The organization to create the project in, as a full resource
-   * name in the form
-   * `//organizations.cloudbear.nl/organizations/{organization}`.
+   * Required. Where to create the project: an organization, as a full
+   * resource name in the form
+   * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+   * in it, in the form `folders/{folder}` or
+   * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+   * fails with NOT_FOUND.
    * </pre>
    *
-   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
    * @return The parent.
    */
   java.lang.String getParent();
   /**
    * <pre>
-   * Required. The organization to create the project in, as a full resource
-   * name in the form
-   * `//organizations.cloudbear.nl/organizations/{organization}`.
+   * Required. Where to create the project: an organization, as a full
+   * resource name in the form
+   * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+   * in it, in the form `folders/{folder}` or
+   * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+   * fails with NOT_FOUND.
    * </pre>
    *
-   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
    * @return The bytes for parent.
    */
   com.google.protobuf.ByteString

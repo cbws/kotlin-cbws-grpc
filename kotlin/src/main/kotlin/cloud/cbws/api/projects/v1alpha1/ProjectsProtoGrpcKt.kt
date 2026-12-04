@@ -58,6 +58,10 @@ public object ProjectsServiceGrpcKt {
     @JvmStatic
     get() = ProjectsServiceGrpc.getDeleteProjectMethod()
 
+  public val moveProjectMethod: MethodDescriptor<MoveProjectRequest, Operation>
+    @JvmStatic
+    get() = ProjectsServiceGrpc.getMoveProjectMethod()
+
   public val getPolicyMethod: MethodDescriptor<GetPolicyRequest, Policy>
     @JvmStatic
     get() = ProjectsServiceGrpc.getGetPolicyMethod()
@@ -193,6 +197,26 @@ public object ProjectsServiceGrpcKt {
      *
      * @return The single response from the server.
      */
+    public suspend fun moveProject(request: MoveProjectRequest, headers: Metadata = Metadata()): Operation = unaryRpc(
+      channel,
+      ProjectsServiceGrpc.getMoveProjectMethod(),
+      request,
+      callOptions,
+      headers
+    )
+
+    /**
+     * Executes this RPC and returns the response message, suspending until the RPC completes
+     * with [`Status.OK`][io.grpc.Status].  If the RPC completes with another status, a corresponding
+     * [StatusException] is thrown.  If this coroutine is cancelled, the RPC is also cancelled
+     * with the corresponding exception as a cause.
+     *
+     * @param request The request message to send to the server.
+     *
+     * @param headers Metadata to attach to the request.  Most users will not need this.
+     *
+     * @return The single response from the server.
+     */
     public suspend fun getPolicy(request: GetPolicyRequest, headers: Metadata = Metadata()): Policy = unaryRpc(
       channel,
       ProjectsServiceGrpc.getGetPolicyMethod(),
@@ -309,6 +333,18 @@ public object ProjectsServiceGrpcKt {
     public open suspend fun deleteProject(request: DeleteProjectRequest): Operation = throw StatusException(UNIMPLEMENTED.withDescription("Method cbws.projects.v1alpha1.ProjectsService.DeleteProject is unimplemented"))
 
     /**
+     * Returns the response to an RPC for cbws.projects.v1alpha1.ProjectsService.MoveProject.
+     *
+     * If this method fails with a [StatusException], the RPC will fail with the corresponding
+     * [io.grpc.Status].  If this method fails with a [java.util.concurrent.CancellationException], the RPC will fail
+     * with status `Status.CANCELLED`.  If this method fails for any other reason, the RPC will
+     * fail with `Status.UNKNOWN` with the exception as a cause.
+     *
+     * @param request The request from the client.
+     */
+    public open suspend fun moveProject(request: MoveProjectRequest): Operation = throw StatusException(UNIMPLEMENTED.withDescription("Method cbws.projects.v1alpha1.ProjectsService.MoveProject is unimplemented"))
+
+    /**
      * Returns the response to an RPC for cbws.projects.v1alpha1.ProjectsService.GetPolicy.
      *
      * If this method fails with a [StatusException], the RPC will fail with the corresponding
@@ -369,6 +405,11 @@ public object ProjectsServiceGrpcKt {
       context = this.context,
       descriptor = ProjectsServiceGrpc.getDeleteProjectMethod(),
       implementation = ::deleteProject
+    ))
+      .addMethod(unaryServerMethodDefinition(
+      context = this.context,
+      descriptor = ProjectsServiceGrpc.getMoveProjectMethod(),
+      implementation = ::moveProject
     ))
       .addMethod(unaryServerMethodDefinition(
       context = this.context,

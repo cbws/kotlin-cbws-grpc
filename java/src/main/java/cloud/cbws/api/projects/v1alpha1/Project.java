@@ -37,6 +37,8 @@ private static final long serialVersionUID = 0L;
     displayName_ = "";
     organization_ = "";
     uniqueId_ = "";
+    parent_ = "";
+    etag_ = "";
   }
 
   public static final com.google.protobuf.Descriptors.Descriptor
@@ -246,6 +248,110 @@ private static final long serialVersionUID = 0L;
     }
   }
 
+  public static final int PARENT_FIELD_NUMBER = 5;
+  @SuppressWarnings("serial")
+  private volatile java.lang.Object parent_ = "";
+  /**
+   * <pre>
+   * The direct parent of the project: its organization, in the form
+   * `organizations/{organization}`, or a folder in it, in the form
+   * `folders/{folder}`. `organization` stays the organization however deep
+   * the folder is. Change it with
+   * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+   * </pre>
+   *
+   * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+   * @return The parent.
+   */
+  @java.lang.Override
+  public java.lang.String getParent() {
+    java.lang.Object ref = parent_;
+    if (ref instanceof java.lang.String) {
+      return (java.lang.String) ref;
+    } else {
+      com.google.protobuf.ByteString bs = 
+          (com.google.protobuf.ByteString) ref;
+      java.lang.String s = bs.toStringUtf8();
+      parent_ = s;
+      return s;
+    }
+  }
+  /**
+   * <pre>
+   * The direct parent of the project: its organization, in the form
+   * `organizations/{organization}`, or a folder in it, in the form
+   * `folders/{folder}`. `organization` stays the organization however deep
+   * the folder is. Change it with
+   * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+   * </pre>
+   *
+   * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+   * @return The bytes for parent.
+   */
+  @java.lang.Override
+  public com.google.protobuf.ByteString
+      getParentBytes() {
+    java.lang.Object ref = parent_;
+    if (ref instanceof java.lang.String) {
+      com.google.protobuf.ByteString b = 
+          com.google.protobuf.ByteString.copyFromUtf8(
+              (java.lang.String) ref);
+      parent_ = b;
+      return b;
+    } else {
+      return (com.google.protobuf.ByteString) ref;
+    }
+  }
+
+  public static final int ETAG_FIELD_NUMBER = 6;
+  @SuppressWarnings("serial")
+  private volatile java.lang.Object etag_ = "";
+  /**
+   * <pre>
+   * A checksum of the project, for optimistic concurrency control on
+   * updates and moves.
+   * </pre>
+   *
+   * <code>string etag = 6 [json_name = "etag"];</code>
+   * @return The etag.
+   */
+  @java.lang.Override
+  public java.lang.String getEtag() {
+    java.lang.Object ref = etag_;
+    if (ref instanceof java.lang.String) {
+      return (java.lang.String) ref;
+    } else {
+      com.google.protobuf.ByteString bs = 
+          (com.google.protobuf.ByteString) ref;
+      java.lang.String s = bs.toStringUtf8();
+      etag_ = s;
+      return s;
+    }
+  }
+  /**
+   * <pre>
+   * A checksum of the project, for optimistic concurrency control on
+   * updates and moves.
+   * </pre>
+   *
+   * <code>string etag = 6 [json_name = "etag"];</code>
+   * @return The bytes for etag.
+   */
+  @java.lang.Override
+  public com.google.protobuf.ByteString
+      getEtagBytes() {
+    java.lang.Object ref = etag_;
+    if (ref instanceof java.lang.String) {
+      com.google.protobuf.ByteString b = 
+          com.google.protobuf.ByteString.copyFromUtf8(
+              (java.lang.String) ref);
+      etag_ = b;
+      return b;
+    } else {
+      return (com.google.protobuf.ByteString) ref;
+    }
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -272,6 +378,12 @@ private static final long serialVersionUID = 0L;
     if (!com.google.protobuf.GeneratedMessage.isStringEmpty(uniqueId_)) {
       com.google.protobuf.GeneratedMessage.writeString(output, 4, uniqueId_);
     }
+    if (!com.google.protobuf.GeneratedMessage.isStringEmpty(parent_)) {
+      com.google.protobuf.GeneratedMessage.writeString(output, 5, parent_);
+    }
+    if (!com.google.protobuf.GeneratedMessage.isStringEmpty(etag_)) {
+      com.google.protobuf.GeneratedMessage.writeString(output, 6, etag_);
+    }
     getUnknownFields().writeTo(output);
   }
 
@@ -292,6 +404,12 @@ private static final long serialVersionUID = 0L;
     }
     if (!com.google.protobuf.GeneratedMessage.isStringEmpty(uniqueId_)) {
       size += com.google.protobuf.GeneratedMessage.computeStringSize(4, uniqueId_);
+    }
+    if (!com.google.protobuf.GeneratedMessage.isStringEmpty(parent_)) {
+      size += com.google.protobuf.GeneratedMessage.computeStringSize(5, parent_);
+    }
+    if (!com.google.protobuf.GeneratedMessage.isStringEmpty(etag_)) {
+      size += com.google.protobuf.GeneratedMessage.computeStringSize(6, etag_);
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -316,6 +434,10 @@ private static final long serialVersionUID = 0L;
         .equals(other.getOrganization())) return false;
     if (!getUniqueId()
         .equals(other.getUniqueId())) return false;
+    if (!getParent()
+        .equals(other.getParent())) return false;
+    if (!getEtag()
+        .equals(other.getEtag())) return false;
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -335,6 +457,10 @@ private static final long serialVersionUID = 0L;
     hash = (53 * hash) + getOrganization().hashCode();
     hash = (37 * hash) + UNIQUE_ID_FIELD_NUMBER;
     hash = (53 * hash) + getUniqueId().hashCode();
+    hash = (37 * hash) + PARENT_FIELD_NUMBER;
+    hash = (53 * hash) + getParent().hashCode();
+    hash = (37 * hash) + ETAG_FIELD_NUMBER;
+    hash = (53 * hash) + getEtag().hashCode();
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -476,6 +602,8 @@ private static final long serialVersionUID = 0L;
       displayName_ = "";
       organization_ = "";
       uniqueId_ = "";
+      parent_ = "";
+      etag_ = "";
       return this;
     }
 
@@ -521,6 +649,12 @@ private static final long serialVersionUID = 0L;
       if (((from_bitField0_ & 0x00000008) != 0)) {
         result.uniqueId_ = uniqueId_;
       }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.parent_ = parent_;
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.etag_ = etag_;
+      }
     }
 
     @java.lang.Override
@@ -553,6 +687,16 @@ private static final long serialVersionUID = 0L;
       if (!other.getUniqueId().isEmpty()) {
         uniqueId_ = other.uniqueId_;
         bitField0_ |= 0x00000008;
+        onChanged();
+      }
+      if (!other.getParent().isEmpty()) {
+        parent_ = other.parent_;
+        bitField0_ |= 0x00000010;
+        onChanged();
+      }
+      if (!other.getEtag().isEmpty()) {
+        etag_ = other.etag_;
+        bitField0_ |= 0x00000020;
         onChanged();
       }
       this.mergeUnknownFields(other.getUnknownFields());
@@ -601,6 +745,16 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000008;
               break;
             } // case 34
+            case 42: {
+              parent_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            case 50: {
+              etag_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -997,6 +1151,215 @@ private static final long serialVersionUID = 0L;
       checkByteStringIsUtf8(value);
       uniqueId_ = value;
       bitField0_ |= 0x00000008;
+      onChanged();
+      return this;
+    }
+
+    private java.lang.Object parent_ = "";
+    /**
+     * <pre>
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * </pre>
+     *
+     * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+     * @return The parent.
+     */
+    public java.lang.String getParent() {
+      java.lang.Object ref = parent_;
+      if (!(ref instanceof java.lang.String)) {
+        com.google.protobuf.ByteString bs =
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        parent_ = s;
+        return s;
+      } else {
+        return (java.lang.String) ref;
+      }
+    }
+    /**
+     * <pre>
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * </pre>
+     *
+     * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+     * @return The bytes for parent.
+     */
+    public com.google.protobuf.ByteString
+        getParentBytes() {
+      java.lang.Object ref = parent_;
+      if (ref instanceof String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        parent_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+    /**
+     * <pre>
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * </pre>
+     *
+     * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+     * @param value The parent to set.
+     * @return This builder for chaining.
+     */
+    public Builder setParent(
+        java.lang.String value) {
+      if (value == null) { throw new NullPointerException(); }
+      parent_ = value;
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * </pre>
+     *
+     * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+     * @return This builder for chaining.
+     */
+    public Builder clearParent() {
+      parent_ = getDefaultInstance().getParent();
+      bitField0_ = (bitField0_ & ~0x00000010);
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * The direct parent of the project: its organization, in the form
+     * `organizations/{organization}`, or a folder in it, in the form
+     * `folders/{folder}`. `organization` stays the organization however deep
+     * the folder is. Change it with
+     * [MoveProject][cbws.projects.v1alpha1.ProjectsService.MoveProject].
+     * </pre>
+     *
+     * <code>string parent = 5 [json_name = "parent", (.google.api.field_behavior) = OUTPUT_ONLY];</code>
+     * @param value The bytes for parent to set.
+     * @return This builder for chaining.
+     */
+    public Builder setParentBytes(
+        com.google.protobuf.ByteString value) {
+      if (value == null) { throw new NullPointerException(); }
+      checkByteStringIsUtf8(value);
+      parent_ = value;
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return this;
+    }
+
+    private java.lang.Object etag_ = "";
+    /**
+     * <pre>
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * </pre>
+     *
+     * <code>string etag = 6 [json_name = "etag"];</code>
+     * @return The etag.
+     */
+    public java.lang.String getEtag() {
+      java.lang.Object ref = etag_;
+      if (!(ref instanceof java.lang.String)) {
+        com.google.protobuf.ByteString bs =
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        etag_ = s;
+        return s;
+      } else {
+        return (java.lang.String) ref;
+      }
+    }
+    /**
+     * <pre>
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * </pre>
+     *
+     * <code>string etag = 6 [json_name = "etag"];</code>
+     * @return The bytes for etag.
+     */
+    public com.google.protobuf.ByteString
+        getEtagBytes() {
+      java.lang.Object ref = etag_;
+      if (ref instanceof String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        etag_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+    /**
+     * <pre>
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * </pre>
+     *
+     * <code>string etag = 6 [json_name = "etag"];</code>
+     * @param value The etag to set.
+     * @return This builder for chaining.
+     */
+    public Builder setEtag(
+        java.lang.String value) {
+      if (value == null) { throw new NullPointerException(); }
+      etag_ = value;
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * </pre>
+     *
+     * <code>string etag = 6 [json_name = "etag"];</code>
+     * @return This builder for chaining.
+     */
+    public Builder clearEtag() {
+      etag_ = getDefaultInstance().getEtag();
+      bitField0_ = (bitField0_ & ~0x00000020);
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * A checksum of the project, for optimistic concurrency control on
+     * updates and moves.
+     * </pre>
+     *
+     * <code>string etag = 6 [json_name = "etag"];</code>
+     * @param value The bytes for etag to set.
+     * @return This builder for chaining.
+     */
+    public Builder setEtagBytes(
+        com.google.protobuf.ByteString value) {
+      if (value == null) { throw new NullPointerException(); }
+      checkByteStringIsUtf8(value);
+      etag_ = value;
+      bitField0_ |= 0x00000020;
       onChanged();
       return this;
     }

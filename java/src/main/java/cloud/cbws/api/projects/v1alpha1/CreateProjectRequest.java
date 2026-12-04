@@ -54,12 +54,15 @@ private static final long serialVersionUID = 0L;
   private volatile java.lang.Object parent_ = "";
   /**
    * <pre>
-   * Required. The organization to create the project in, as a full resource
-   * name in the form
-   * `//organizations.cloudbear.nl/organizations/{organization}`.
+   * Required. Where to create the project: an organization, as a full
+   * resource name in the form
+   * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+   * in it, in the form `folders/{folder}` or
+   * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+   * fails with NOT_FOUND.
    * </pre>
    *
-   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
    * @return The parent.
    */
   @java.lang.Override
@@ -77,12 +80,15 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Required. The organization to create the project in, as a full resource
-   * name in the form
-   * `//organizations.cloudbear.nl/organizations/{organization}`.
+   * Required. Where to create the project: an organization, as a full
+   * resource name in the form
+   * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+   * in it, in the form `folders/{folder}` or
+   * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+   * fails with NOT_FOUND.
    * </pre>
    *
-   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
    * @return The bytes for parent.
    */
   @java.lang.Override
@@ -566,12 +572,15 @@ private static final long serialVersionUID = 0L;
     private java.lang.Object parent_ = "";
     /**
      * <pre>
-     * Required. The organization to create the project in, as a full resource
-     * name in the form
-     * `//organizations.cloudbear.nl/organizations/{organization}`.
+     * Required. Where to create the project: an organization, as a full
+     * resource name in the form
+     * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+     * in it, in the form `folders/{folder}` or
+     * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+     * fails with NOT_FOUND.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
      * @return The parent.
      */
     public java.lang.String getParent() {
@@ -588,12 +597,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The organization to create the project in, as a full resource
-     * name in the form
-     * `//organizations.cloudbear.nl/organizations/{organization}`.
+     * Required. Where to create the project: an organization, as a full
+     * resource name in the form
+     * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+     * in it, in the form `folders/{folder}` or
+     * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+     * fails with NOT_FOUND.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
      * @return The bytes for parent.
      */
     public com.google.protobuf.ByteString
@@ -611,12 +623,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The organization to create the project in, as a full resource
-     * name in the form
-     * `//organizations.cloudbear.nl/organizations/{organization}`.
+     * Required. Where to create the project: an organization, as a full
+     * resource name in the form
+     * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+     * in it, in the form `folders/{folder}` or
+     * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+     * fails with NOT_FOUND.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
      * @param value The parent to set.
      * @return This builder for chaining.
      */
@@ -630,12 +645,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The organization to create the project in, as a full resource
-     * name in the form
-     * `//organizations.cloudbear.nl/organizations/{organization}`.
+     * Required. Where to create the project: an organization, as a full
+     * resource name in the form
+     * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+     * in it, in the form `folders/{folder}` or
+     * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+     * fails with NOT_FOUND.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
      * @return This builder for chaining.
      */
     public Builder clearParent() {
@@ -646,12 +664,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The organization to create the project in, as a full resource
-     * name in the form
-     * `//organizations.cloudbear.nl/organizations/{organization}`.
+     * Required. Where to create the project: an organization, as a full
+     * resource name in the form
+     * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
+     * in it, in the form `folders/{folder}` or
+     * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
+     * fails with NOT_FOUND.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
      * @param value The bytes for parent to set.
      * @return This builder for chaining.
      */

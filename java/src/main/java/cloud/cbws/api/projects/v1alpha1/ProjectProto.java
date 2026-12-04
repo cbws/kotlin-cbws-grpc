@@ -42,17 +42,19 @@ public final class ProjectProto {
       "\n$cbws/projects/v1alpha1/project.proto\022\026" +
       "cbws.projects.v1alpha1\032\037google/api/field" +
       "_behavior.proto\032\031google/api/resource.pro" +
-      "to\"\307\001\n\007Project\022\022\n\004name\030\001 \001(\tR\004name\022\'\n\014di" +
+      "to\"\371\001\n\007Project\022\022\n\004name\030\001 \001(\tR\004name\022\'\n\014di" +
       "splay_name\030\002 \001(\tB\004\342A\001\001R\013displayName\022(\n\014o" +
       "rganization\030\003 \001(\tB\004\342A\001\003R\014organization\022!\n" +
-      "\tunique_id\030\004 \001(\tB\004\342A\001\003R\010uniqueId:2\352A/\n\031p" +
-      "rojects.cbws.xyz/Project\022\022projects/{proj" +
-      "ect}B\337\001\n cloud.cbws.api.projects.v1alpha" +
-      "1B\014ProjectProtoP\001Z3github.com/cbws/go-cb" +
-      "ws-grpc/cbws/projects/v1alpha1\242\002\003CPX\252\002\026C" +
-      "bws.Projects.V1alpha1\312\002\026Cbws\\Projects\\V1" +
-      "alpha1\342\002\"Cbws\\Projects\\V1alpha1\\GPBMetad" +
-      "ata\352\002\030Cbws::Projects::V1alpha1b\006proto3"
+      "\tunique_id\030\004 \001(\tB\004\342A\001\003R\010uniqueId\022\034\n\006pare" +
+      "nt\030\005 \001(\tB\004\342A\001\003R\006parent\022\022\n\004etag\030\006 \001(\tR\004et" +
+      "ag:2\352A/\n\031projects.cbws.xyz/Project\022\022proj" +
+      "ects/{project}B\337\001\n cloud.cbws.api.projec" +
+      "ts.v1alpha1B\014ProjectProtoP\001Z3github.com/" +
+      "cbws/go-cbws-grpc/cbws/projects/v1alpha1" +
+      "\242\002\003CPX\252\002\026Cbws.Projects.V1alpha1\312\002\026Cbws\\P" +
+      "rojects\\V1alpha1\342\002\"Cbws\\Projects\\V1alpha" +
+      "1\\GPBMetadata\352\002\030Cbws::Projects::V1alpha1" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -65,7 +67,7 @@ public final class ProjectProto {
     internal_static_cbws_projects_v1alpha1_Project_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_projects_v1alpha1_Project_descriptor,
-        new java.lang.String[] { "Name", "DisplayName", "Organization", "UniqueId", });
+        new java.lang.String[] { "Name", "DisplayName", "Organization", "UniqueId", "Parent", "Etag", });
     descriptor.resolveAllFeaturesImmutable();
     com.google.api.FieldBehaviorProto.getDescriptor();
     com.google.api.ResourceProto.getDescriptor();
