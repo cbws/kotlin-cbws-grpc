@@ -25,6 +25,41 @@ public final class BillingInfoServiceProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_GetBillingInfoRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_GetBillingInfoRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_UpdateBillingInfoRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_UpdateBillingInfoRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_UpdateBillingInfoMetadata_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_UpdateBillingInfoMetadata_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_DeleteBillingInfoRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_DeleteBillingInfoRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_DeleteBillingInfoMetadata_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_DeleteBillingInfoMetadata_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_ResolveBillingInfoRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_ResolveBillingInfoRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_ResolveBillingInfoResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_ResolveBillingInfoResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,18 +70,148 @@ public final class BillingInfoServiceProto {
   static {
     java.lang.String[] descriptorData = {
       "\n0cbws/billing/v1alpha1/billing_info_ser" +
-      "vice.proto\022\025cbws.billing.v1alpha1B\260\001\n\037cl" +
-      "oud.cbws.api.billing.v1alpha1B\027BillingIn" +
-      "foServiceProtoP\001\242\002\003CBX\252\002\025Cbws.Billing.V1" +
-      "alpha1\312\002\025Cbws\\Billing\\V1alpha1\342\002!Cbws\\Bi" +
-      "lling\\V1alpha1\\GPBMetadata\352\002\027Cbws::Billi" +
-      "ng::V1alpha1b\006proto3"
+      "vice.proto\022\025cbws.billing.v1alpha1\032(cbws/" +
+      "billing/v1alpha1/billing_info.proto\032\'cbw" +
+      "s/iam/options/v1alpha1/options.proto\032\034go" +
+      "ogle/api/annotations.proto\032\027google/api/c" +
+      "lient.proto\032\037google/api/field_behavior.p" +
+      "roto\032\031google/api/resource.proto\032#google/" +
+      "longrunning/operations.proto\032\037google/pro" +
+      "tobuf/timestamp.proto\"T\n\025GetBillingInfoR" +
+      "equest\022;\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036billing.c" +
+      "bws.cloud/BillingInfoR\004name\"g\n\030UpdateBil" +
+      "lingInfoRequest\022K\n\014billing_info\030\001 \001(\0132\"." +
+      "cbws.billing.v1alpha1.BillingInfoB\004\342A\001\002R" +
+      "\013billingInfo\"\233\001\n\031UpdateBillingInfoMetada" +
+      "ta\022A\n\013create_time\030\001 \001(\0132\032.google.protobu" +
+      "f.TimestampB\004\342A\001\003R\ncreateTime\022;\n\010end_tim" +
+      "e\030\002 \001(\0132\032.google.protobuf.TimestampB\004\342A\001" +
+      "\003R\007endTime\"q\n\030DeleteBillingInfoRequest\022;" +
+      "\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036billing.cbws.clou" +
+      "d/BillingInfoR\004name\022\030\n\004etag\030\002 \001(\tB\004\342A\001\001R" +
+      "\004etag\"\233\001\n\031DeleteBillingInfoMetadata\022A\n\013c" +
+      "reate_time\030\001 \001(\0132\032.google.protobuf.Times" +
+      "tampB\004\342A\001\003R\ncreateTime\022;\n\010end_time\030\002 \001(\013" +
+      "2\032.google.protobuf.TimestampB\004\342A\001\003R\007endT" +
+      "ime\"S\n\031ResolveBillingInfoRequest\0226\n\004name" +
+      "\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws.xyz/Proje" +
+      "ctR\004name\"]\n\032ResolveBillingInfoResponse\022\'" +
+      "\n\017billing_account\030\001 \001(\tR\016billingAccount\022" +
+      "\026\n\006source\030\002 \001(\tR\006source2\202\n\n\022BillingInfoS" +
+      "ervice\022\214\002\n\016GetBillingInfo\022,.cbws.billing" +
+      ".v1alpha1.GetBillingInfoRequest\032\".cbws.b" +
+      "illing.v1alpha1.BillingInfo\"\247\001\332A\004name\202\263\033" +
+      "\013BillingInfo\212\263\033\003get\202\323\344\223\002\203\001\022,/v1alpha1/{n" +
+      "ame=organizations/*/billingInfo}Z(\022&/v1a" +
+      "lpha1/{name=folders/*/billingInfo}Z)\022\'/v" +
+      "1alpha1/{name=projects/*/billingInfo}\022\252\003" +
+      "\n\021UpdateBillingInfo\022/.cbws.billing.v1alp" +
+      "ha1.UpdateBillingInfoRequest\032\035.google.lo" +
+      "ngrunning.Operation\"\304\002\312A>\n\013BillingInfo\022/" +
+      "cbws.billing.v1alpha1.UpdateBillingInfoM" +
+      "etadata\332A\014billing_info\202\263\033\013BillingInfo\212\263\033" +
+      "\006update\202\323\344\223\002\324\00129/v1alpha1/{billing_info." +
+      "name=organizations/*/billingInfo}:\014billi" +
+      "ng_infoZC23/v1alpha1/{billing_info.name=" +
+      "folders/*/billingInfo}:\014billing_infoZD24" +
+      "/v1alpha1/{billing_info.name=projects/*/" +
+      "billingInfo}:\014billing_info\022\252\002\n\021DeleteBil" +
+      "lingInfo\022/.cbws.billing.v1alpha1.DeleteB" +
+      "illingInfoRequest\032\035.google.longrunning.O" +
+      "peration\"\304\001\312AH\n\025google.protobuf.Empty\022/c" +
+      "bws.billing.v1alpha1.DeleteBillingInfoMe" +
+      "tadata\332A\004name\202\263\033\013BillingInfo\212\263\033\006delete\202\323" +
+      "\344\223\002S*&/v1alpha1/{name=folders/*/billingI" +
+      "nfo}Z)*\'/v1alpha1/{name=projects/*/billi" +
+      "ngInfo}\022\323\001\n\022ResolveBillingInfo\0220.cbws.bi" +
+      "lling.v1alpha1.ResolveBillingInfoRequest" +
+      "\0321.cbws.billing.v1alpha1.ResolveBillingI" +
+      "nfoResponse\"X\332A\004name\202\263\033\013BillingInfo\212\263\033\007r" +
+      "esolve\202\323\344\223\0021\022//v1alpha1/{name=projects/*" +
+      "}/billingInfo:resolve\032-\312A\022billing.cbws.c" +
+      "loud\372\262\033\024\n\022billing.cbws.cloudB\260\001\n\037cloud.c" +
+      "bws.api.billing.v1alpha1B\027BillingInfoSer" +
+      "viceProtoP\001\242\002\003CBX\252\002\025Cbws.Billing.V1alpha" +
+      "1\312\002\025Cbws\\Billing\\V1alpha1\342\002!Cbws\\Billing" +
+      "\\V1alpha1\\GPBMetadata\352\002\027Cbws::Billing::V" +
+      "1alpha1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          cloud.cbws.api.billing.v1alpha1.BillingInfoProto.getDescriptor(),
+          cloud.cbws.api.iam.options.v1alpha1.OptionsProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.api.ClientProto.getDescriptor(),
+          com.google.api.FieldBehaviorProto.getDescriptor(),
+          com.google.api.ResourceProto.getDescriptor(),
+          com.google.longrunning.OperationsProto.getDescriptor(),
+          com.google.protobuf.TimestampProto.getDescriptor(),
         });
+    internal_static_cbws_billing_v1alpha1_GetBillingInfoRequest_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_cbws_billing_v1alpha1_GetBillingInfoRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_GetBillingInfoRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_billing_v1alpha1_UpdateBillingInfoRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_cbws_billing_v1alpha1_UpdateBillingInfoRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_UpdateBillingInfoRequest_descriptor,
+        new java.lang.String[] { "BillingInfo", });
+    internal_static_cbws_billing_v1alpha1_UpdateBillingInfoMetadata_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_cbws_billing_v1alpha1_UpdateBillingInfoMetadata_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_UpdateBillingInfoMetadata_descriptor,
+        new java.lang.String[] { "CreateTime", "EndTime", });
+    internal_static_cbws_billing_v1alpha1_DeleteBillingInfoRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_cbws_billing_v1alpha1_DeleteBillingInfoRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_DeleteBillingInfoRequest_descriptor,
+        new java.lang.String[] { "Name", "Etag", });
+    internal_static_cbws_billing_v1alpha1_DeleteBillingInfoMetadata_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_cbws_billing_v1alpha1_DeleteBillingInfoMetadata_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_DeleteBillingInfoMetadata_descriptor,
+        new java.lang.String[] { "CreateTime", "EndTime", });
+    internal_static_cbws_billing_v1alpha1_ResolveBillingInfoRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_cbws_billing_v1alpha1_ResolveBillingInfoRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_ResolveBillingInfoRequest_descriptor,
+        new java.lang.String[] { "Name", });
+    internal_static_cbws_billing_v1alpha1_ResolveBillingInfoResponse_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_cbws_billing_v1alpha1_ResolveBillingInfoResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_ResolveBillingInfoResponse_descriptor,
+        new java.lang.String[] { "BillingAccount", "Source", });
     descriptor.resolveAllFeaturesImmutable();
+    cloud.cbws.api.billing.v1alpha1.BillingInfoProto.getDescriptor();
+    cloud.cbws.api.iam.options.v1alpha1.OptionsProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
+    com.google.api.ClientProto.getDescriptor();
+    com.google.api.FieldBehaviorProto.getDescriptor();
+    com.google.api.ResourceProto.getDescriptor();
+    com.google.longrunning.OperationsProto.getDescriptor();
+    com.google.protobuf.TimestampProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(cloud.cbws.api.iam.options.v1alpha1.OptionsProto.action);
+    registry.add(cloud.cbws.api.iam.options.v1alpha1.OptionsProto.resourceType);
+    registry.add(cloud.cbws.api.iam.options.v1alpha1.OptionsProto.service);
+    registry.add(com.google.api.ClientProto.defaultHost);
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
+    registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(com.google.api.ClientProto.methodSignature);
+    registry.add(com.google.api.ResourceProto.resourceReference);
+    registry.add(com.google.longrunning.OperationsProto.operationInfo);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)

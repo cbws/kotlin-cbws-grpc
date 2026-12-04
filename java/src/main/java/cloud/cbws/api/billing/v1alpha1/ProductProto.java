@@ -25,16 +25,6 @@ public final class ProductProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cbws_billing_v1alpha1_PricingExpression_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_cbws_billing_v1alpha1_PricingExpression_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cbws_billing_v1alpha1_TierRate_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_cbws_billing_v1alpha1_TierRate_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -45,48 +35,17 @@ public final class ProductProto {
   static {
     java.lang.String[] descriptorData = {
       "\n#cbws/billing/v1alpha1/product.proto\022\025c" +
-      "bws.billing.v1alpha1\032\037google/api/field_b" +
-      "ehavior.proto\032\027google/type/money.proto\"\323" +
-      "\001\n\021PricingExpression\022\'\n\014pricing_unit\030\001 \001" +
-      "(\tB\004\342A\001\002R\013pricingUnit\0221\n\021conversion_fact" +
-      "or\030\002 \001(\001B\004\342A\001\002R\020conversionFactor\022;\n\005tier" +
-      "s\030\003 \003(\0132\037.cbws.billing.v1alpha1.TierRate" +
-      "B\004\342A\001\002R\005tiers\022%\n\013metric_unit\030\004 \001(\tB\004\342A\001\003" +
-      "R\nmetricUnit\"l\n\010TierRate\022\'\n\014start_amount" +
-      "\030\001 \001(\001B\004\342A\001\001R\013startAmount\0227\n\nunit_price\030" +
-      "\002 \001(\0132\022.google.type.MoneyB\004\342A\001\002R\tunitPri" +
-      "ceB\245\001\n\037cloud.cbws.api.billing.v1alpha1B\014" +
-      "ProductProtoP\001\242\002\003CBX\252\002\025Cbws.Billing.V1al" +
-      "pha1\312\002\025Cbws\\Billing\\V1alpha1\342\002!Cbws\\Bill" +
-      "ing\\V1alpha1\\GPBMetadata\352\002\027Cbws::Billing" +
-      "::V1alpha1b\006proto3"
+      "bws.billing.v1alpha1B\245\001\n\037cloud.cbws.api." +
+      "billing.v1alpha1B\014ProductProtoP\001\242\002\003CBX\252\002" +
+      "\025Cbws.Billing.V1alpha1\312\002\025Cbws\\Billing\\V1" +
+      "alpha1\342\002!Cbws\\Billing\\V1alpha1\\GPBMetada" +
+      "ta\352\002\027Cbws::Billing::V1alpha1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          com.google.api.FieldBehaviorProto.getDescriptor(),
-          com.google.type.MoneyProto.getDescriptor(),
         });
-    internal_static_cbws_billing_v1alpha1_PricingExpression_descriptor =
-      getDescriptor().getMessageTypes().get(0);
-    internal_static_cbws_billing_v1alpha1_PricingExpression_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_cbws_billing_v1alpha1_PricingExpression_descriptor,
-        new java.lang.String[] { "PricingUnit", "ConversionFactor", "Tiers", "MetricUnit", });
-    internal_static_cbws_billing_v1alpha1_TierRate_descriptor =
-      getDescriptor().getMessageTypes().get(1);
-    internal_static_cbws_billing_v1alpha1_TierRate_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_cbws_billing_v1alpha1_TierRate_descriptor,
-        new java.lang.String[] { "StartAmount", "UnitPrice", });
     descriptor.resolveAllFeaturesImmutable();
-    com.google.api.FieldBehaviorProto.getDescriptor();
-    com.google.type.MoneyProto.getDescriptor();
-    com.google.protobuf.ExtensionRegistry registry =
-        com.google.protobuf.ExtensionRegistry.newInstance();
-    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
-    com.google.protobuf.Descriptors.FileDescriptor
-        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)

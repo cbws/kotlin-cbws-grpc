@@ -25,6 +25,11 @@ public final class BillingInfoProto {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_billing_v1alpha1_BillingInfo_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_billing_v1alpha1_BillingInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,18 +40,50 @@ public final class BillingInfoProto {
   static {
     java.lang.String[] descriptorData = {
       "\n(cbws/billing/v1alpha1/billing_info.pro" +
-      "to\022\025cbws.billing.v1alpha1B\251\001\n\037cloud.cbws" +
-      ".api.billing.v1alpha1B\020BillingInfoProtoP" +
-      "\001\242\002\003CBX\252\002\025Cbws.Billing.V1alpha1\312\002\025Cbws\\B" +
-      "illing\\V1alpha1\342\002!Cbws\\Billing\\V1alpha1\\" +
-      "GPBMetadata\352\002\027Cbws::Billing::V1alpha1b\006p" +
-      "roto3"
+      "to\022\025cbws.billing.v1alpha1\032\037google/api/fi" +
+      "eld_behavior.proto\032\031google/api/resource." +
+      "proto\032\037google/protobuf/timestamp.proto\"\305" +
+      "\003\n\013BillingInfo\022\030\n\004name\030\001 \001(\tB\004\342A\001\003R\004name" +
+      "\022S\n\017billing_account\030\002 \001(\tB*\342A\001\002\372A#\n!bill" +
+      "ing.cbws.cloud/BillingAccountR\016billingAc" +
+      "count\022A\n\013create_time\030\003 \001(\0132\032.google.prot" +
+      "obuf.TimestampB\004\342A\001\003R\ncreateTime\022A\n\013upda" +
+      "te_time\030\004 \001(\0132\032.google.protobuf.Timestam" +
+      "pB\004\342A\001\003R\nupdateTime\022\030\n\004etag\030\005 \001(\tB\004\342A\001\001R" +
+      "\004etag:\246\001\352A\242\001\n\036billing.cbws.cloud/Billing" +
+      "Info\022(organizations/{organization}/billi" +
+      "ngInfo\022\034folders/{folder}/billingInfo\022\036pr" +
+      "ojects/{project}/billingInfo*\013billingInf" +
+      "o2\013billingInfoB\251\001\n\037cloud.cbws.api.billin" +
+      "g.v1alpha1B\020BillingInfoProtoP\001\242\002\003CBX\252\002\025C" +
+      "bws.Billing.V1alpha1\312\002\025Cbws\\Billing\\V1al" +
+      "pha1\342\002!Cbws\\Billing\\V1alpha1\\GPBMetadata" +
+      "\352\002\027Cbws::Billing::V1alpha1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.api.FieldBehaviorProto.getDescriptor(),
+          com.google.api.ResourceProto.getDescriptor(),
+          com.google.protobuf.TimestampProto.getDescriptor(),
         });
+    internal_static_cbws_billing_v1alpha1_BillingInfo_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_cbws_billing_v1alpha1_BillingInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_billing_v1alpha1_BillingInfo_descriptor,
+        new java.lang.String[] { "Name", "BillingAccount", "CreateTime", "UpdateTime", "Etag", });
     descriptor.resolveAllFeaturesImmutable();
+    com.google.api.FieldBehaviorProto.getDescriptor();
+    com.google.api.ResourceProto.getDescriptor();
+    com.google.protobuf.TimestampProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
+    registry.add(com.google.api.ResourceProto.resource);
+    registry.add(com.google.api.ResourceProto.resourceReference);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
   }
 
   // @@protoc_insertion_point(outer_class_scope)
