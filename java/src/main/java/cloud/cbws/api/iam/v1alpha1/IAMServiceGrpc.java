@@ -204,6 +204,37 @@ public final class IAMServiceGrpc {
     return getGenerateAccessTokenMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest,
+      cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse> getGenerateIdTokenMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GenerateIdToken",
+      requestType = cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest.class,
+      responseType = cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest,
+      cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse> getGenerateIdTokenMethod() {
+    io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest, cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse> getGenerateIdTokenMethod;
+    if ((getGenerateIdTokenMethod = IAMServiceGrpc.getGenerateIdTokenMethod) == null) {
+      synchronized (IAMServiceGrpc.class) {
+        if ((getGenerateIdTokenMethod = IAMServiceGrpc.getGenerateIdTokenMethod) == null) {
+          IAMServiceGrpc.getGenerateIdTokenMethod = getGenerateIdTokenMethod =
+              io.grpc.MethodDescriptor.<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest, cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GenerateIdToken"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new IAMServiceMethodDescriptorSupplier("GenerateIdToken"))
+              .build();
+        }
+      }
+    }
+    return getGenerateIdTokenMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.iam.v1alpha1.SignJwtRequest,
       cloud.cbws.api.iam.v1alpha1.SignJwtResponse> getSignJwtMethod;
 
@@ -595,6 +626,22 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Generates an OpenID Connect ID token for a service account, which proves
+     * the account's identity to a verifier outside CBWS. The token is signed by
+     * `https://accounts.cbws.cloud/`, and a verifier checks it against that
+     * issuer's OIDC discovery document. It does not let its holder call CBWS
+     * APIs as the account.
+     * Requires `iam.cbws.xyz/ServiceAccount/generateIdToken` on the service
+     * account, unless the caller is that service account.
+     * </pre>
+     */
+    default void generateIdToken(cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest request,
+        io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGenerateIdTokenMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * Signs a JWT with one of the service account's system-managed keys, so
      * that it verifies against the account's published key set. Requires
      * `iam.cbws.xyz/ServiceAccount/signJwt` on the service account.
@@ -827,6 +874,23 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Generates an OpenID Connect ID token for a service account, which proves
+     * the account's identity to a verifier outside CBWS. The token is signed by
+     * `https://accounts.cbws.cloud/`, and a verifier checks it against that
+     * issuer's OIDC discovery document. It does not let its holder call CBWS
+     * APIs as the account.
+     * Requires `iam.cbws.xyz/ServiceAccount/generateIdToken` on the service
+     * account, unless the caller is that service account.
+     * </pre>
+     */
+    public void generateIdToken(cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest request,
+        io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGenerateIdTokenMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * Signs a JWT with one of the service account's system-managed keys, so
      * that it verifies against the account's published key set. Requires
      * `iam.cbws.xyz/ServiceAccount/signJwt` on the service account.
@@ -1044,6 +1108,22 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Generates an OpenID Connect ID token for a service account, which proves
+     * the account's identity to a verifier outside CBWS. The token is signed by
+     * `https://accounts.cbws.cloud/`, and a verifier checks it against that
+     * issuer's OIDC discovery document. It does not let its holder call CBWS
+     * APIs as the account.
+     * Requires `iam.cbws.xyz/ServiceAccount/generateIdToken` on the service
+     * account, unless the caller is that service account.
+     * </pre>
+     */
+    public cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse generateIdToken(cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest request) throws io.grpc.StatusException {
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+          getChannel(), getGenerateIdTokenMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * Signs a JWT with one of the service account's system-managed keys, so
      * that it verifies against the account's published key set. Requires
      * `iam.cbws.xyz/ServiceAccount/signJwt` on the service account.
@@ -1249,6 +1329,22 @@ public final class IAMServiceGrpc {
     public cloud.cbws.api.iam.v1alpha1.GenerateAccessTokenResponse generateAccessToken(cloud.cbws.api.iam.v1alpha1.GenerateAccessTokenRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGenerateAccessTokenMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Generates an OpenID Connect ID token for a service account, which proves
+     * the account's identity to a verifier outside CBWS. The token is signed by
+     * `https://accounts.cbws.cloud/`, and a verifier checks it against that
+     * issuer's OIDC discovery document. It does not let its holder call CBWS
+     * APIs as the account.
+     * Requires `iam.cbws.xyz/ServiceAccount/generateIdToken` on the service
+     * account, unless the caller is that service account.
+     * </pre>
+     */
+    public cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse generateIdToken(cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGenerateIdTokenMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1468,6 +1564,23 @@ public final class IAMServiceGrpc {
 
     /**
      * <pre>
+     * Generates an OpenID Connect ID token for a service account, which proves
+     * the account's identity to a verifier outside CBWS. The token is signed by
+     * `https://accounts.cbws.cloud/`, and a verifier checks it against that
+     * issuer's OIDC discovery document. It does not let its holder call CBWS
+     * APIs as the account.
+     * Requires `iam.cbws.xyz/ServiceAccount/generateIdToken` on the service
+     * account, unless the caller is that service account.
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse> generateIdToken(
+        cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGenerateIdTokenMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * Signs a JWT with one of the service account's system-managed keys, so
      * that it verifies against the account's published key set. Requires
      * `iam.cbws.xyz/ServiceAccount/signJwt` on the service account.
@@ -1595,14 +1708,15 @@ public final class IAMServiceGrpc {
   private static final int METHODID_UPDATE_SERVICE_ACCOUNT = 3;
   private static final int METHODID_DELETE_SERVICE_ACCOUNT = 4;
   private static final int METHODID_GENERATE_ACCESS_TOKEN = 5;
-  private static final int METHODID_SIGN_JWT = 6;
-  private static final int METHODID_SIGN_BLOB = 7;
-  private static final int METHODID_LIST_SERVICE_ACCOUNT_KEYS = 8;
-  private static final int METHODID_GET_SERVICE_ACCOUNT_KEY = 9;
-  private static final int METHODID_CREATE_SERVICE_ACCOUNT_KEY = 10;
-  private static final int METHODID_DELETE_SERVICE_ACCOUNT_KEY = 11;
-  private static final int METHODID_GET_POLICY = 12;
-  private static final int METHODID_SET_POLICY = 13;
+  private static final int METHODID_GENERATE_ID_TOKEN = 6;
+  private static final int METHODID_SIGN_JWT = 7;
+  private static final int METHODID_SIGN_BLOB = 8;
+  private static final int METHODID_LIST_SERVICE_ACCOUNT_KEYS = 9;
+  private static final int METHODID_GET_SERVICE_ACCOUNT_KEY = 10;
+  private static final int METHODID_CREATE_SERVICE_ACCOUNT_KEY = 11;
+  private static final int METHODID_DELETE_SERVICE_ACCOUNT_KEY = 12;
+  private static final int METHODID_GET_POLICY = 13;
+  private static final int METHODID_SET_POLICY = 14;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1644,6 +1758,10 @@ public final class IAMServiceGrpc {
         case METHODID_GENERATE_ACCESS_TOKEN:
           serviceImpl.generateAccessToken((cloud.cbws.api.iam.v1alpha1.GenerateAccessTokenRequest) request,
               (io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.GenerateAccessTokenResponse>) responseObserver);
+          break;
+        case METHODID_GENERATE_ID_TOKEN:
+          serviceImpl.generateIdToken((cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest) request,
+              (io.grpc.stub.StreamObserver<cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse>) responseObserver);
           break;
         case METHODID_SIGN_JWT:
           serviceImpl.signJwt((cloud.cbws.api.iam.v1alpha1.SignJwtRequest) request,
@@ -1737,6 +1855,13 @@ public final class IAMServiceGrpc {
               cloud.cbws.api.iam.v1alpha1.GenerateAccessTokenRequest,
               cloud.cbws.api.iam.v1alpha1.GenerateAccessTokenResponse>(
                 service, METHODID_GENERATE_ACCESS_TOKEN)))
+        .addMethod(
+          getGenerateIdTokenMethod(),
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+            new MethodHandlers<
+              cloud.cbws.api.iam.v1alpha1.GenerateIdTokenRequest,
+              cloud.cbws.api.iam.v1alpha1.GenerateIdTokenResponse>(
+                service, METHODID_GENERATE_ID_TOKEN)))
         .addMethod(
           getSignJwtMethod(),
           io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1847,6 +1972,7 @@ public final class IAMServiceGrpc {
               .addMethod(getUpdateServiceAccountMethod())
               .addMethod(getDeleteServiceAccountMethod())
               .addMethod(getGenerateAccessTokenMethod())
+              .addMethod(getGenerateIdTokenMethod())
               .addMethod(getSignJwtMethod())
               .addMethod(getSignBlobMethod())
               .addMethod(getListServiceAccountKeysMethod())

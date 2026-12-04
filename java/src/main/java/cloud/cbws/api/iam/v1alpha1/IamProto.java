@@ -91,6 +91,16 @@ public final class IamProto {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_cbws_iam_v1alpha1_GenerateAccessTokenResponse_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_iam_v1alpha1_GenerateIdTokenRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_iam_v1alpha1_GenerateIdTokenRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_iam_v1alpha1_GenerateIdTokenResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_iam_v1alpha1_GenerateIdTokenResponse_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_cbws_iam_v1alpha1_SignJwtRequest_descriptor;
   static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -176,94 +186,109 @@ public final class IamProto {
       "\n\014access_token\030\001 \001(\tR\013accessToken\022;\n\013exp" +
       "ire_time\030\003 \001(\0132\032.google.protobuf.Timesta" +
       "mpR\nexpireTime\022\031\n\010token_id\030\004 \001(\tR\007tokenI" +
-      "d\"j\n\016SignJwtRequest\0228\n\004name\030\001 \001(\tB$\342A\001\002\372" +
-      "A\035\n\033iam.cbws.xyz/ServiceAccountR\004name\022\036\n" +
-      "\007payload\030\005 \001(\tB\004\342A\001\002R\007payload\"G\n\017SignJwt" +
-      "Response\022\025\n\006key_id\030\001 \001(\tR\005keyId\022\035\n\nsigne" +
-      "d_jwt\030\002 \001(\tR\tsignedJwt\"k\n\017SignBlobReques" +
-      "t\0228\n\004name\030\001 \001(\tB$\342A\001\002\372A\035\n\033iam.cbws.xyz/S" +
-      "erviceAccountR\004name\022\036\n\007payload\030\005 \001(\014B\004\342A" +
-      "\001\002R\007payload\"J\n\020SignBlobResponse\022\025\n\006key_i" +
-      "d\030\001 \001(\tR\005keyId\022\037\n\013signed_blob\030\004 \001(\014R\nsig" +
-      "nedBlob2\375\026\n\nIAMService\022\316\001\n\023ListServiceAc" +
-      "counts\022-.cbws.iam.v1alpha1.ListServiceAc" +
-      "countsRequest\032..cbws.iam.v1alpha1.ListSe" +
-      "rviceAccountsResponse\"X\332A\006parent\202\263\033\016Serv" +
-      "iceAccount\212\263\033\004list\202\323\344\223\002/\022-/v1alpha1/{par" +
-      "ent=projects/*}/serviceAccounts\022\272\001\n\021GetS" +
-      "erviceAccount\022+.cbws.iam.v1alpha1.GetSer" +
-      "viceAccountRequest\032!.cbws.iam.v1alpha1.S" +
-      "erviceAccount\"U\332A\004name\202\263\033\016ServiceAccount" +
-      "\212\263\033\003get\202\323\344\223\002/\022-/v1alpha1/{name=projects/" +
-      "*/serviceAccounts/*}\022\271\001\n\024CreateServiceAc" +
-      "count\022..cbws.iam.v1alpha1.CreateServiceA" +
-      "ccountRequest\032!.cbws.iam.v1alpha1.Servic" +
-      "eAccount\"N\202\263\033\016ServiceAccount\212\263\033\006create\202\323" +
-      "\344\223\002,\"\'/v1/{parent=projects/*}/serviceAcc" +
-      "ounts:\001*\022\327\001\n\024UpdateServiceAccount\022..cbws" +
-      ".iam.v1alpha1.UpdateServiceAccountReques" +
-      "t\032!.cbws.iam.v1alpha1.ServiceAccount\"l\202\263" +
-      "\033\016ServiceAccount\212\263\033\006update\202\323\344\223\002J27/v1/{s" +
-      "ervice_account.name=projects/*/serviceAc" +
-      "counts/*}:\017service_account\022\262\001\n\024DeleteSer" +
-      "viceAccount\022..cbws.iam.v1alpha1.DeleteSe" +
-      "rviceAccountRequest\032\026.google.protobuf.Em" +
-      "pty\"R\332A\004name\202\263\033\016ServiceAccount\212\263\033\006delete" +
-      "\202\323\344\223\002)*\'/v1/{name=projects/*/serviceAcco" +
-      "unts/*}\022\206\002\n\023GenerateAccessToken\022-.cbws.i" +
-      "am.v1alpha1.GenerateAccessTokenRequest\032." +
-      ".cbws.iam.v1alpha1.GenerateAccessTokenRe" +
-      "sponse\"\217\001\332A\035name,delegates,scope,lifetim" +
-      "e\202\263\033\016ServiceAccount\212\263\033\023generateAccessTok" +
-      "en\202\323\344\223\002@\";/v1/{name=projects/*/serviceAc" +
-      "counts/*}:generateAccessToken:\001*\022\302\001\n\007Sig" +
-      "nJwt\022!.cbws.iam.v1alpha1.SignJwtRequest\032" +
-      "\".cbws.iam.v1alpha1.SignJwtResponse\"p\332A\026" +
-      "name,delegates,payload\202\263\033\016ServiceAccount" +
-      "\212\263\033\007signJwt\202\323\344\223\0024\"//v1/{name=projects/*/" +
-      "serviceAccounts/*}:signJwt:\001*\022\307\001\n\010SignBl" +
-      "ob\022\".cbws.iam.v1alpha1.SignBlobRequest\032#" +
-      ".cbws.iam.v1alpha1.SignBlobResponse\"r\332A\026" +
-      "name,delegates,payload\202\263\033\016ServiceAccount" +
-      "\212\263\033\010signBlob\202\323\344\223\0025\"0/v1/{name=projects/*" +
-      "/serviceAccounts/*}:signBlob:\001*\022\345\001\n\026List" +
-      "ServiceAccountKeys\0220.cbws.iam.v1alpha1.L" +
-      "istServiceAccountKeysRequest\0321.cbws.iam." +
-      "v1alpha1.ListServiceAccountKeysResponse\"" +
-      "f\332A\020parent,key_types\202\263\033\021ServiceAccountKe" +
-      "y\212\263\033\004list\202\323\344\223\0020\022./v1/{parent=projects/*/" +
-      "serviceAccounts/*}/keys\022\307\001\n\024GetServiceAc" +
-      "countKey\022..cbws.iam.v1alpha1.GetServiceA" +
-      "ccountKeyRequest\032$.cbws.iam.v1alpha1.Ser" +
-      "viceAccountKey\"Y\332A\004name\202\263\033\021ServiceAccoun" +
-      "tKey\212\263\033\003get\202\323\344\223\0020\022./v1/{name=projects/*/" +
-      "serviceAccounts/*/keys/*}\022\365\001\n\027CreateServ" +
-      "iceAccountKey\0221.cbws.iam.v1alpha1.Create" +
-      "ServiceAccountKeyRequest\032$.cbws.iam.v1al" +
-      "pha1.ServiceAccountKey\"\200\001\332A%parent,priva" +
-      "te_key_type,key_algorithm\202\263\033\021ServiceAcco" +
-      "untKey\212\263\033\006create\202\323\344\223\0023\"./v1/{parent=proj" +
-      "ects/*/serviceAccounts/*}/keys:\001*\022\302\001\n\027De" +
-      "leteServiceAccountKey\0221.cbws.iam.v1alpha" +
-      "1.DeleteServiceAccountKeyRequest\032\026.googl" +
-      "e.protobuf.Empty\"\\\332A\004name\202\263\033\021ServiceAcco" +
-      "untKey\212\263\033\006delete\202\323\344\223\0020*./v1/{name=projec" +
-      "ts/*/serviceAccounts/*/keys/*}\022\256\001\n\tGetPo" +
-      "licy\022*.cbws.iam.policy.v1alpha1.GetPolic" +
+      "d\"\275\001\n\026GenerateIdTokenRequest\0228\n\004name\030\001 \001" +
+      "(\tB$\342A\001\002\372A\035\n\033iam.cbws.xyz/ServiceAccount" +
+      "R\004name\022\"\n\tdelegates\030\002 \003(\tB\004\342A\001\001R\tdelegat" +
+      "es\022 \n\010audience\030\003 \001(\tB\004\342A\001\002R\010audience\022#\n\r" +
+      "include_email\030\004 \001(\010R\014includeEmail\"\207\001\n\027Ge" +
+      "nerateIdTokenResponse\022\024\n\005token\030\001 \001(\tR\005to" +
+      "ken\022;\n\013expire_time\030\002 \001(\0132\032.google.protob" +
+      "uf.TimestampR\nexpireTime\022\031\n\010token_id\030\003 \001" +
+      "(\tR\007tokenId\"j\n\016SignJwtRequest\0228\n\004name\030\001 " +
+      "\001(\tB$\342A\001\002\372A\035\n\033iam.cbws.xyz/ServiceAccoun" +
+      "tR\004name\022\036\n\007payload\030\005 \001(\tB\004\342A\001\002R\007payload\"" +
+      "G\n\017SignJwtResponse\022\025\n\006key_id\030\001 \001(\tR\005keyI" +
+      "d\022\035\n\nsigned_jwt\030\002 \001(\tR\tsignedJwt\"k\n\017Sign" +
+      "BlobRequest\0228\n\004name\030\001 \001(\tB$\342A\001\002\372A\035\n\033iam." +
+      "cbws.xyz/ServiceAccountR\004name\022\036\n\007payload" +
+      "\030\005 \001(\014B\004\342A\001\002R\007payload\"J\n\020SignBlobRespons" +
+      "e\022\025\n\006key_id\030\001 \001(\tR\005keyId\022\037\n\013signed_blob\030" +
+      "\004 \001(\014R\nsignedBlob2\372\030\n\nIAMService\022\316\001\n\023Lis" +
+      "tServiceAccounts\022-.cbws.iam.v1alpha1.Lis" +
+      "tServiceAccountsRequest\032..cbws.iam.v1alp" +
+      "ha1.ListServiceAccountsResponse\"X\332A\006pare" +
+      "nt\202\263\033\016ServiceAccount\212\263\033\004list\202\323\344\223\002/\022-/v1a" +
+      "lpha1/{parent=projects/*}/serviceAccount" +
+      "s\022\272\001\n\021GetServiceAccount\022+.cbws.iam.v1alp" +
+      "ha1.GetServiceAccountRequest\032!.cbws.iam." +
+      "v1alpha1.ServiceAccount\"U\332A\004name\202\263\033\016Serv" +
+      "iceAccount\212\263\033\003get\202\323\344\223\002/\022-/v1alpha1/{name" +
+      "=projects/*/serviceAccounts/*}\022\271\001\n\024Creat" +
+      "eServiceAccount\022..cbws.iam.v1alpha1.Crea" +
+      "teServiceAccountRequest\032!.cbws.iam.v1alp" +
+      "ha1.ServiceAccount\"N\202\263\033\016ServiceAccount\212\263" +
+      "\033\006create\202\323\344\223\002,\"\'/v1/{parent=projects/*}/" +
+      "serviceAccounts:\001*\022\327\001\n\024UpdateServiceAcco" +
+      "unt\022..cbws.iam.v1alpha1.UpdateServiceAcc" +
+      "ountRequest\032!.cbws.iam.v1alpha1.ServiceA" +
+      "ccount\"l\202\263\033\016ServiceAccount\212\263\033\006update\202\323\344\223" +
+      "\002J27/v1/{service_account.name=projects/*" +
+      "/serviceAccounts/*}:\017service_account\022\262\001\n" +
+      "\024DeleteServiceAccount\022..cbws.iam.v1alpha" +
+      "1.DeleteServiceAccountRequest\032\026.google.p" +
+      "rotobuf.Empty\"R\332A\004name\202\263\033\016ServiceAccount" +
+      "\212\263\033\006delete\202\323\344\223\002)*\'/v1/{name=projects/*/s" +
+      "erviceAccounts/*}\022\206\002\n\023GenerateAccessToke" +
+      "n\022-.cbws.iam.v1alpha1.GenerateAccessToke" +
+      "nRequest\032..cbws.iam.v1alpha1.GenerateAcc" +
+      "essTokenResponse\"\217\001\332A\035name,delegates,sco" +
+      "pe,lifetime\202\263\033\016ServiceAccount\212\263\033\023generat" +
+      "eAccessToken\202\323\344\223\002@\";/v1/{name=projects/*" +
+      "/serviceAccounts/*}:generateAccessToken:" +
+      "\001*\022\372\001\n\017GenerateIdToken\022).cbws.iam.v1alph" +
+      "a1.GenerateIdTokenRequest\032*.cbws.iam.v1a" +
+      "lpha1.GenerateIdTokenResponse\"\217\001\332A%name," +
+      "delegates,audience,include_email\202\263\033\016Serv" +
+      "iceAccount\212\263\033\017generateIdToken\202\323\344\223\002<\"7/v1" +
+      "/{name=projects/*/serviceAccounts/*}:gen" +
+      "erateIdToken:\001*\022\302\001\n\007SignJwt\022!.cbws.iam.v" +
+      "1alpha1.SignJwtRequest\032\".cbws.iam.v1alph" +
+      "a1.SignJwtResponse\"p\332A\026name,delegates,pa" +
+      "yload\202\263\033\016ServiceAccount\212\263\033\007signJwt\202\323\344\223\0024" +
+      "\"//v1/{name=projects/*/serviceAccounts/*" +
+      "}:signJwt:\001*\022\307\001\n\010SignBlob\022\".cbws.iam.v1a" +
+      "lpha1.SignBlobRequest\032#.cbws.iam.v1alpha" +
+      "1.SignBlobResponse\"r\332A\026name,delegates,pa" +
+      "yload\202\263\033\016ServiceAccount\212\263\033\010signBlob\202\323\344\223\002" +
+      "5\"0/v1/{name=projects/*/serviceAccounts/" +
+      "*}:signBlob:\001*\022\345\001\n\026ListServiceAccountKey" +
+      "s\0220.cbws.iam.v1alpha1.ListServiceAccount" +
+      "KeysRequest\0321.cbws.iam.v1alpha1.ListServ" +
+      "iceAccountKeysResponse\"f\332A\020parent,key_ty" +
+      "pes\202\263\033\021ServiceAccountKey\212\263\033\004list\202\323\344\223\0020\022." +
+      "/v1/{parent=projects/*/serviceAccounts/*" +
+      "}/keys\022\307\001\n\024GetServiceAccountKey\022..cbws.i" +
+      "am.v1alpha1.GetServiceAccountKeyRequest\032" +
+      "$.cbws.iam.v1alpha1.ServiceAccountKey\"Y\332" +
+      "A\004name\202\263\033\021ServiceAccountKey\212\263\033\003get\202\323\344\223\0020" +
+      "\022./v1/{name=projects/*/serviceAccounts/*" +
+      "/keys/*}\022\365\001\n\027CreateServiceAccountKey\0221.c" +
+      "bws.iam.v1alpha1.CreateServiceAccountKey" +
+      "Request\032$.cbws.iam.v1alpha1.ServiceAccou" +
+      "ntKey\"\200\001\332A%parent,private_key_type,key_a" +
+      "lgorithm\202\263\033\021ServiceAccountKey\212\263\033\006create\202" +
+      "\323\344\223\0023\"./v1/{parent=projects/*/serviceAcc" +
+      "ounts/*}/keys:\001*\022\302\001\n\027DeleteServiceAccoun" +
+      "tKey\0221.cbws.iam.v1alpha1.DeleteServiceAc" +
+      "countKeyRequest\032\026.google.protobuf.Empty\"" +
+      "\\\332A\004name\202\263\033\021ServiceAccountKey\212\263\033\006delete\202" +
+      "\323\344\223\0020*./v1/{name=projects/*/serviceAccou" +
+      "nts/*/keys/*}\022\256\001\n\tGetPolicy\022*.cbws.iam.p" +
+      "olicy.v1alpha1.GetPolicyRequest\032 .cbws.i" +
+      "am.policy.v1alpha1.Policy\"S\332A\010resource\202\263" +
+      "\033\016ServiceAccount\212\263\033\014getIAMPolicy\202\323\344\223\002 \"\036" +
+      "/v1alpha1/{resource}:getPolicy\022\270\001\n\tSetPo" +
+      "licy\022*.cbws.iam.policy.v1alpha1.SetPolic" +
       "yRequest\032 .cbws.iam.policy.v1alpha1.Poli" +
-      "cy\"S\332A\010resource\202\263\033\016ServiceAccount\212\263\033\014get" +
-      "IAMPolicy\202\323\344\223\002 \"\036/v1alpha1/{resource}:ge" +
-      "tPolicy\022\270\001\n\tSetPolicy\022*.cbws.iam.policy." +
-      "v1alpha1.SetPolicyRequest\032 .cbws.iam.pol" +
-      "icy.v1alpha1.Policy\"]\332A\017resource,policy\202" +
-      "\263\033\016ServiceAccount\212\263\033\014setIAMPolicy\202\323\344\223\002#\"" +
-      "\036/v1alpha1/{resource}:setPolicy:\001*\032#\312A\016i" +
-      "am.cbws.cloud\372\262\033\016\n\014iam.cbws.xyzB\275\001\n\033clou" +
-      "d.cbws.api.iam.v1alpha1B\010IamProtoP\001Z.git" +
-      "hub.com/cbws/go-cbws-grpc/cbws/iam/v1alp" +
-      "ha1\242\002\003CIX\252\002\021Cbws.Iam.V1alpha1\312\002\021Cbws\\Iam" +
-      "\\V1alpha1\342\002\035Cbws\\Iam\\V1alpha1\\GPBMetadat" +
-      "a\352\002\023Cbws::Iam::V1alpha1b\006proto3"
+      "cy\"]\332A\017resource,policy\202\263\033\016ServiceAccount" +
+      "\212\263\033\014setIAMPolicy\202\323\344\223\002#\"\036/v1alpha1/{resou" +
+      "rce}:setPolicy:\001*\032#\312A\016iam.cbws.cloud\372\262\033\016" +
+      "\n\014iam.cbws.xyzB\275\001\n\033cloud.cbws.api.iam.v1" +
+      "alpha1B\010IamProtoP\001Z.github.com/cbws/go-c" +
+      "bws-grpc/cbws/iam/v1alpha1\242\002\003CIX\252\002\021Cbws." +
+      "Iam.V1alpha1\312\002\021Cbws\\Iam\\V1alpha1\342\002\035Cbws\\" +
+      "Iam\\V1alpha1\\GPBMetadata\352\002\023Cbws::Iam::V1" +
+      "alpha1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -359,26 +384,38 @@ public final class IamProto {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_iam_v1alpha1_GenerateAccessTokenResponse_descriptor,
         new java.lang.String[] { "AccessToken", "ExpireTime", "TokenId", });
-    internal_static_cbws_iam_v1alpha1_SignJwtRequest_descriptor =
+    internal_static_cbws_iam_v1alpha1_GenerateIdTokenRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);
+    internal_static_cbws_iam_v1alpha1_GenerateIdTokenRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_iam_v1alpha1_GenerateIdTokenRequest_descriptor,
+        new java.lang.String[] { "Name", "Delegates", "Audience", "IncludeEmail", });
+    internal_static_cbws_iam_v1alpha1_GenerateIdTokenResponse_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_cbws_iam_v1alpha1_GenerateIdTokenResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_iam_v1alpha1_GenerateIdTokenResponse_descriptor,
+        new java.lang.String[] { "Token", "ExpireTime", "TokenId", });
+    internal_static_cbws_iam_v1alpha1_SignJwtRequest_descriptor =
+      getDescriptor().getMessageTypes().get(15);
     internal_static_cbws_iam_v1alpha1_SignJwtRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_iam_v1alpha1_SignJwtRequest_descriptor,
         new java.lang.String[] { "Name", "Payload", });
     internal_static_cbws_iam_v1alpha1_SignJwtResponse_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_cbws_iam_v1alpha1_SignJwtResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_iam_v1alpha1_SignJwtResponse_descriptor,
         new java.lang.String[] { "KeyId", "SignedJwt", });
     internal_static_cbws_iam_v1alpha1_SignBlobRequest_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_cbws_iam_v1alpha1_SignBlobRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_iam_v1alpha1_SignBlobRequest_descriptor,
         new java.lang.String[] { "Name", "Payload", });
     internal_static_cbws_iam_v1alpha1_SignBlobResponse_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_cbws_iam_v1alpha1_SignBlobResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_iam_v1alpha1_SignBlobResponse_descriptor,
