@@ -39,10 +39,11 @@ public object CreateProjectRequestKt {
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * ```
      *
-     * `string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];`
+     * `string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }`
      */
     public var parent: kotlin.String
       @kotlin.jvm.JvmName("getParent")
@@ -58,10 +59,11 @@ public object CreateProjectRequestKt {
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
      * @return This builder for chaining.
      */
     public fun clearParent() {

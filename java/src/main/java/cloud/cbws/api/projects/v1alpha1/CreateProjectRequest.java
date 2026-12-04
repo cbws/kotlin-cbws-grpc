@@ -59,10 +59,11 @@ private static final long serialVersionUID = 0L;
    * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
    * in it, in the form `folders/{folder}` or
    * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-   * fails with NOT_FOUND.
+   * fails with NOT_FOUND. The resource reference names only the
+   * organization type, because it can name one type; a folder is valid too.
    * </pre>
    *
-   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
    * @return The parent.
    */
   @java.lang.Override
@@ -85,10 +86,11 @@ private static final long serialVersionUID = 0L;
    * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
    * in it, in the form `folders/{folder}` or
    * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-   * fails with NOT_FOUND.
+   * fails with NOT_FOUND. The resource reference names only the
+   * organization type, because it can name one type; a folder is valid too.
    * </pre>
    *
-   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+   * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
    * @return The bytes for parent.
    */
   @java.lang.Override
@@ -577,10 +579,11 @@ private static final long serialVersionUID = 0L;
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
      * @return The parent.
      */
     public java.lang.String getParent() {
@@ -602,10 +605,11 @@ private static final long serialVersionUID = 0L;
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
      * @return The bytes for parent.
      */
     public com.google.protobuf.ByteString
@@ -628,10 +632,11 @@ private static final long serialVersionUID = 0L;
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
      * @param value The parent to set.
      * @return This builder for chaining.
      */
@@ -650,10 +655,11 @@ private static final long serialVersionUID = 0L;
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
      * @return This builder for chaining.
      */
     public Builder clearParent() {
@@ -669,10 +675,11 @@ private static final long serialVersionUID = 0L;
      * `//organizations.cloudbear.nl/organizations/{organization}`, or a folder
      * in it, in the form `folders/{folder}` or
      * `//projects.cbws.xyz/folders/{folder}`. A folder that does not exist
-     * fails with NOT_FOUND.
+     * fails with NOT_FOUND. The resource reference names only the
+     * organization type, because it can name one type; a folder is valid too.
      * </pre>
      *
-     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED];</code>
+     * <code>string parent = 1 [json_name = "parent", (.google.api.field_behavior) = REQUIRED, (.google.api.resource_reference) = { ... }</code>
      * @param value The bytes for parent to set.
      * @return This builder for chaining.
      */
