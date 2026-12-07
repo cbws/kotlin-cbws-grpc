@@ -1010,6 +1010,11 @@ private static final long serialVersionUID = 0L;
    * to the permission on the machine. The account may live in another project, provided that
    * project's owner allows the Compute service agent of the machine's project to generate access
    * tokens for it.
+   *
+   * After create, it is changed with UpdateMachine, which needs
+   * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+   * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+   * account the machine ran as.
    * </pre>
    *
    * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>
@@ -1043,6 +1048,11 @@ private static final long serialVersionUID = 0L;
    * to the permission on the machine. The account may live in another project, provided that
    * project's owner allows the Compute service agent of the machine's project to generate access
    * tokens for it.
+   *
+   * After create, it is changed with UpdateMachine, which needs
+   * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+   * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+   * account the machine ran as.
    * </pre>
    *
    * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>
@@ -2840,6 +2850,11 @@ private static final long serialVersionUID = 0L;
      * to the permission on the machine. The account may live in another project, provided that
      * project's owner allows the Compute service agent of the machine's project to generate access
      * tokens for it.
+     *
+     * After create, it is changed with UpdateMachine, which needs
+     * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+     * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+     * account the machine ran as.
      * </pre>
      *
      * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>
@@ -2872,6 +2887,11 @@ private static final long serialVersionUID = 0L;
      * to the permission on the machine. The account may live in another project, provided that
      * project's owner allows the Compute service agent of the machine's project to generate access
      * tokens for it.
+     *
+     * After create, it is changed with UpdateMachine, which needs
+     * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+     * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+     * account the machine ran as.
      * </pre>
      *
      * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>
@@ -2905,6 +2925,11 @@ private static final long serialVersionUID = 0L;
      * to the permission on the machine. The account may live in another project, provided that
      * project's owner allows the Compute service agent of the machine's project to generate access
      * tokens for it.
+     *
+     * After create, it is changed with UpdateMachine, which needs
+     * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+     * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+     * account the machine ran as.
      * </pre>
      *
      * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>
@@ -2934,6 +2959,11 @@ private static final long serialVersionUID = 0L;
      * to the permission on the machine. The account may live in another project, provided that
      * project's owner allows the Compute service agent of the machine's project to generate access
      * tokens for it.
+     *
+     * After create, it is changed with UpdateMachine, which needs
+     * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+     * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+     * account the machine ran as.
      * </pre>
      *
      * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>
@@ -2960,6 +2990,11 @@ private static final long serialVersionUID = 0L;
      * to the permission on the machine. The account may live in another project, provided that
      * project's owner allows the Compute service agent of the machine's project to generate access
      * tokens for it.
+     *
+     * After create, it is changed with UpdateMachine, which needs
+     * `compute.cbws.cloud/Machine/setServiceAccount` on the machine and refuses with
+     * `FAILED_PRECONDITION` unless the machine is stopped. Clearing it needs no permission on the
+     * account the machine ran as.
      * </pre>
      *
      * <code>string service_account = 18 [json_name = "serviceAccount", (.google.api.field_behavior) = OPTIONAL];</code>

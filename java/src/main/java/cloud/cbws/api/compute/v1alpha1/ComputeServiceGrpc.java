@@ -295,6 +295,37 @@ public final class ComputeServiceGrpc {
     return getResizeMachineMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest,
+      com.google.longrunning.Operation> getUpdateMachineMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateMachine",
+      requestType = cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest.class,
+      responseType = com.google.longrunning.Operation.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest,
+      com.google.longrunning.Operation> getUpdateMachineMethod() {
+    io.grpc.MethodDescriptor<cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest, com.google.longrunning.Operation> getUpdateMachineMethod;
+    if ((getUpdateMachineMethod = ComputeServiceGrpc.getUpdateMachineMethod) == null) {
+      synchronized (ComputeServiceGrpc.class) {
+        if ((getUpdateMachineMethod = ComputeServiceGrpc.getUpdateMachineMethod) == null) {
+          ComputeServiceGrpc.getUpdateMachineMethod = getUpdateMachineMethod =
+              io.grpc.MethodDescriptor.<cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest, com.google.longrunning.Operation>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateMachine"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.longrunning.Operation.getDefaultInstance()))
+              .setSchemaDescriptor(new ComputeServiceMethodDescriptorSupplier("UpdateMachine"))
+              .build();
+        }
+      }
+    }
+    return getUpdateMachineMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<cloud.cbws.api.compute.v1alpha1.DeleteMachineRequest,
       com.google.longrunning.Operation> getDeleteMachineMethod;
 
@@ -768,6 +799,19 @@ public final class ComputeServiceGrpc {
 
     /**
      * <pre>
+     * Changes the fields of a machine that the update mask names. Only
+     * `service_account` can be changed, and only while the machine is stopped.
+     * The operation is finished when it is returned, and its response is the
+     * updated machine.
+     * </pre>
+     */
+    default void updateMachine(cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest request,
+        io.grpc.stub.StreamObserver<com.google.longrunning.Operation> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMachineMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * Deletes a machine and its disk.
      * </pre>
      */
@@ -1015,6 +1059,20 @@ public final class ComputeServiceGrpc {
 
     /**
      * <pre>
+     * Changes the fields of a machine that the update mask names. Only
+     * `service_account` can be changed, and only while the machine is stopped.
+     * The operation is finished when it is returned, and its response is the
+     * updated machine.
+     * </pre>
+     */
+    public void updateMachine(cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest request,
+        io.grpc.stub.StreamObserver<com.google.longrunning.Operation> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateMachineMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * Deletes a machine and its disk.
      * </pre>
      */
@@ -1248,6 +1306,19 @@ public final class ComputeServiceGrpc {
 
     /**
      * <pre>
+     * Changes the fields of a machine that the update mask names. Only
+     * `service_account` can be changed, and only while the machine is stopped.
+     * The operation is finished when it is returned, and its response is the
+     * updated machine.
+     * </pre>
+     */
+    public com.google.longrunning.Operation updateMachine(cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest request) throws io.grpc.StatusException {
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+          getChannel(), getUpdateMachineMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * Deletes a machine and its disk.
      * </pre>
      */
@@ -1467,6 +1538,19 @@ public final class ComputeServiceGrpc {
     public com.google.longrunning.Operation resizeMachine(cloud.cbws.api.compute.v1alpha1.ResizeMachineRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getResizeMachineMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Changes the fields of a machine that the update mask names. Only
+     * `service_account` can be changed, and only while the machine is stopped.
+     * The operation is finished when it is returned, and its response is the
+     * updated machine.
+     * </pre>
+     */
+    public com.google.longrunning.Operation updateMachine(cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateMachineMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1703,6 +1787,20 @@ public final class ComputeServiceGrpc {
 
     /**
      * <pre>
+     * Changes the fields of a machine that the update mask names. Only
+     * `service_account` can be changed, and only while the machine is stopped.
+     * The operation is finished when it is returned, and its response is the
+     * updated machine.
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.longrunning.Operation> updateMachine(
+        cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateMachineMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * Deletes a machine and its disk.
      * </pre>
      */
@@ -1829,16 +1927,17 @@ public final class ComputeServiceGrpc {
   private static final int METHODID_RESET_MACHINE = 6;
   private static final int METHODID_REINSTALL_MACHINE = 7;
   private static final int METHODID_RESIZE_MACHINE = 8;
-  private static final int METHODID_DELETE_MACHINE = 9;
-  private static final int METHODID_LIST_MACHINE_TYPES = 10;
-  private static final int METHODID_GET_MACHINE_TYPE = 11;
-  private static final int METHODID_LIST_IMAGES = 12;
-  private static final int METHODID_GET_IMAGE = 13;
-  private static final int METHODID_CREATE_IMAGE = 14;
-  private static final int METHODID_DELETE_IMAGE = 15;
-  private static final int METHODID_LIST_IMAGE_FAMILIES = 16;
-  private static final int METHODID_GET_IMAGE_FAMILY = 17;
-  private static final int METHODID_GET_IMAGE_FROM_FAMILY = 18;
+  private static final int METHODID_UPDATE_MACHINE = 9;
+  private static final int METHODID_DELETE_MACHINE = 10;
+  private static final int METHODID_LIST_MACHINE_TYPES = 11;
+  private static final int METHODID_GET_MACHINE_TYPE = 12;
+  private static final int METHODID_LIST_IMAGES = 13;
+  private static final int METHODID_GET_IMAGE = 14;
+  private static final int METHODID_CREATE_IMAGE = 15;
+  private static final int METHODID_DELETE_IMAGE = 16;
+  private static final int METHODID_LIST_IMAGE_FAMILIES = 17;
+  private static final int METHODID_GET_IMAGE_FAMILY = 18;
+  private static final int METHODID_GET_IMAGE_FROM_FAMILY = 19;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1891,6 +1990,10 @@ public final class ComputeServiceGrpc {
           break;
         case METHODID_RESIZE_MACHINE:
           serviceImpl.resizeMachine((cloud.cbws.api.compute.v1alpha1.ResizeMachineRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.longrunning.Operation>) responseObserver);
+          break;
+        case METHODID_UPDATE_MACHINE:
+          serviceImpl.updateMachine((cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest) request,
               (io.grpc.stub.StreamObserver<com.google.longrunning.Operation>) responseObserver);
           break;
         case METHODID_DELETE_MACHINE:
@@ -2014,6 +2117,13 @@ public final class ComputeServiceGrpc {
               cloud.cbws.api.compute.v1alpha1.ResizeMachineRequest,
               com.google.longrunning.Operation>(
                 service, METHODID_RESIZE_MACHINE)))
+        .addMethod(
+          getUpdateMachineMethod(),
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+            new MethodHandlers<
+              cloud.cbws.api.compute.v1alpha1.UpdateMachineRequest,
+              com.google.longrunning.Operation>(
+                service, METHODID_UPDATE_MACHINE)))
         .addMethod(
           getDeleteMachineMethod(),
           io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -2141,6 +2251,7 @@ public final class ComputeServiceGrpc {
               .addMethod(getResetMachineMethod())
               .addMethod(getReinstallMachineMethod())
               .addMethod(getResizeMachineMethod())
+              .addMethod(getUpdateMachineMethod())
               .addMethod(getDeleteMachineMethod())
               .addMethod(getListMachineTypesMethod())
               .addMethod(getGetMachineTypeMethod())

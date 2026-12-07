@@ -141,6 +141,16 @@ public final class ComputeProto {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_cbws_compute_v1alpha1_ResizeMachineMetadata_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_compute_v1alpha1_UpdateMachineRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_compute_v1alpha1_UpdateMachineRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_cbws_compute_v1alpha1_UpdateMachineMetadata_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_cbws_compute_v1alpha1_UpdateMachineMetadata_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_cbws_compute_v1alpha1_DeleteMachineRequest_descriptor;
   static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -318,172 +328,187 @@ public final class ComputeProto {
       "te_time\030\001 \001(\0132\032.google.protobuf.Timestam" +
       "pB\004\342A\001\003R\ncreateTime\022;\n\010end_time\030\002 \001(\0132\032." +
       "google.protobuf.TimestampB\004\342A\001\003R\007endTime" +
-      "\"O\n\024DeleteMachineRequest\0227\n\004name\030\001 \001(\tB#" +
-      "\342A\001\002\372A\034\n\032compute.cbws.cloud/MachineR\004nam" +
-      "e\"\375\001\n\025DeleteMachineMetadata\022=\n\007machine\030\003" +
-      " \001(\tB#\342A\001\003\372A\034\n\032compute.cbws.cloud/Machin" +
-      "eR\007machine\022%\n\013machine_uid\030\004 \001(\tB\004\342A\001\003R\nm" +
-      "achineUid\022A\n\013create_time\030\001 \001(\0132\032.google." +
-      "protobuf.TimestampB\004\342A\001\003R\ncreateTime\022;\n\010" +
-      "end_time\030\002 \001(\0132\032.google.protobuf.Timesta" +
-      "mpB\004\342A\001\003R\007endTime\"\341\001\n\027ListMachineTypesRe" +
-      "quest\022?\n\006parent\030\001 \001(\tB\'\342A\001\002\372A \022\036compute." +
-      "cbws.cloud/MachineTypeR\006parent\022!\n\tpage_s" +
-      "ize\030\002 \001(\005B\004\342A\001\001R\010pageSize\022#\n\npage_token\030" +
-      "\003 \001(\tB\004\342A\001\001R\tpageToken\022=\n\tread_mask\030\004 \001(" +
-      "\0132\032.google.protobuf.FieldMaskB\004\342A\001\001R\010rea" +
-      "dMask\"\213\001\n\030ListMachineTypesResponse\022G\n\rma" +
-      "chine_types\030\001 \003(\0132\".cbws.compute.v1alpha" +
-      "1.MachineTypeR\014machineTypes\022&\n\017next_page" +
-      "_token\030\002 \001(\tR\rnextPageToken\"\223\001\n\025GetMachi" +
-      "neTypeRequest\022;\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036co" +
-      "mpute.cbws.cloud/MachineTypeR\004name\022=\n\tre" +
-      "ad_mask\030\002 \001(\0132\032.google.protobuf.FieldMas" +
-      "kB\004\342A\001\001R\010readMask\"\326\001\n\021ListImagesRequest\022" +
-      ":\n\006parent\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws." +
-      "xyz/ProjectR\006parent\022!\n\tpage_size\030\002 \001(\005B\004" +
-      "\342A\001\001R\010pageSize\022#\n\npage_token\030\003 \001(\tB\004\342A\001\001" +
-      "R\tpageToken\022=\n\tread_mask\030\004 \001(\0132\032.google." +
-      "protobuf.FieldMaskB\004\342A\001\001R\010readMask\"r\n\022Li" +
-      "stImagesResponse\0224\n\006images\030\001 \003(\0132\034.cbws." +
-      "compute.v1alpha1.ImageR\006images\022&\n\017next_p" +
-      "age_token\030\002 \001(\tR\rnextPageToken\"\207\001\n\017GetIm" +
-      "ageRequest\0225\n\004name\030\001 \001(\tB!\342A\001\002\372A\032\n\030compu" +
-      "te.cbws.cloud/ImageR\004name\022=\n\tread_mask\030\002" +
-      " \001(\0132\032.google.protobuf.FieldMaskB\004\342A\001\001R\010" +
-      "readMask\"\253\001\n\022CreateImageRequest\022:\n\006paren" +
-      "t\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws.xyz/Proj" +
-      "ectR\006parent\022\037\n\010image_id\030\002 \001(\tB\004\342A\001\002R\007ima" +
-      "geId\0228\n\005image\030\003 \001(\0132\034.cbws.compute.v1alp" +
-      "ha1.ImageB\004\342A\001\002R\005image\"\225\001\n\023CreateImageMe" +
-      "tadata\022A\n\013create_time\030\001 \001(\0132\032.google.pro" +
-      "tobuf.TimestampB\004\342A\001\003R\ncreateTime\022;\n\010end" +
-      "_time\030\002 \001(\0132\032.google.protobuf.TimestampB" +
-      "\004\342A\001\003R\007endTime\"K\n\022DeleteImageRequest\0225\n\004" +
-      "name\030\001 \001(\tB!\342A\001\002\372A\032\n\030compute.cbws.cloud/" +
-      "ImageR\004name\"\225\001\n\023DeleteImageMetadata\022A\n\013c" +
-      "reate_time\030\001 \001(\0132\032.google.protobuf.Times" +
-      "tampB\004\342A\001\003R\ncreateTime\022;\n\010end_time\030\002 \001(\013" +
-      "2\032.google.protobuf.TimestampB\004\342A\001\003R\007endT" +
-      "ime\"\236\001\n\030ListImageFamiliesRequest\022:\n\006pare" +
-      "nt\030\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws.xyz/Pro" +
-      "jectR\006parent\022!\n\tpage_size\030\002 \001(\005B\004\342A\001\001R\010p" +
-      "ageSize\022#\n\npage_token\030\003 \001(\tB\004\342A\001\001R\tpageT" +
-      "oken\"\216\001\n\031ListImageFamiliesResponse\022I\n\016im" +
-      "age_families\030\001 \003(\0132\".cbws.compute.v1alph" +
-      "a1.ImageFamilyR\rimageFamilies\022&\n\017next_pa" +
-      "ge_token\030\002 \001(\tR\rnextPageToken\"T\n\025GetImag" +
-      "eFamilyRequest\022;\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036c" +
-      "ompute.cbws.cloud/ImageFamilyR\004name\"\244\001\n\031" +
-      "GetImageFromFamilyRequest\022;\n\004name\030\001 \001(\tB" +
-      "\'\342A\001\002\372A \n\036compute.cbws.cloud/ImageFamily" +
-      "R\004name\022J\n\014machine_type\030\002 \001(\tB\'\342A\001\002\372A \n\036c" +
-      "ompute.cbws.cloud/MachineTypeR\013machineTy" +
-      "pe2\244\037\n\016ComputeService\022\263\001\n\014ListMachines\022*" +
-      ".cbws.compute.v1alpha1.ListMachinesReque" +
-      "st\032+.cbws.compute.v1alpha1.ListMachinesR" +
-      "esponse\"J\332A\006parent\202\263\033\007Machine\212\263\033\004list\202\323\344" +
-      "\223\002(\022&/v1alpha1/{parent=projects/*}/machi" +
-      "nes\022\237\001\n\nGetMachine\022(.cbws.compute.v1alph" +
-      "a1.GetMachineRequest\032\036.cbws.compute.v1al" +
-      "pha1.Machine\"G\332A\004name\202\263\033\007Machine\212\263\033\003get\202" +
-      "\323\344\223\002(\022&/v1alpha1/{name=projects/*/machin" +
-      "es/*}\022\337\001\n\025RequestMachineConsole\0223.cbws.c" +
-      "ompute.v1alpha1.RequestMachineConsoleReq" +
-      "uest\0324.cbws.compute.v1alpha1.RequestMach" +
-      "ineConsoleResponse\"[\332A\004name\202\263\033\007Machine\212\263" +
-      "\033\007console\202\323\344\223\0028\0226/v1alpha1/{name=project" +
-      "s/*/machines/*}:request-console\022\377\001\n\rCrea" +
-      "teMachine\022+.cbws.compute.v1alpha1.Create" +
-      "MachineRequest\032\035.google.longrunning.Oper" +
-      "ation\"\241\001\312A6\n\007Machine\022+cbws.compute.v1alp" +
-      "ha1.CreateMachineMetadata\332A\031parent,machi" +
-      "ne,machine_id\202\263\033\007Machine\212\263\033\006create\202\323\344\223\0021" +
-      "\"&/v1alpha1/{parent=projects/*}/machines" +
-      ":\007machine\022\343\001\n\013StopMachine\022).cbws.compute" +
-      ".v1alpha1.StopMachineRequest\032\035.google.lo" +
-      "ngrunning.Operation\"\211\001\312A@\n\023StopMachineRe" +
-      "sponse\022)cbws.compute.v1alpha1.StopMachin" +
-      "eMetadata\202\263\033\007Machine\212\263\033\004stop\202\323\344\223\002-\"+/v1a" +
-      "lpha1/{name=projects/*/machines/*}:stop\022" +
-      "\351\001\n\014StartMachine\022*.cbws.compute.v1alpha1" +
-      ".StartMachineRequest\032\035.google.longrunnin" +
-      "g.Operation\"\215\001\312AB\n\024StartMachineResponse\022" +
-      "*cbws.compute.v1alpha1.StartMachineMetad" +
-      "ata\202\263\033\007Machine\212\263\033\005start\202\323\344\223\002.\",/v1alpha1" +
-      "/{name=projects/*/machines/*}:start\022\351\001\n\014" +
-      "ResetMachine\022*.cbws.compute.v1alpha1.Res" +
-      "etMachineRequest\032\035.google.longrunning.Op" +
-      "eration\"\215\001\312AB\n\024ResetMachineResponse\022*cbw" +
-      "s.compute.v1alpha1.ResetMachineMetadata\202" +
-      "\263\033\007Machine\212\263\033\005reset\202\323\344\223\002.\",/v1alpha1/{na" +
-      "me=projects/*/machines/*}:reset\022\204\002\n\020Rein" +
-      "stallMachine\022..cbws.compute.v1alpha1.Rei" +
-      "nstallMachineRequest\032\035.google.longrunnin" +
-      "g.Operation\"\240\001\312AJ\n\030ReinstallMachineRespo" +
-      "nse\022.cbws.compute.v1alpha1.ReinstallMach" +
-      "ineMetadata\202\263\033\007Machine\212\263\033\treinstall\202\323\344\223\002" +
-      "5\"0/v1alpha1/{name=projects/*/machines/*" +
-      "}:reinstall:\001*\022\362\001\n\rResizeMachine\022+.cbws." +
-      "compute.v1alpha1.ResizeMachineRequest\032\035." +
-      "google.longrunning.Operation\"\224\001\312AD\n\025Resi" +
-      "zeMachineResponse\022+cbws.compute.v1alpha1" +
-      ".ResizeMachineMetadata\202\263\033\007Machine\212\263\033\006res" +
-      "ize\202\323\344\223\0022\"-/v1alpha1/{name=projects/*/ma" +
-      "chines/*}:resize:\001*\022\357\001\n\rDeleteMachine\022+." +
-      "cbws.compute.v1alpha1.DeleteMachineReque" +
-      "st\032\035.google.longrunning.Operation\"\221\001\312AD\n" +
-      "\025google.protobuf.Empty\022+cbws.compute.v1a" +
-      "lpha1.DeleteMachineMetadata\332A\004name\202\263\033\007Ma" +
-      "chine\212\263\033\006delete\202\323\344\223\002(*&/v1alpha1/{name=p" +
-      "rojects/*/machines/*}\022\246\001\n\020ListMachineTyp" +
-      "es\022..cbws.compute.v1alpha1.ListMachineTy" +
-      "pesRequest\032/.cbws.compute.v1alpha1.ListM" +
-      "achineTypesResponse\"1\332A\006parent\202\323\344\223\002\"\022 /v" +
-      "1alpha1/{parent=zones/*}/types\022\223\001\n\016GetMa" +
-      "chineType\022,.cbws.compute.v1alpha1.GetMac" +
-      "hineTypeRequest\032\".cbws.compute.v1alpha1." +
-      "MachineType\"/\332A\004name\202\323\344\223\002\"\022 /v1alpha1/{n" +
-      "ame=zones/*/types/*}\022\251\001\n\nListImages\022(.cb" +
-      "ws.compute.v1alpha1.ListImagesRequest\032)." +
-      "cbws.compute.v1alpha1.ListImagesResponse" +
-      "\"F\332A\006parent\202\263\033\005Image\212\263\033\004list\202\323\344\223\002&\022$/v1a" +
-      "lpha1/{parent=projects/*}/images\022\205\001\n\010Get" +
-      "Image\022&.cbws.compute.v1alpha1.GetImageRe" +
-      "quest\032\034.cbws.compute.v1alpha1.Image\"3\332A\004" +
-      "name\202\323\344\223\002&\022$/v1alpha1/{name=projects/*/i" +
-      "mages/*}\022\355\001\n\013CreateImage\022).cbws.compute." +
-      "v1alpha1.CreateImageRequest\032\035.google.lon" +
-      "grunning.Operation\"\223\001\312A2\n\005Image\022)cbws.co" +
-      "mpute.v1alpha1.CreateImageMetadata\332A\025par" +
-      "ent,image,image_id\202\263\033\005Image\212\263\033\006create\202\323\344" +
-      "\223\002-\"$/v1alpha1/{parent=projects/*}/image" +
-      "s:\005image\022\345\001\n\013DeleteImage\022).cbws.compute." +
-      "v1alpha1.DeleteImageRequest\032\035.google.lon" +
-      "grunning.Operation\"\213\001\312AB\n\025google.protobu" +
-      "f.Empty\022)cbws.compute.v1alpha1.DeleteIma" +
-      "geMetadata\332A\004name\202\263\033\005Image\212\263\033\006delete\202\323\344\223" +
-      "\002&*$/v1alpha1/{name=projects/*/images/*}" +
-      "\022\300\001\n\021ListImageFamilies\022/.cbws.compute.v1" +
-      "alpha1.ListImageFamiliesRequest\0320.cbws.c" +
-      "ompute.v1alpha1.ListImageFamiliesRespons" +
-      "e\"H\332A\006parent\202\263\033\005Image\212\263\033\004list\202\323\344\223\002(\022&/v1" +
-      "alpha1/{parent=projects/*}/families\022\252\001\n\016" +
-      "GetImageFamily\022,.cbws.compute.v1alpha1.G" +
-      "etImageFamilyRequest\032\".cbws.compute.v1al" +
-      "pha1.ImageFamily\"F\332A\004name\202\263\033\005Image\212\263\033\004li" +
-      "st\202\323\344\223\002(\022&/v1alpha1/{name=projects/*/fam" +
-      "ilies/*}\022\277\001\n\022GetImageFromFamily\0220.cbws.c" +
-      "ompute.v1alpha1.GetImageFromFamilyReques" +
-      "t\032\034.cbws.compute.v1alpha1.Image\"Y\332A\021name" +
-      ",machine_type\202\263\033\005Image\212\263\033\004list\202\323\344\223\002.\022,/v" +
-      "1alpha1/{name=projects/*/families/*}:ima" +
-      "ge\032-\312A\022compute.cbws.cloud\372\262\033\024\n\022compute.c" +
-      "bws.cloudB\245\001\n\037cloud.cbws.api.compute.v1a" +
-      "lpha1B\014ComputeProtoP\001\242\002\003CCX\252\002\025Cbws.Compu" +
-      "te.V1alpha1\312\002\025Cbws\\Compute\\V1alpha1\342\002!Cb" +
-      "ws\\Compute\\V1alpha1\\GPBMetadata\352\002\027Cbws::" +
-      "Compute::V1alpha1b\006proto3"
+      "\"\231\001\n\024UpdateMachineRequest\022>\n\007machine\030\001 \001" +
+      "(\0132\036.cbws.compute.v1alpha1.MachineB\004\342A\001\002" +
+      "R\007machine\022A\n\013update_mask\030\002 \001(\0132\032.google." +
+      "protobuf.FieldMaskB\004\342A\001\002R\nupdateMask\"\227\001\n" +
+      "\025UpdateMachineMetadata\022A\n\013create_time\030\001 " +
+      "\001(\0132\032.google.protobuf.TimestampB\004\342A\001\003R\nc" +
+      "reateTime\022;\n\010end_time\030\002 \001(\0132\032.google.pro" +
+      "tobuf.TimestampB\004\342A\001\003R\007endTime\"O\n\024Delete" +
+      "MachineRequest\0227\n\004name\030\001 \001(\tB#\342A\001\002\372A\034\n\032c" +
+      "ompute.cbws.cloud/MachineR\004name\"\375\001\n\025Dele" +
+      "teMachineMetadata\022=\n\007machine\030\003 \001(\tB#\342A\001\003" +
+      "\372A\034\n\032compute.cbws.cloud/MachineR\007machine" +
+      "\022%\n\013machine_uid\030\004 \001(\tB\004\342A\001\003R\nmachineUid\022" +
+      "A\n\013create_time\030\001 \001(\0132\032.google.protobuf.T" +
+      "imestampB\004\342A\001\003R\ncreateTime\022;\n\010end_time\030\002" +
+      " \001(\0132\032.google.protobuf.TimestampB\004\342A\001\003R\007" +
+      "endTime\"\341\001\n\027ListMachineTypesRequest\022?\n\006p" +
+      "arent\030\001 \001(\tB\'\342A\001\002\372A \022\036compute.cbws.cloud" +
+      "/MachineTypeR\006parent\022!\n\tpage_size\030\002 \001(\005B" +
+      "\004\342A\001\001R\010pageSize\022#\n\npage_token\030\003 \001(\tB\004\342A\001" +
+      "\001R\tpageToken\022=\n\tread_mask\030\004 \001(\0132\032.google" +
+      ".protobuf.FieldMaskB\004\342A\001\001R\010readMask\"\213\001\n\030" +
+      "ListMachineTypesResponse\022G\n\rmachine_type" +
+      "s\030\001 \003(\0132\".cbws.compute.v1alpha1.MachineT" +
+      "ypeR\014machineTypes\022&\n\017next_page_token\030\002 \001" +
+      "(\tR\rnextPageToken\"\223\001\n\025GetMachineTypeRequ" +
+      "est\022;\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036compute.cbws" +
+      ".cloud/MachineTypeR\004name\022=\n\tread_mask\030\002 " +
+      "\001(\0132\032.google.protobuf.FieldMaskB\004\342A\001\001R\010r" +
+      "eadMask\"\326\001\n\021ListImagesRequest\022:\n\006parent\030" +
+      "\001 \001(\tB\"\342A\001\002\372A\033\n\031projects.cbws.xyz/Projec" +
+      "tR\006parent\022!\n\tpage_size\030\002 \001(\005B\004\342A\001\001R\010page" +
+      "Size\022#\n\npage_token\030\003 \001(\tB\004\342A\001\001R\tpageToke" +
+      "n\022=\n\tread_mask\030\004 \001(\0132\032.google.protobuf.F" +
+      "ieldMaskB\004\342A\001\001R\010readMask\"r\n\022ListImagesRe" +
+      "sponse\0224\n\006images\030\001 \003(\0132\034.cbws.compute.v1" +
+      "alpha1.ImageR\006images\022&\n\017next_page_token\030" +
+      "\002 \001(\tR\rnextPageToken\"\207\001\n\017GetImageRequest" +
+      "\0225\n\004name\030\001 \001(\tB!\342A\001\002\372A\032\n\030compute.cbws.cl" +
+      "oud/ImageR\004name\022=\n\tread_mask\030\002 \001(\0132\032.goo" +
+      "gle.protobuf.FieldMaskB\004\342A\001\001R\010readMask\"\253" +
+      "\001\n\022CreateImageRequest\022:\n\006parent\030\001 \001(\tB\"\342" +
+      "A\001\002\372A\033\n\031projects.cbws.xyz/ProjectR\006paren" +
+      "t\022\037\n\010image_id\030\002 \001(\tB\004\342A\001\002R\007imageId\0228\n\005im" +
+      "age\030\003 \001(\0132\034.cbws.compute.v1alpha1.ImageB" +
+      "\004\342A\001\002R\005image\"\225\001\n\023CreateImageMetadata\022A\n\013" +
+      "create_time\030\001 \001(\0132\032.google.protobuf.Time" +
+      "stampB\004\342A\001\003R\ncreateTime\022;\n\010end_time\030\002 \001(" +
+      "\0132\032.google.protobuf.TimestampB\004\342A\001\003R\007end" +
+      "Time\"K\n\022DeleteImageRequest\0225\n\004name\030\001 \001(\t" +
+      "B!\342A\001\002\372A\032\n\030compute.cbws.cloud/ImageR\004nam" +
+      "e\"\225\001\n\023DeleteImageMetadata\022A\n\013create_time" +
+      "\030\001 \001(\0132\032.google.protobuf.TimestampB\004\342A\001\003" +
+      "R\ncreateTime\022;\n\010end_time\030\002 \001(\0132\032.google." +
+      "protobuf.TimestampB\004\342A\001\003R\007endTime\"\236\001\n\030Li" +
+      "stImageFamiliesRequest\022:\n\006parent\030\001 \001(\tB\"" +
+      "\342A\001\002\372A\033\n\031projects.cbws.xyz/ProjectR\006pare" +
+      "nt\022!\n\tpage_size\030\002 \001(\005B\004\342A\001\001R\010pageSize\022#\n" +
+      "\npage_token\030\003 \001(\tB\004\342A\001\001R\tpageToken\"\216\001\n\031L" +
+      "istImageFamiliesResponse\022I\n\016image_famili" +
+      "es\030\001 \003(\0132\".cbws.compute.v1alpha1.ImageFa" +
+      "milyR\rimageFamilies\022&\n\017next_page_token\030\002" +
+      " \001(\tR\rnextPageToken\"T\n\025GetImageFamilyReq" +
+      "uest\022;\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036compute.cbw" +
+      "s.cloud/ImageFamilyR\004name\"\244\001\n\031GetImageFr" +
+      "omFamilyRequest\022;\n\004name\030\001 \001(\tB\'\342A\001\002\372A \n\036" +
+      "compute.cbws.cloud/ImageFamilyR\004name\022J\n\014" +
+      "machine_type\030\002 \001(\tB\'\342A\001\002\372A \n\036compute.cbw" +
+      "s.cloud/MachineTypeR\013machineType2\263!\n\016Com" +
+      "puteService\022\263\001\n\014ListMachines\022*.cbws.comp" +
+      "ute.v1alpha1.ListMachinesRequest\032+.cbws." +
+      "compute.v1alpha1.ListMachinesResponse\"J\332" +
+      "A\006parent\202\263\033\007Machine\212\263\033\004list\202\323\344\223\002(\022&/v1al" +
+      "pha1/{parent=projects/*}/machines\022\237\001\n\nGe" +
+      "tMachine\022(.cbws.compute.v1alpha1.GetMach" +
+      "ineRequest\032\036.cbws.compute.v1alpha1.Machi" +
+      "ne\"G\332A\004name\202\263\033\007Machine\212\263\033\003get\202\323\344\223\002(\022&/v1" +
+      "alpha1/{name=projects/*/machines/*}\022\337\001\n\025" +
+      "RequestMachineConsole\0223.cbws.compute.v1a" +
+      "lpha1.RequestMachineConsoleRequest\0324.cbw" +
+      "s.compute.v1alpha1.RequestMachineConsole" +
+      "Response\"[\332A\004name\202\263\033\007Machine\212\263\033\007console\202" +
+      "\323\344\223\0028\0226/v1alpha1/{name=projects/*/machin" +
+      "es/*}:request-console\022\377\001\n\rCreateMachine\022" +
+      "+.cbws.compute.v1alpha1.CreateMachineReq" +
+      "uest\032\035.google.longrunning.Operation\"\241\001\312A" +
+      "6\n\007Machine\022+cbws.compute.v1alpha1.Create" +
+      "MachineMetadata\332A\031parent,machine,machine" +
+      "_id\202\263\033\007Machine\212\263\033\006create\202\323\344\223\0021\"&/v1alpha" +
+      "1/{parent=projects/*}/machines:\007machine\022" +
+      "\343\001\n\013StopMachine\022).cbws.compute.v1alpha1." +
+      "StopMachineRequest\032\035.google.longrunning." +
+      "Operation\"\211\001\312A@\n\023StopMachineResponse\022)cb" +
+      "ws.compute.v1alpha1.StopMachineMetadata\202" +
+      "\263\033\007Machine\212\263\033\004stop\202\323\344\223\002-\"+/v1alpha1/{nam" +
+      "e=projects/*/machines/*}:stop\022\351\001\n\014StartM" +
+      "achine\022*.cbws.compute.v1alpha1.StartMach" +
+      "ineRequest\032\035.google.longrunning.Operatio" +
+      "n\"\215\001\312AB\n\024StartMachineResponse\022*cbws.comp" +
+      "ute.v1alpha1.StartMachineMetadata\202\263\033\007Mac" +
+      "hine\212\263\033\005start\202\323\344\223\002.\",/v1alpha1/{name=pro" +
+      "jects/*/machines/*}:start\022\351\001\n\014ResetMachi" +
+      "ne\022*.cbws.compute.v1alpha1.ResetMachineR" +
+      "equest\032\035.google.longrunning.Operation\"\215\001" +
+      "\312AB\n\024ResetMachineResponse\022*cbws.compute." +
+      "v1alpha1.ResetMachineMetadata\202\263\033\007Machine" +
+      "\212\263\033\005reset\202\323\344\223\002.\",/v1alpha1/{name=project" +
+      "s/*/machines/*}:reset\022\204\002\n\020ReinstallMachi" +
+      "ne\022..cbws.compute.v1alpha1.ReinstallMach" +
+      "ineRequest\032\035.google.longrunning.Operatio" +
+      "n\"\240\001\312AJ\n\030ReinstallMachineResponse\022.cbws." +
+      "compute.v1alpha1.ReinstallMachineMetadat" +
+      "a\202\263\033\007Machine\212\263\033\treinstall\202\323\344\223\0025\"0/v1alph" +
+      "a1/{name=projects/*/machines/*}:reinstal" +
+      "l:\001*\022\362\001\n\rResizeMachine\022+.cbws.compute.v1" +
+      "alpha1.ResizeMachineRequest\032\035.google.lon" +
+      "grunning.Operation\"\224\001\312AD\n\025ResizeMachineR" +
+      "esponse\022+cbws.compute.v1alpha1.ResizeMac" +
+      "hineMetadata\202\263\033\007Machine\212\263\033\006resize\202\323\344\223\0022\"" +
+      "-/v1alpha1/{name=projects/*/machines/*}:" +
+      "resize:\001*\022\214\002\n\rUpdateMachine\022+.cbws.compu" +
+      "te.v1alpha1.UpdateMachineRequest\032\035.googl" +
+      "e.longrunning.Operation\"\256\001\312A6\n\007Machine\022+" +
+      "cbws.compute.v1alpha1.UpdateMachineMetad" +
+      "ata\332A\023machine,update_mask\202\263\033\007Machine\212\263\033\021" +
+      "setServiceAccount\202\323\344\223\00292./v1alpha1/{mach" +
+      "ine.name=projects/*/machines/*}:\007machine" +
+      "\022\357\001\n\rDeleteMachine\022+.cbws.compute.v1alph" +
+      "a1.DeleteMachineRequest\032\035.google.longrun" +
+      "ning.Operation\"\221\001\312AD\n\025google.protobuf.Em" +
+      "pty\022+cbws.compute.v1alpha1.DeleteMachine" +
+      "Metadata\332A\004name\202\263\033\007Machine\212\263\033\006delete\202\323\344\223" +
+      "\002(*&/v1alpha1/{name=projects/*/machines/" +
+      "*}\022\246\001\n\020ListMachineTypes\022..cbws.compute.v" +
+      "1alpha1.ListMachineTypesRequest\032/.cbws.c" +
+      "ompute.v1alpha1.ListMachineTypesResponse" +
+      "\"1\332A\006parent\202\323\344\223\002\"\022 /v1alpha1/{parent=zon" +
+      "es/*}/types\022\223\001\n\016GetMachineType\022,.cbws.co" +
+      "mpute.v1alpha1.GetMachineTypeRequest\032\".c" +
+      "bws.compute.v1alpha1.MachineType\"/\332A\004nam" +
+      "e\202\323\344\223\002\"\022 /v1alpha1/{name=zones/*/types/*" +
+      "}\022\251\001\n\nListImages\022(.cbws.compute.v1alpha1" +
+      ".ListImagesRequest\032).cbws.compute.v1alph" +
+      "a1.ListImagesResponse\"F\332A\006parent\202\263\033\005Imag" +
+      "e\212\263\033\004list\202\323\344\223\002&\022$/v1alpha1/{parent=proje" +
+      "cts/*}/images\022\205\001\n\010GetImage\022&.cbws.comput" +
+      "e.v1alpha1.GetImageRequest\032\034.cbws.comput" +
+      "e.v1alpha1.Image\"3\332A\004name\202\323\344\223\002&\022$/v1alph" +
+      "a1/{name=projects/*/images/*}\022\355\001\n\013Create" +
+      "Image\022).cbws.compute.v1alpha1.CreateImag" +
+      "eRequest\032\035.google.longrunning.Operation\"" +
+      "\223\001\312A2\n\005Image\022)cbws.compute.v1alpha1.Crea" +
+      "teImageMetadata\332A\025parent,image,image_id\202" +
+      "\263\033\005Image\212\263\033\006create\202\323\344\223\002-\"$/v1alpha1/{par" +
+      "ent=projects/*}/images:\005image\022\345\001\n\013Delete" +
+      "Image\022).cbws.compute.v1alpha1.DeleteImag" +
+      "eRequest\032\035.google.longrunning.Operation\"" +
+      "\213\001\312AB\n\025google.protobuf.Empty\022)cbws.compu" +
+      "te.v1alpha1.DeleteImageMetadata\332A\004name\202\263" +
+      "\033\005Image\212\263\033\006delete\202\323\344\223\002&*$/v1alpha1/{name" +
+      "=projects/*/images/*}\022\300\001\n\021ListImageFamil" +
+      "ies\022/.cbws.compute.v1alpha1.ListImageFam" +
+      "iliesRequest\0320.cbws.compute.v1alpha1.Lis" +
+      "tImageFamiliesResponse\"H\332A\006parent\202\263\033\005Ima" +
+      "ge\212\263\033\004list\202\323\344\223\002(\022&/v1alpha1/{parent=proj" +
+      "ects/*}/families\022\252\001\n\016GetImageFamily\022,.cb" +
+      "ws.compute.v1alpha1.GetImageFamilyReques" +
+      "t\032\".cbws.compute.v1alpha1.ImageFamily\"F\332" +
+      "A\004name\202\263\033\005Image\212\263\033\004list\202\323\344\223\002(\022&/v1alpha1" +
+      "/{name=projects/*/families/*}\022\277\001\n\022GetIma" +
+      "geFromFamily\0220.cbws.compute.v1alpha1.Get" +
+      "ImageFromFamilyRequest\032\034.cbws.compute.v1" +
+      "alpha1.Image\"Y\332A\021name,machine_type\202\263\033\005Im" +
+      "age\212\263\033\004list\202\323\344\223\002.\022,/v1alpha1/{name=proje" +
+      "cts/*/families/*}:image\032-\312A\022compute.cbws" +
+      ".cloud\372\262\033\024\n\022compute.cbws.cloudB\245\001\n\037cloud" +
+      ".cbws.api.compute.v1alpha1B\014ComputeProto" +
+      "P\001\242\002\003CCX\252\002\025Cbws.Compute.V1alpha1\312\002\025Cbws\\" +
+      "Compute\\V1alpha1\342\002!Cbws\\Compute\\V1alpha1" +
+      "\\GPBMetadata\352\002\027Cbws::Compute::V1alpha1b\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -638,98 +663,110 @@ public final class ComputeProto {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ResizeMachineMetadata_descriptor,
         new java.lang.String[] { "Machine", "MachineUid", "PreviousType", "Type", "CreateTime", "EndTime", });
-    internal_static_cbws_compute_v1alpha1_DeleteMachineRequest_descriptor =
+    internal_static_cbws_compute_v1alpha1_UpdateMachineRequest_descriptor =
       getDescriptor().getMessageTypes().get(23);
+    internal_static_cbws_compute_v1alpha1_UpdateMachineRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_compute_v1alpha1_UpdateMachineRequest_descriptor,
+        new java.lang.String[] { "Machine", "UpdateMask", });
+    internal_static_cbws_compute_v1alpha1_UpdateMachineMetadata_descriptor =
+      getDescriptor().getMessageTypes().get(24);
+    internal_static_cbws_compute_v1alpha1_UpdateMachineMetadata_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_cbws_compute_v1alpha1_UpdateMachineMetadata_descriptor,
+        new java.lang.String[] { "CreateTime", "EndTime", });
+    internal_static_cbws_compute_v1alpha1_DeleteMachineRequest_descriptor =
+      getDescriptor().getMessageTypes().get(25);
     internal_static_cbws_compute_v1alpha1_DeleteMachineRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_DeleteMachineRequest_descriptor,
         new java.lang.String[] { "Name", });
     internal_static_cbws_compute_v1alpha1_DeleteMachineMetadata_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_cbws_compute_v1alpha1_DeleteMachineMetadata_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_DeleteMachineMetadata_descriptor,
         new java.lang.String[] { "Machine", "MachineUid", "CreateTime", "EndTime", });
     internal_static_cbws_compute_v1alpha1_ListMachineTypesRequest_descriptor =
-      getDescriptor().getMessageTypes().get(25);
+      getDescriptor().getMessageTypes().get(27);
     internal_static_cbws_compute_v1alpha1_ListMachineTypesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ListMachineTypesRequest_descriptor,
         new java.lang.String[] { "Parent", "PageSize", "PageToken", "ReadMask", });
     internal_static_cbws_compute_v1alpha1_ListMachineTypesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(26);
+      getDescriptor().getMessageTypes().get(28);
     internal_static_cbws_compute_v1alpha1_ListMachineTypesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ListMachineTypesResponse_descriptor,
         new java.lang.String[] { "MachineTypes", "NextPageToken", });
     internal_static_cbws_compute_v1alpha1_GetMachineTypeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(27);
+      getDescriptor().getMessageTypes().get(29);
     internal_static_cbws_compute_v1alpha1_GetMachineTypeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_GetMachineTypeRequest_descriptor,
         new java.lang.String[] { "Name", "ReadMask", });
     internal_static_cbws_compute_v1alpha1_ListImagesRequest_descriptor =
-      getDescriptor().getMessageTypes().get(28);
+      getDescriptor().getMessageTypes().get(30);
     internal_static_cbws_compute_v1alpha1_ListImagesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ListImagesRequest_descriptor,
         new java.lang.String[] { "Parent", "PageSize", "PageToken", "ReadMask", });
     internal_static_cbws_compute_v1alpha1_ListImagesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(29);
+      getDescriptor().getMessageTypes().get(31);
     internal_static_cbws_compute_v1alpha1_ListImagesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ListImagesResponse_descriptor,
         new java.lang.String[] { "Images", "NextPageToken", });
     internal_static_cbws_compute_v1alpha1_GetImageRequest_descriptor =
-      getDescriptor().getMessageTypes().get(30);
+      getDescriptor().getMessageTypes().get(32);
     internal_static_cbws_compute_v1alpha1_GetImageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_GetImageRequest_descriptor,
         new java.lang.String[] { "Name", "ReadMask", });
     internal_static_cbws_compute_v1alpha1_CreateImageRequest_descriptor =
-      getDescriptor().getMessageTypes().get(31);
+      getDescriptor().getMessageTypes().get(33);
     internal_static_cbws_compute_v1alpha1_CreateImageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_CreateImageRequest_descriptor,
         new java.lang.String[] { "Parent", "ImageId", "Image", });
     internal_static_cbws_compute_v1alpha1_CreateImageMetadata_descriptor =
-      getDescriptor().getMessageTypes().get(32);
+      getDescriptor().getMessageTypes().get(34);
     internal_static_cbws_compute_v1alpha1_CreateImageMetadata_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_CreateImageMetadata_descriptor,
         new java.lang.String[] { "CreateTime", "EndTime", });
     internal_static_cbws_compute_v1alpha1_DeleteImageRequest_descriptor =
-      getDescriptor().getMessageTypes().get(33);
+      getDescriptor().getMessageTypes().get(35);
     internal_static_cbws_compute_v1alpha1_DeleteImageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_DeleteImageRequest_descriptor,
         new java.lang.String[] { "Name", });
     internal_static_cbws_compute_v1alpha1_DeleteImageMetadata_descriptor =
-      getDescriptor().getMessageTypes().get(34);
+      getDescriptor().getMessageTypes().get(36);
     internal_static_cbws_compute_v1alpha1_DeleteImageMetadata_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_DeleteImageMetadata_descriptor,
         new java.lang.String[] { "CreateTime", "EndTime", });
     internal_static_cbws_compute_v1alpha1_ListImageFamiliesRequest_descriptor =
-      getDescriptor().getMessageTypes().get(35);
+      getDescriptor().getMessageTypes().get(37);
     internal_static_cbws_compute_v1alpha1_ListImageFamiliesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ListImageFamiliesRequest_descriptor,
         new java.lang.String[] { "Parent", "PageSize", "PageToken", });
     internal_static_cbws_compute_v1alpha1_ListImageFamiliesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(36);
+      getDescriptor().getMessageTypes().get(38);
     internal_static_cbws_compute_v1alpha1_ListImageFamiliesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_ListImageFamiliesResponse_descriptor,
         new java.lang.String[] { "ImageFamilies", "NextPageToken", });
     internal_static_cbws_compute_v1alpha1_GetImageFamilyRequest_descriptor =
-      getDescriptor().getMessageTypes().get(37);
+      getDescriptor().getMessageTypes().get(39);
     internal_static_cbws_compute_v1alpha1_GetImageFamilyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_GetImageFamilyRequest_descriptor,
         new java.lang.String[] { "Name", });
     internal_static_cbws_compute_v1alpha1_GetImageFromFamilyRequest_descriptor =
-      getDescriptor().getMessageTypes().get(38);
+      getDescriptor().getMessageTypes().get(40);
     internal_static_cbws_compute_v1alpha1_GetImageFromFamilyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_cbws_compute_v1alpha1_GetImageFromFamilyRequest_descriptor,
